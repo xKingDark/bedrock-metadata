@@ -1,10 +1,10 @@
 {
-    "version": "1.26.70-preview.24",
+    "version": "1.26.70-preview.26",
     "metadata": {
         "branch": "r/26_u7",
-        "commit_hash": "c02d79bd87430ae2727938c175877db926d488cf",
+        "commit_hash": "36b87a3822403c1ce6a7a68a5a5a20cf22445101",
         "build_flavor": "Publish",
-        "build_id": 53380423,
+        "build_id": 53625368,
         "network_protocol": 2259,
         "level": {
             "storage_version": 10,
@@ -15,15 +15,15 @@
     "platforms": [
         {
             "platform": "win32",
-            "released": "2026-11-10T16:31:28.000Z",
-            "size_in_bytes": 108304711,
-            "download_url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win-preview/bedrock-server-1.26.70.24.zip"
+            "released": "2026-11-17T16:21:24.000Z",
+            "size_in_bytes": 108562282,
+            "download_url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win-preview/bedrock-server-1.26.70.26.zip"
         },
         {
             "platform": "linux",
-            "released": "2026-11-10T16:31:35.000Z",
-            "size_in_bytes": 101731477,
-            "download_url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.26.70.24.zip"
+            "released": "2026-11-17T16:21:58.000Z",
+            "size_in_bytes": 101995325,
+            "download_url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.26.70.26.zip"
         }
     ]
 }
