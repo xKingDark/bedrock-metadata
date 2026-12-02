@@ -28,6 +28,12 @@ export enum DiagnosticsTableDisplayType {
     MultiColumnTable = 1,
 }
 
+export enum ProfilerErrorReason {
+    CaptureSaveFailed   = "CaptureSaveFailed",
+    DebuggerUnavailable = "DebuggerUnavailable",
+    LabelFailed         = "LabelFailed",
+}
+
 // @ts-ignore
 export class DebugArrow extends DebugLine {
     headLength: number;
@@ -184,6 +190,51 @@ export class DiagnosticsView {
     pushStats(stats: DiagnosticsStat[]): void;
 }
 
+export class ProfilerManager {
+    private constructor();
+    readonly isProfilingActive: boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link ProfilerError}
+     */
+    profileMessage(message: string): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link ProfilerError}
+     */
+    profileScope(label: string, callback: () => void): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link ProfilerError}
+     */
+    startProfiler(): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link ProfilerError}
+     */
+    stopProfiler(): void;
+}
+
 export interface DiagnosticsChartViewOptions {
     chartType: DiagnosticsChartDisplayType;
     targetValue?: number;
@@ -198,6 +249,7 @@ export interface DiagnosticsStat {
 
 export interface DiagnosticsTableViewOptions {
     keyLabel?: string;
+    showSearchBox?: boolean;
     tableType: DiagnosticsTableDisplayType;
     valueLabels?: string[];
 }
@@ -245,6 +297,15 @@ export class DiagnosticsError extends Error {
     readonly reason: DiagnosticsErrorReason;
 }
 
+// @ts-ignore
+export class ProfilerError extends Error {
+    private constructor();
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly reason: ProfilerErrorReason;
+}
+
 export function collectPluginStats(): PluginStats;
 
 export function collectRuntimeStats(): RuntimeStats;
@@ -256,3 +317,4 @@ export function disableWatchdogTimingWarnings(disable: boolean): void;
 
 export const debugDrawer: DebugDrawer;
 export const diagnosticsManager: DiagnosticsManager;
+export const profilerManager: ProfilerManager;

@@ -5,16 +5,31 @@
  * @packageDocumentation
  * Manifest Details
  * ```json
- * { "module_name": "@minecraft/server-bindings", "version": "2.2.0" }
+ * { "module_name": "@minecraft/server", "version": "2.13.0" }
  * ```
  */
 import * as minecraftcommon from "@minecraft/common";
+export enum AimAssistTargetMode {
+    Angle    = "Angle",
+    Distance = "Distance",
+}
+
 export enum BlockComponentTypes {
-    FluidContainer = "minecraft:fluid_container",
-    Inventory      = "minecraft:inventory",
-    Piston         = "minecraft:piston",
-    RecordPlayer   = "minecraft:record_player",
-    Sign           = "minecraft:sign",
+    DynamicProperties         = "minecraft:dynamic_properties",
+    EntityStorage             = "minecraft:entity_storage",
+    FluidContainer            = "minecraft:fluid_container",
+    Instrument                = "minecraft:instrument_sound",
+    Inventory                 = "minecraft:inventory",
+    MapColor                  = "minecraft:map_color",
+    Movable                   = "minecraft:movable",
+    Piston                    = "minecraft:piston",
+    PrecipitationInteractions = "minecraft:precipitation_interactions",
+    RecipeCrafting            = "minecraft:recipe_crafting",
+    RecipeProcessing          = "minecraft:recipe_processing",
+    RecordPlayer              = "minecraft:record_player",
+    RedstoneProducer          = "minecraft:redstone_producer",
+    Sign                      = "minecraft:sign",
+    VibrationProperties       = "minecraft:vibration_properties",
 }
 
 export enum BlockPistonState {
@@ -41,12 +56,39 @@ export enum ButtonState {
     Released = "Released",
 }
 
+export enum CameraShakeType {
+    Positional = "Positional",
+    Rotational = "Rotational",
+}
+
+export enum CloneMode {
+    Copy      = 0,
+    ForceCopy = 1,
+    Move      = 2,
+}
+
 export enum CommandPermissionLevel {
     Any           = 0,
     GameDirectors = 1,
     Admin         = 2,
     Host          = 3,
     Owner         = 4,
+}
+
+export enum ContainerRulesErrorReason {
+    BannedItem        = "BannedItem",
+    NestedStorageItem = "NestedStorageItem",
+    NotAllowedItem    = "NotAllowedItem",
+    OverWeightLimit   = "OverWeightLimit",
+    ZeroWeightItem    = "ZeroWeightItem",
+}
+
+export enum ControlScheme {
+    CameraRelative             = "CameraRelative",
+    CameraRelativeStrafe       = "CameraRelativeStrafe",
+    LockedPlayerRelativeStrafe = "LockedPlayerRelativeStrafe",
+    PlayerRelative             = "PlayerRelative",
+    PlayerRelativeStrafe       = "PlayerRelativeStrafe",
 }
 
 export enum CustomCommandErrorReason {
@@ -188,6 +230,18 @@ export enum EnchantmentSlot {
     Sword        = "Sword",
 }
 
+export enum EntityAttachPoint {
+    Body              = "Body",
+    BreathingPoint    = "BreathingPoint",
+    DropAttachPoint   = "DropAttachPoint",
+    ExplosionPoint    = "ExplosionPoint",
+    Eyes              = "Eyes",
+    Feet              = "Feet",
+    Head              = "Head",
+    Mouth             = "Mouth",
+    WeaponAttachPoint = "WeaponAttachPoint",
+}
+
 export enum EntityComponentTypes {
     AddRider              = "minecraft:addrider",
     Ageable               = "minecraft:ageable",
@@ -198,6 +252,7 @@ export enum EntityComponentTypes {
     Color                 = "minecraft:color",
     Color2                = "minecraft:color2",
     CursorInventory       = "minecraft:cursor_inventory",
+    EnderInventory        = "minecraft:ender_inventory",
     Equippable            = "minecraft:equippable",
     Exhaustion            = "minecraft:player.exhaustion",
     FireImmune            = "minecraft:fire_immune",
@@ -297,12 +352,31 @@ export enum EntityDamageCause {
     wither          = "wither",
 }
 
+export enum EntityHealCause {
+    Heal           = "Heal",
+    Regeneration   = "Regeneration",
+    SelfHeal       = "SelfHeal",
+    TotemOfUndying = "TotemOfUndying",
+}
+
 export enum EntityInitializationCause {
     Born        = "Born",
     Event       = "Event",
     Loaded      = "Loaded",
     Spawned     = "Spawned",
     Transformed = "Transformed",
+}
+
+export enum EntitySwingSource {
+    Attack    = "Attack",
+    Build     = "Build",
+    DropItem  = "DropItem",
+    Event     = "Event",
+    Interact  = "Interact",
+    Mine      = "Mine",
+    None      = "None",
+    ThrowItem = "ThrowItem",
+    UseItem   = "UseItem",
 }
 
 export enum EquipmentSlot {
@@ -375,6 +449,16 @@ export enum GraphicsMode {
     Simple    = "Simple",
 }
 
+export enum HandSlot {
+    Mainhand = "Mainhand",
+    Offhand  = "Offhand",
+}
+
+export enum HeldItemOption {
+    AnyItem = "AnyItem",
+    NoItem  = "NoItem",
+}
+
 export enum HudElement {
     PaperDoll     = 0,
     Armor         = 1,
@@ -403,6 +487,7 @@ export enum InputButton {
 
 export enum InputMode {
     Gamepad          = "Gamepad",
+    GamepadAndMouse  = "GamepadAndMouse",
     KeyboardAndMouse = "KeyboardAndMouse",
     MotionController = "MotionController",
     Touch            = "Touch",
@@ -423,13 +508,17 @@ export enum InputPermissionCategory {
 }
 
 export enum ItemComponentTypes {
-    Book        = "minecraft:book",
-    Compostable = "minecraft:compostable",
-    Cooldown    = "minecraft:cooldown",
-    Durability  = "minecraft:durability",
-    Dyeable     = "minecraft:dyeable",
-    Enchantable = "minecraft:enchantable",
-    Food        = "minecraft:food",
+    BlockDynamicProperties = "minecraft:block_dynamic_properties",
+    BlockEntityStorage     = "minecraft:block_entity_storage",
+    Book                   = "minecraft:book",
+    Compostable            = "minecraft:compostable",
+    Cooldown               = "minecraft:cooldown",
+    Durability             = "minecraft:durability",
+    Dyeable                = "minecraft:dyeable",
+    Enchantable            = "minecraft:enchantable",
+    Food                   = "minecraft:food",
+    Inventory              = "minecraft:inventory",
+    Potion                 = "minecraft:potion",
 }
 
 export enum ItemLockMode {
@@ -438,8 +527,19 @@ export enum ItemLockMode {
     slot      = "slot",
 }
 
+export enum LiquidSettings {
+    ApplyWaterlogging  = "ApplyWaterlogging",
+    IgnoreWaterlogging = "IgnoreWaterlogging",
+}
+
 export enum LiquidType {
     Water = "Water",
+}
+
+export enum LocatorBarErrorReason {
+    WaypointAlreadyExists = "WaypointAlreadyExists",
+    WaypointLimitExceeded = "WaypointLimitExceeded",
+    WaypointNotFound      = "WaypointNotFound",
 }
 
 export enum MemoryTier {
@@ -503,6 +603,13 @@ export enum PlatformType {
     Mobile  = "Mobile",
 }
 
+export enum PlayerDimensionChangeSource {
+    PlayerRespawn   = "PlayerRespawn",
+    Portal          = "Portal",
+    TeleportCommand = "TeleportCommand",
+    Unknown         = "Unknown",
+}
+
 export enum PlayerInventoryType {
     Hotbar    = "Hotbar",
     Inventory = "Inventory",
@@ -513,6 +620,19 @@ export enum PlayerPermissionLevel {
     Member   = 1,
     Operator = 2,
     Custom   = 3,
+}
+
+export enum PlayerSplitScreenSlot {
+    First  = "First",
+    Fourth = "Fourth",
+    Second = "Second",
+    Third  = "Third",
+}
+
+export enum PoiBlockOccupancyFilter {
+    Any        = "Any",
+    Full       = "Full",
+    HasVacancy = "HasVacancy",
 }
 
 export enum ScoreboardIdentityType {
@@ -563,6 +683,13 @@ export enum StructureSaveMode {
     World  = "World",
 }
 
+export enum TickingAreaErrorReason {
+    IdentifierAlreadyExists = "IdentifierAlreadyExists",
+    OverChunkLimit          = "OverChunkLimit",
+    SideLengthExceeded      = "SideLengthExceeded",
+    UnknownIdentifier       = "UnknownIdentifier",
+}
+
 export enum TimeOfDay {
     Day      = 1000,
     Noon     = 6000,
@@ -582,6 +709,13 @@ export enum TintMethod {
     Water            = "Water",
 }
 
+export enum WaypointTexture {
+    Circle      = "minecraft:circle",
+    SmallSquare = "minecraft:small_square",
+    SmallStar   = "minecraft:small_star",
+    Square      = "minecraft:square",
+}
+
 export enum WeatherType {
     Clear   = "Clear",
     Rain    = "Rain",
@@ -594,20 +728,36 @@ export type BlockComponentReturnType<T extends string> =
         : BlockComponent;
 
 export type BlockComponentTypeMap = {
+    dynamic_properties: BlockDynamicPropertiesComponent;
+    entity_storage: BlockEntityStorageComponent;
     fluid_container: BlockFluidContainerComponent;
+    instrument_sound: BlockInstrumentComponent;
     inventory: BlockInventoryComponent;
     map_color: BlockMapColorComponent;
     movable: BlockMovableComponent;
     piston: BlockPistonComponent;
+    precipitation_interactions: BlockPrecipitationInteractionsComponent;
+    recipe_crafting: BlockRecipeCraftingComponent;
+    recipe_processing: BlockRecipeProcessingComponent;
     record_player: BlockRecordPlayerComponent;
+    redstone_producer: BlockRedstoneProducerComponent;
     sign: BlockSignComponent;
+    vibration_properties: BlockVibrationPropertiesComponent;
+    "minecraft:dynamic_properties": BlockDynamicPropertiesComponent;
+    "minecraft:entity_storage": BlockEntityStorageComponent;
     "minecraft:fluid_container": BlockFluidContainerComponent;
+    "minecraft:instrument_sound": BlockInstrumentComponent;
     "minecraft:inventory": BlockInventoryComponent;
     "minecraft:map_color": BlockMapColorComponent;
     "minecraft:movable": BlockMovableComponent;
     "minecraft:piston": BlockPistonComponent;
+    "minecraft:precipitation_interactions": BlockPrecipitationInteractionsComponent;
+    "minecraft:recipe_crafting": BlockRecipeCraftingComponent;
+    "minecraft:recipe_processing": BlockRecipeProcessingComponent;
     "minecraft:record_player": BlockRecordPlayerComponent;
+    "minecraft:redstone_producer": BlockRedstoneProducerComponent;
     "minecraft:sign": BlockSignComponent;
+    "minecraft:vibration_properties": BlockVibrationPropertiesComponent;
 }
 
 export type EntityComponentReturnType<T extends string> =
@@ -625,6 +775,7 @@ export type EntityComponentTypeMap = {
     color: EntityColorComponent;
     color2: EntityColor2Component;
     cursor_inventory: PlayerCursorInventoryComponent;
+    ender_inventory: EntityEnderInventoryComponent;
     equippable: EntityEquippableComponent;
     fire_immune: EntityFireImmuneComponent;
     floats_in_liquid: EntityFloatsInLiquidComponent;
@@ -692,6 +843,7 @@ export type EntityComponentTypeMap = {
     "minecraft:color": EntityColorComponent;
     "minecraft:color2": EntityColor2Component;
     "minecraft:cursor_inventory": PlayerCursorInventoryComponent;
+    "minecraft:ender_inventory": EntityEnderInventoryComponent;
     "minecraft:equippable": EntityEquippableComponent;
     "minecraft:fire_immune": EntityFireImmuneComponent;
     "minecraft:floats_in_liquid": EntityFloatsInLiquidComponent;
@@ -758,6 +910,8 @@ export type ItemComponentReturnType<T extends string> =
         : ItemComponent;
 
 export type ItemComponentTypeMap = {
+    block_dynamic_properties: ItemBlockDynamicPropertiesComponent;
+    block_entity_storage: ItemBlockEntityStorageComponent;
     book: ItemBookComponent;
     compostable: ItemCompostableComponent;
     cooldown: ItemCooldownComponent;
@@ -765,6 +919,10 @@ export type ItemComponentTypeMap = {
     dyeable: ItemDyeableComponent;
     enchantable: ItemEnchantableComponent;
     food: ItemFoodComponent;
+    inventory: ItemInventoryComponent;
+    potion: ItemPotionComponent;
+    "minecraft:block_dynamic_properties": ItemBlockDynamicPropertiesComponent;
+    "minecraft:block_entity_storage": ItemBlockEntityStorageComponent;
     "minecraft:book": ItemBookComponent;
     "minecraft:compostable": ItemCompostableComponent;
     "minecraft:cooldown": ItemCooldownComponent;
@@ -772,6 +930,215 @@ export type ItemComponentTypeMap = {
     "minecraft:dyeable": ItemDyeableComponent;
     "minecraft:enchantable": ItemEnchantableComponent;
     "minecraft:food": ItemFoodComponent;
+    "minecraft:inventory": ItemInventoryComponent;
+    "minecraft:potion": ItemPotionComponent;
+}
+
+export class AimAssistCategory {
+    private constructor();
+    /**
+     * @throws This property can throw when used.
+     */
+    readonly defaultBlockPriority: number;
+    /**
+     * @throws This property can throw when used.
+     */
+    readonly defaultEntityPriority: number;
+    readonly identifier: string;
+    /**
+     * @throws This function can throw errors.
+     */
+    getBlockPriorities(): Record<string, number>;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     */
+    getBlockTagPriorities(): Record<string, number>;
+    /**
+     * @throws This function can throw errors.
+     */
+    getEntityPriorities(): Record<string, number>;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     */
+    getEntityTypeFamilyPriorities(): Record<string, number>;
+}
+
+export class AimAssistCategorySettings {
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    defaultBlockPriority: number;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    defaultEntityPriority: number;
+    readonly identifier: string;
+    constructor(identifier: string);
+    getBlockPriorities(): Record<string, number>;
+    getBlockTagPriorities(): Record<string, number>;
+    getEntityPriorities(): Record<string, number>;
+    getEntityTypeFamilyPriorities(): Record<string, number>;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setBlockPriorities(blockPriorities: Record<string, number>): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setBlockTagPriorities(blockTagPriorities: Record<string, number>): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setEntityPriorities(entityPriorities: Record<string, number>): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setEntityTypeFamilyPriorities(entityTypeFamilyPriorities: Record<string, number>): void;
+}
+
+export class AimAssistPreset {
+    private constructor();
+    /**
+     * @throws This property can throw when used.
+     */
+    readonly defaultItemSettings?: string;
+    /**
+     * @throws This property can throw when used.
+     */
+    readonly handSettings?: string;
+    readonly identifier: string;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     */
+    getExcludedBlockTagTargets(): string[];
+    /**
+     * @throws This function can throw errors.
+     */
+    getExcludedBlockTargets(): string[];
+    /**
+     * @throws This function can throw errors.
+     */
+    getExcludedEntityTargets(): string[];
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     */
+    getExcludedEntityTypeFamilyTargets(): string[];
+    /**
+     * @throws This function can throw errors.
+     */
+    getItemSettings(): Record<string, string>;
+    /**
+     * @throws This function can throw errors.
+     */
+    getLiquidTargetingItems(): string[];
+}
+
+export class AimAssistPresetSettings {
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    defaultItemSettings?: string;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    handSettings?: string;
+    readonly identifier: string;
+    constructor(identifier: string);
+    getExcludedBlockTagTargets(): string[] | undefined;
+    getExcludedBlockTargets(): string[] | undefined;
+    getExcludedEntityTargets(): string[] | undefined;
+    getExcludedEntityTypeFamilyTargets(): string[] | undefined;
+    getItemSettings(): Record<string, string>;
+    getLiquidTargetingItems(): string[] | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setExcludedBlockTagTargets(blockTagTargets?: string[]): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setExcludedBlockTargets(blockTargets?: string[]): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setExcludedEntityTargets(entityTargets?: string[]): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setExcludedEntityTypeFamilyTargets(entityTypeFamilyTargets?: string[]): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setItemSettings(itemSettings: Record<string, string>): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setLiquidTargetingItems(items?: string[]): void;
+}
+
+export class AimAssistRegistry {
+    private constructor();
+    static readonly DefaultCategoryId = "minecraft:default";
+    static readonly DefaultPresetId = "minecraft:aim_assist_default";
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link Error}
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link NamespaceNameError}
+     */
+    addCategory(category: AimAssistCategorySettings): AimAssistCategory;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link Error}
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link NamespaceNameError}
+     */
+    addPreset(preset: AimAssistPresetSettings): AimAssistPreset;
+    getCategories(): AimAssistCategory[];
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    getCategory(categoryId: string): AimAssistCategory | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    getPreset(presetId: string): AimAssistPreset | undefined;
+    getPresets(): AimAssistPreset[];
+}
+
+export class BiomeType {
+    private constructor();
+    readonly id: string;
+    getTags(): string[];
+    hasTags(tags: string[]): boolean;
+}
+
+export class BiomeTypes {
+    private constructor();
+    static get(typeName: string): BiomeType | undefined;
+    static getAll(): BiomeType[];
 }
 
 export class Block {
@@ -894,6 +1261,14 @@ export class Block {
      *
      * {@link LocationOutOfWorldBoundariesError}
      */
+    getAllScheduledNamedTicks(): ScheduledNamedTick[];
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
     getComponent<T extends string>(componentId: T): BlockComponentReturnType<T> | undefined;
     /**
      * @throws This function can throw errors.
@@ -902,7 +1277,33 @@ export class Block {
      *
      * {@link LocationOutOfWorldBoundariesError}
      */
+    getComponents(): BlockComponent[];
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
     getItemStack(amount?: number, withData?: boolean): ItemStack | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     */
+    getLightLevel(): number;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    getParts(): Block[] | undefined;
     /**
      * @throws This function can throw errors.
      *
@@ -918,7 +1319,41 @@ export class Block {
      *
      * {@link LocationOutOfWorldBoundariesError}
      */
+    getScheduledNamedTickCount(): number;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     */
+    getSkyLightLevel(): number;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
     getTags(): string[];
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    hasComponent(componentId: string): boolean;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    hasScheduledNamedTick(eventName: string): boolean;
     /**
      * @throws This function can throw errors.
      *
@@ -990,6 +1425,28 @@ export class Block {
      *
      * {@link LocationOutOfWorldBoundariesError}
      */
+    removeScheduledNamedTicks(eventName: string): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    scheduleNamedTick(eventName: string, tickDelay: number): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
     setPermutation(permutation: BlockPermutation): void;
     /**
      * @remarks This function can't be called in restricted-execution mode.
@@ -1040,10 +1497,45 @@ export class BlockComponent extends Component {
 }
 
 // @ts-ignore
+export class BlockComponentBlockBreakEvent extends BlockEvent {
+    private constructor();
+    readonly blockDestructionSource?: Block;
+    readonly brokenBlockPermutation: BlockPermutation;
+    readonly entitySource?: Entity;
+}
+
+// @ts-ignore
+export class BlockComponentBlockStateChangeEvent extends BlockEvent {
+    private constructor();
+    readonly previousPermutation: BlockPermutation;
+}
+
+// @ts-ignore
+export class BlockComponentEntityEvent extends BlockEvent {
+    private constructor();
+    readonly blockPermutation: BlockPermutation;
+    readonly entitySource: Entity;
+    readonly name: string;
+}
+
+// @ts-ignore
 export class BlockComponentEntityFallOnEvent extends BlockEvent {
     private constructor();
     readonly entity?: Entity;
     readonly fallDistance: number;
+}
+
+// @ts-ignore
+export class BlockComponentNamedTickEvent extends BlockEvent {
+    private constructor();
+    readonly name: string;
+    isMine(): boolean;
+}
+
+// @ts-ignore
+export class BlockComponentNeighborChangedAfterEvent extends BlockEvent {
+    private constructor();
+    getChanges(): NeighborChange[];
 }
 
 // @ts-ignore
@@ -1085,6 +1577,7 @@ export class BlockComponentRandomTickEvent extends BlockEvent {
 export class BlockComponentRedstoneUpdateEvent extends BlockEvent {
     private constructor();
     readonly powerLevel: number;
+    readonly previousPowerLevel: number;
 }
 
 export class BlockComponentRegistry {
@@ -1129,9 +1622,213 @@ export class BlockComponentTickEvent extends BlockEvent {
 }
 
 // @ts-ignore
+export class BlockContainerClosedAfterEvent extends BlockEvent {
+    private constructor();
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    closeSource: ContainerAccessSource;
+}
+
+export class BlockContainerClosedAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: BlockContainerClosedAfterEvent) => void,
+        options?: BlockContainerAccessEventOptions,
+    ): (arg0: BlockContainerClosedAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: BlockContainerClosedAfterEvent) => void): void;
+}
+
+// @ts-ignore
+export class BlockContainerOpenedAfterEvent extends BlockEvent {
+    private constructor();
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    openSource: ContainerAccessSource;
+}
+
+export class BlockContainerOpenedAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: BlockContainerOpenedAfterEvent) => void,
+        options?: BlockContainerAccessEventOptions,
+    ): (arg0: BlockContainerOpenedAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: BlockContainerOpenedAfterEvent) => void): void;
+}
+
+// @ts-ignore
 export class BlockCustomComponentInstance extends BlockComponent {
     private constructor();
     readonly customComponentParameters: CustomComponentParameters;
+}
+
+// @ts-ignore
+export class BlockDynamicPropertiesComponent extends BlockComponent {
+    private constructor();
+    static readonly componentId = "minecraft:dynamic_properties";
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidBlockComponentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    get(key: string): boolean | number | string | Vector3 | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidBlockComponentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    set(key: string, value?: boolean | number | string | Vector3): void;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidBlockComponentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    totalByteCount(): number;
+}
+
+// @ts-ignore
+export class BlockEntityStorageComponent extends BlockComponent {
+    private constructor();
+    static readonly componentId = "minecraft:entity_storage";
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidBlockComponentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    getEntities(): BlockEntityStorageInfo[];
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidBlockComponentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    release(entityId: string): Entity;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidBlockComponentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    remove(entityId: string): void;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidBlockComponentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    size(): number;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidBlockComponentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    store(entity: Entity): string;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidBlockComponentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    totalSize(): number;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidBlockComponentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    transfer(entityId: string, targetBlock: Block): void;
+}
+
+export class BlockEntityStorageInfo {
+    private constructor();
+    readonly definitionId: string;
+    readonly uniqueId: string;
 }
 
 export class BlockEvent {
@@ -1202,6 +1899,34 @@ export class BlockFluidContainerComponent extends BlockComponent {
 }
 
 // @ts-ignore
+export class BlockInstrumentComponent extends BlockComponent {
+    private constructor();
+    static readonly componentId = "minecraft:instrument_sound";
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    getInstrumentName(face: Direction): string;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    playInstrumentSound(face: Direction, soundOptions?: WorldSoundOptions): void;
+}
+
+// @ts-ignore
 export class BlockInventoryComponent extends BlockComponent {
     private constructor();
     /**
@@ -1262,6 +1987,7 @@ export class BlockMovableComponent extends BlockComponent {
 
 export class BlockPermutation {
     private constructor();
+    readonly localizationKey: string;
     readonly "type": BlockType;
     /**
      * @throws This function can throw errors.
@@ -1318,6 +2044,109 @@ export class BlockPistonComponent extends BlockComponent {
 }
 
 // @ts-ignore
+export class BlockPrecipitationInteractionsComponent extends BlockComponent {
+    private constructor();
+    static readonly componentId = "minecraft:precipitation_interactions";
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    accumulatesSnow(): boolean;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    isSnowLoggable(): boolean;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    obstructsRain(): boolean;
+}
+
+// @ts-ignore
+export class BlockRecipeCraftingComponent extends BlockComponent {
+    private constructor();
+    readonly players: Player[];
+    static readonly componentId = "minecraft:recipe_crafting";
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link InvalidEntityError}
+     */
+    getCraftingContext(player: Player): RecipeCraftingContext | undefined;
+}
+
+// @ts-ignore
+export class BlockRecipeProcessingComponent extends BlockComponent {
+    private constructor();
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link InvalidBlockComponentError}
+     */
+    readonly inputSlotCount: number;
+    static readonly componentId = "minecraft:recipe_processing";
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link InvalidBlockComponentError}
+     */
+    getInputItem(slot: number): ItemStack | undefined;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link InvalidBlockComponentError}
+     *
+     * {@link minecraftcommon.UnsupportedFunctionalityError}
+     */
+    getInputSlotEnabled(slot: number): boolean;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidBlockComponentError}
+     */
+    getOutputItem(): ItemStack | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link InvalidBlockComponentError}
+     */
+    setInputItem(slot: number, item?: ItemStack): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link InvalidBlockComponentError}
+     *
+     * {@link minecraftcommon.UnsupportedFunctionalityError}
+     */
+    setInputSlotEnabled(slot: number, enabled: boolean): void;
+}
+
+// @ts-ignore
 export class BlockRecordPlayerComponent extends BlockComponent {
     private constructor();
     static readonly componentId = "minecraft:record_player";
@@ -1353,6 +2182,30 @@ export class BlockRecordPlayerComponent extends BlockComponent {
      * @throws This function can throw errors.
      */
     setRecord(recordItemType?: ItemType | string, startPlaying?: boolean): void;
+}
+
+// @ts-ignore
+export class BlockRedstoneProducerComponent extends BlockComponent {
+    private constructor();
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link InvalidBlockComponentError}
+     */
+    readonly power: number;
+    static readonly componentId = "minecraft:redstone_producer";
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidBlockComponentError}
+     */
+    getConnectedFaces(): Direction[];
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidBlockComponentError}
+     */
+    getStronglyPoweredFace(): Direction | undefined;
 }
 
 // @ts-ignore
@@ -1410,12 +2263,35 @@ export class BlockStateType {
 export class BlockType {
     private constructor();
     readonly id: string;
+    readonly localizationKey: string;
 }
 
 export class BlockTypes {
     private constructor();
     static get(typeName: string): BlockType | undefined;
     static getAll(): BlockType[];
+}
+
+// @ts-ignore
+export class BlockVibrationPropertiesComponent extends BlockComponent {
+    private constructor();
+    static readonly componentId = "minecraft:vibration_properties";
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    getCanDampenVibrations(): boolean;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    getCanOccludeVibrations(): boolean;
 }
 
 // @ts-ignore
@@ -1432,6 +2308,18 @@ export class BlockVolumeBase {
     private constructor();
     getBlockLocationIterator(): BlockLocationIterator;
     getCapacity(): number;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     */
+    getClosest(count: number, location: Vector3): Vector3[];
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     */
+    getFarthest(count: number, location: Vector3): Vector3[];
     /**
      * @throws This function can throw errors.
      */
@@ -1474,6 +2362,22 @@ export class Camera {
      * @remarks This function can't be called in restricted-execution mode.
      *
      * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link InvalidEntityError}
+     */
+    addShake(shakeCameraOptions: CameraShakeOptions): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    attachToEntity(attachCameraOptions?: CameraAttachOptions): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
      */
     clear(): void;
     /**
@@ -1482,6 +2386,12 @@ export class Camera {
      * @throws This function can throw errors.
      */
     fade(fadeCameraOptions?: CameraFadeOptions): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    playAnimation(splineType: CatmullRomSpline | LinearSpline, cameraAnimationOptions: AnimationOptions): void;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -1509,11 +2419,27 @@ export class Camera {
      * @throws This function can throw errors.
      */
     setFov(fovCameraOptions?: CameraFovOptions): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidEntityError}
+     */
+    stopShaking(): void;
+}
+
+export class CatmullRomSpline {
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    controlPoints: Vector3[];
 }
 
 // @ts-ignore
 export class ClientSystemInfo extends SystemInfo {
     private constructor();
+    readonly locale: string;
     readonly maxRenderDistance: number;
     readonly platformType: PlatformType;
 }
@@ -1531,6 +2457,7 @@ export class Component {
 
 export class Container {
     private constructor();
+    readonly containerRules?: ContainerRules;
     /**
      * @throws This property can throw when used.
      */
@@ -1540,6 +2467,12 @@ export class Container {
      * @throws This property can throw when used.
      */
     readonly size: number;
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link InvalidContainerError}
+     */
+    readonly weight: number;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -1788,6 +2721,16 @@ export class ContainerSlot {
      *
      * {@link minecraftcommon.UnsupportedFunctionalityError}
      */
+    setDynamicProperties(values: Record<string, boolean | number | string | Vector3>): void;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link InvalidContainerSlotError}
+     *
+     * {@link minecraftcommon.UnsupportedFunctionalityError}
+     */
     setDynamicProperty(identifier: string, value?: boolean | number | string | Vector3): void;
     /**
      * @remarks This function can't be called in restricted-execution mode.
@@ -1865,6 +2808,12 @@ export class CustomComponentParameters {
     readonly params: unknown;
 }
 
+// @ts-ignore
+export class DamagedByEntityCondition extends LootItemCondition {
+    private constructor();
+    readonly entityType: string;
+}
+
 export class DataDrivenEntityTriggerAfterEvent {
     private constructor();
     readonly entity: Entity;
@@ -1899,6 +2848,47 @@ export class Dimension {
     readonly heightRange: minecraftcommon.NumberRange;
     readonly id: string;
     readonly localizationKey: string;
+    readonly poiManager: PoiManager;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link Error}
+     */
+    calculateClosestBiomeFromSeed(
+        pos: Vector3,
+        biomeToFind: BiomeType | string,
+        options?: BiomeSearchOptions,
+    ): Vector3 | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    cloneBlocks(
+        beginLocation: Vector3,
+        endLocation: Vector3,
+        destination: Vector3,
+        cloneMode: CloneMode,
+        filter?: BlockFilter,
+    ): void;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     *
+     * {@link UnloadedChunksError}
+     */
+    containsBiomes(volume: BlockVolumeBase, biomeFilter: BiomeFilter, isSuperset: boolean): boolean;
     /**
      * @throws This function can throw errors.
      *
@@ -1940,6 +2930,14 @@ export class Dimension {
      *
      * {@link LocationOutOfWorldBoundariesError}
      */
+    getBiome(location: Vector3): BiomeType;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
     getBlock(location: Vector3): Block | undefined;
     /**
      * @throws This function can throw errors.
@@ -1953,6 +2951,18 @@ export class Dimension {
      * @throws This function can throw errors.
      */
     getBlockFromRay(location: Vector3, direction: Vector3, options?: BlockRaycastOptions): BlockRaycastHit | undefined;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link Error}
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link UnloadedChunksError}
+     */
+    getBlocks(volume: BlockVolumeBase, options: BlockQueryOptions, allowUnloadedChunks?: boolean): ListBlockVolume;
     /**
      * @throws This function can throw errors.
      *
@@ -1977,6 +2987,14 @@ export class Dimension {
     /**
      * @throws This function can throw errors.
      *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     */
+    getLightLevel(location: Vector3): number;
+    /**
+     * @throws This function can throw errors.
+     *
      * {@link CommandError}
      *
      * {@link minecraftcommon.InvalidArgumentError}
@@ -1984,8 +3002,17 @@ export class Dimension {
     getPlayers(options?: EntityQueryOptions): Player[];
     /**
      * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     */
+    getSkyLightLevel(location: Vector3): number;
+    /**
+     * @throws This function can throw errors.
      */
     getTopmostBlock(locationXZ: VectorXZ, minHeight?: number): Block | undefined;
+    isChunkLoaded(location: Vector3): boolean;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -2090,6 +3117,38 @@ export class Dimension {
      * {@link LocationOutOfWorldBoundariesError}
      */
     spawnParticle(effectName: string, location: Vector3, molangVariables?: MolangVariableMap): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    spawnXp(location: Vector3, amount: number): void;
+}
+
+export class DimensionRegistry {
+    private constructor();
+    /**
+     * @remarks This function can be called in early-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link CustomDimensionAlreadyRegisteredError}
+     *
+     * {@link CustomDimensionInvalidRegistryError}
+     *
+     * {@link CustomDimensionNameError}
+     *
+     * {@link CustomDimensionReloadNewDimensionError}
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link NamespaceNameError}
+     */
+    registerCustomDimension(typeId: string): void;
 }
 
 export class DimensionType {
@@ -2190,6 +3249,17 @@ export class EffectTypes {
     static getAll(): EffectType[];
 }
 
+// @ts-ignore
+export class EmptyLootItem extends LootPoolEntry {
+    private constructor();
+}
+
+export class EnchantInfo {
+    private constructor();
+    readonly enchantment: string;
+    readonly range: minecraftcommon.NumberRange;
+}
+
 export class EnchantmentType {
     readonly id: string;
     readonly maxLevel: number;
@@ -2203,6 +3273,25 @@ export class EnchantmentTypes {
     private constructor();
     static get(enchantmentId: string): EnchantmentType | undefined;
     static getAll(): EnchantmentType[];
+}
+
+// @ts-ignore
+export class EnchantRandomEquipmentFunction extends LootItemFunction {
+    private constructor();
+    readonly chance: number;
+}
+
+// @ts-ignore
+export class EnchantRandomlyFunction extends LootItemFunction {
+    private constructor();
+    readonly treasure: boolean;
+}
+
+// @ts-ignore
+export class EnchantWithLevelsFunction extends LootItemFunction {
+    private constructor();
+    readonly levels: minecraftcommon.NumberRange;
+    readonly treasure: boolean;
 }
 
 export class Entity {
@@ -2278,6 +3367,14 @@ export class Entity {
     /**
      * @remarks This property can't be edited in restricted-execution mode.
      */
+    nameplateDepthTested: boolean;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    nameplateRenderDistance: number;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
     nameTag: string;
     readonly scoreboardIdentity?: ScoreboardIdentity;
     readonly typeId: string;
@@ -2293,6 +3390,20 @@ export class Entity {
      * {@link InvalidEntityError}
      */
     addEffect(effectType: EffectType | string, duration: number, options?: EntityEffectOptions): Effect | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link ContainerRulesError}
+     *
+     * {@link Error}
+     *
+     * {@link InvalidEntityComponentError}
+     *
+     * {@link InvalidEntityError}
+     */
+    addItem(itemStack: ItemStack): ItemStack | undefined;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -2362,7 +3473,25 @@ export class Entity {
      *
      * {@link InvalidEntityError}
      */
+    getAABB(): AABB;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidEntityError}
+     */
+    getAllBlocksStandingOn(options?: GetBlocksStandingOnOptions): Block[];
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidEntityError}
+     */
     getBlockFromViewDirection(options?: BlockRaycastOptions): BlockRaycastHit | undefined;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidEntityError}
+     */
+    getBlockStandingOn(options?: GetBlocksStandingOnOptions): Block | undefined;
     /**
      * @throws This function can throw errors.
      *
@@ -2426,6 +3555,14 @@ export class Entity {
      */
     getHeadLocation(): Vector3;
     /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidEntityError}
+     */
+    getItemInHandSlot(handSlot: HandSlot): ItemStack | undefined;
+    /**
      * @throws This function can throw errors.
      *
      * {@link InvalidEntityError}
@@ -2467,6 +3604,16 @@ export class Entity {
      * {@link InvalidEntityError}
      */
     hasTag(tag: string): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidEntityError}
+     */
+    isHoldingItem(predicate: (arg0: ItemStack) => boolean): boolean;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -2560,7 +3707,23 @@ export class Entity {
      *
      * {@link InvalidEntityError}
      */
+    setDynamicProperties(values: Record<string, boolean | number | string | Vector3>): void;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link InvalidEntityError}
+     */
     setDynamicProperty(identifier: string, value?: boolean | number | string | Vector3): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidEntityError}
+     */
+    setItemInHandSlot(handSlot: HandSlot, itemStack?: ItemStack): void;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -2818,10 +3981,61 @@ export class EntityComponent extends Component {
     readonly entity: Entity;
 }
 
+export class EntityContainerClosedAfterEvent {
+    private constructor();
+    readonly closeSource: ContainerAccessSource;
+    readonly entity: Entity;
+}
+
+export class EntityContainerClosedAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: EntityContainerClosedAfterEvent) => void,
+        options?: EntityContainerAccessEventOptions,
+    ): (arg0: EntityContainerClosedAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: EntityContainerClosedAfterEvent) => void): void;
+}
+
+export class EntityContainerOpenedAfterEvent {
+    private constructor();
+    readonly entity: Entity;
+    readonly openSource: ContainerAccessSource;
+}
+
+export class EntityContainerOpenedAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: EntityContainerOpenedAfterEvent) => void,
+        options?: EntityContainerAccessEventOptions,
+    ): (arg0: EntityContainerOpenedAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: EntityContainerOpenedAfterEvent) => void): void;
+}
+
 export class EntityDefinitionFeedItem {
     private constructor();
     readonly growth: number;
     readonly item: string;
+    readonly resultItem?: string;
 }
 
 export class EntityDieAfterEvent {
@@ -2847,6 +4061,18 @@ export class EntityDieAfterEventSignal {
      * This function can be called in early-execution mode.
      */
     unsubscribe(callback: (arg0: EntityDieAfterEvent) => void): void;
+}
+
+// @ts-ignore
+export class EntityEnderInventoryComponent extends EntityComponent {
+    private constructor();
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link InvalidEntityError}
+     */
+    readonly container: Container;
+    static readonly componentId = "minecraft:ender_inventory";
 }
 
 // @ts-ignore
@@ -2920,6 +4146,18 @@ export class EntityFrictionModifierComponent extends EntityComponent {
 }
 
 // @ts-ignore
+export class EntityHasMarkVariantCondition extends LootItemCondition {
+    private constructor();
+    readonly value: number;
+}
+
+// @ts-ignore
+export class EntityHasVariantCondition extends LootItemCondition {
+    private constructor();
+    readonly value: number;
+}
+
+// @ts-ignore
 export class EntityHealableComponent extends EntityComponent {
     private constructor();
     /**
@@ -2931,6 +4169,64 @@ export class EntityHealableComponent extends EntityComponent {
      * @throws This function can throw errors.
      */
     getFeedItems(): FeedItem[];
+}
+
+export class EntityHealAfterEvent {
+    private constructor();
+    readonly healedEntity: Entity;
+    readonly healing: number;
+    readonly healSource: EntityHealSource;
+}
+
+export class EntityHealAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: EntityHealAfterEvent) => void,
+        options?: EntityHealEventOptions,
+    ): (arg0: EntityHealAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: EntityHealAfterEvent) => void): void;
+}
+
+export class EntityHealBeforeEvent {
+    private constructor();
+    cancel: boolean;
+    readonly healedEntity: Entity;
+    healing: number;
+    readonly healSource: EntityHealSource;
+}
+
+export class EntityHealBeforeEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: EntityHealBeforeEvent) => void,
+        options?: EntityHealEventOptions,
+    ): (arg0: EntityHealBeforeEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: EntityHealBeforeEvent) => void): void;
+}
+
+export class EntityHealSource {
+    private constructor();
+    readonly cause: EntityHealCause;
 }
 
 export class EntityHealthChangedAfterEvent {
@@ -3028,6 +4324,52 @@ export class EntityHurtAfterEvent {
     readonly damage: number;
     readonly damageSource: EntityDamageSource;
     readonly hurtEntity: Entity;
+}
+
+export class EntityHurtAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: EntityHurtAfterEvent) => void,
+        options?: EntityHurtAfterEventOptions,
+    ): (arg0: EntityHurtAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: EntityHurtAfterEvent) => void): void;
+}
+
+export class EntityHurtBeforeEvent {
+    private constructor();
+    cancel: boolean;
+    damage: number;
+    readonly damageSource: EntityDamageSource;
+    readonly hurtEntity: Entity;
+}
+
+export class EntityHurtBeforeEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: EntityHurtBeforeEvent) => void,
+        options?: EntityHurtBeforeEventOptions,
+    ): (arg0: EntityHurtBeforeEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: EntityHurtBeforeEvent) => void): void;
 }
 
 // @ts-ignore
@@ -3141,6 +4483,18 @@ export class EntityIsStunnedComponent extends EntityComponent {
 // @ts-ignore
 export class EntityIsTamedComponent extends EntityComponent {
     private constructor();
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link InvalidEntityError}
+     */
+    readonly tamedToPlayer?: Player;
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link InvalidEntityError}
+     */
+    readonly tamedToPlayerId?: string;
     static readonly componentId = "minecraft:is_tamed";
 }
 
@@ -3152,6 +4506,88 @@ export class EntityItemComponent extends EntityComponent {
      */
     readonly itemStack: ItemStack;
     static readonly componentId = "minecraft:item";
+}
+
+export class EntityItemDropAfterEvent {
+    private constructor();
+    readonly entity: Entity;
+    readonly items: Entity[];
+}
+
+export class EntityItemDropAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: EntityItemDropAfterEvent) => void,
+        options?: EntityItemDropEventOptions,
+    ): (arg0: EntityItemDropAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: EntityItemDropAfterEvent) => void): void;
+}
+
+export class EntityItemPickupAfterEvent {
+    private constructor();
+    readonly entity: Entity;
+    readonly items: ItemStack[];
+}
+
+export class EntityItemPickupAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: EntityItemPickupAfterEvent) => void,
+        options?: EntityItemPickupEventOptions,
+    ): (arg0: EntityItemPickupAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: EntityItemPickupAfterEvent) => void): void;
+}
+
+export class EntityItemPickupBeforeEvent {
+    private constructor();
+    cancel: boolean;
+    readonly entity: Entity;
+    readonly item: Entity;
+}
+
+export class EntityItemPickupBeforeEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: EntityItemPickupBeforeEvent) => void,
+        options?: EntityItemPickupEventOptions,
+    ): (arg0: EntityItemPickupBeforeEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: EntityItemPickupBeforeEvent) => void): void;
+}
+
+// @ts-ignore
+export class EntityKilledCondition extends LootItemCondition {
+    private constructor();
+    readonly entityType: string;
 }
 
 // @ts-ignore
@@ -3689,6 +5125,54 @@ export class EntitySpawnAfterEventSignal {
     unsubscribe(callback: (arg0: EntitySpawnAfterEvent) => void): void;
 }
 
+export class EntityStartSneakingAfterEvent {
+    private constructor();
+    readonly entity: Entity;
+}
+
+export class EntityStartSneakingAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: EntityStartSneakingAfterEvent) => void,
+        options?: EntitySneakingChangedEventOptions,
+    ): (arg0: EntityStartSneakingAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: EntityStartSneakingAfterEvent) => void): void;
+}
+
+export class EntityStopSneakingAfterEvent {
+    private constructor();
+    readonly entity: Entity;
+}
+
+export class EntityStopSneakingAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: EntityStopSneakingAfterEvent) => void,
+        options?: EntitySneakingChangedEventOptions,
+    ): (arg0: EntityStopSneakingAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: EntityStopSneakingAfterEvent) => void): void;
+}
+
 // @ts-ignore
 export class EntityStrengthComponent extends EntityComponent {
     private constructor();
@@ -3735,6 +5219,57 @@ export class EntityTameableComponent extends EntityComponent {
     tame(player: Player): boolean;
 }
 
+export class EntityTamedAfterEvent {
+    private constructor();
+    readonly entity: Entity;
+    readonly tamingEntity: Entity;
+}
+
+export class EntityTamedAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: EntityTamedAfterEvent) => void,
+        options?: EntityTamedEventOptions,
+    ): (arg0: EntityTamedAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: EntityTamedAfterEvent) => void): void;
+}
+
+export class EntityTamedBeforeEvent {
+    private constructor();
+    cancel: boolean;
+    readonly entity: Entity;
+    readonly tamingEntity: Entity;
+}
+
+export class EntityTamedBeforeEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: EntityTamedBeforeEvent) => void,
+        options?: EntityTamedEventOptions,
+    ): (arg0: EntityTamedBeforeEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: EntityTamedBeforeEvent) => void): void;
+}
+
 // @ts-ignore
 export class EntityTameMountComponent extends EntityComponent {
     private constructor();
@@ -3772,6 +5307,7 @@ export class EntityTameMountComponent extends EntityComponent {
 export class EntityType {
     private constructor();
     readonly id: string;
+    readonly localizationKey: string;
 }
 
 // @ts-ignore
@@ -3800,6 +5336,32 @@ export class EntityUnderwaterMovementComponent extends EntityAttributeComponent 
     static readonly componentId = "minecraft:underwater_movement";
 }
 
+export class EntityUpgradeAfterEvent {
+    private constructor();
+    readonly entity: Entity;
+    readonly upgradeId: string;
+    getModifiers(): DefinitionModifier[];
+}
+
+export class EntityUpgradeAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: EntityUpgradeAfterEvent) => void,
+        options?: EntityDataDrivenTriggerEventOptions,
+    ): (arg0: EntityUpgradeAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: EntityUpgradeAfterEvent) => void): void;
+}
+
 // @ts-ignore
 export class EntityVariantComponent extends EntityComponent {
     private constructor();
@@ -3814,6 +5376,43 @@ export class EntityVariantComponent extends EntityComponent {
 export class EntityWantsJockeyComponent extends EntityComponent {
     private constructor();
     static readonly componentId = "minecraft:wants_jockey";
+}
+
+// @ts-ignore
+export class EntityWaypoint extends Waypoint {
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link InvalidWaypointError}
+     *
+     * {@link InvalidWaypointTextureSelectorError}
+     */
+    readonly entity: Entity;
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link InvalidWaypointError}
+     *
+     * {@link InvalidWaypointTextureSelectorError}
+     */
+    readonly entityRules: EntityVisibilityRules;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidWaypointTextureSelectorError}
+     */
+    constructor(
+        entity: Entity,
+        textureSelector: WaypointTextureSelector,
+        entityRules: EntityVisibilityRules,
+        color?: RGB,
+    );
+}
+
+// @ts-ignore
+export class ExplorationMapFunction extends LootItemFunction {
+    private constructor();
+    readonly destination: string;
 }
 
 export class ExplosionAfterEvent {
@@ -3862,10 +5461,16 @@ export class ExplosionBeforeEventSignal {
     unsubscribe(callback: (arg0: ExplosionBeforeEvent) => void): void;
 }
 
+// @ts-ignore
+export class ExplosionDecayFunction extends LootItemFunction {
+    private constructor();
+}
+
 export class FeedItem {
     private constructor();
     readonly healAmount: number;
     readonly item: string;
+    readonly resultItem?: string;
     getEffects(): FeedItemEffect[];
 }
 
@@ -3877,10 +5482,72 @@ export class FeedItemEffect {
     readonly name: string;
 }
 
+// @ts-ignore
+export class FillContainerFunction extends LootItemFunction {
+    private constructor();
+    readonly lootTable: string;
+}
+
 export class FluidContainer {
     private constructor();
     static readonly maxFillLevel = 6;
     static readonly minFillLevel = 0;
+}
+
+export class FogSettings {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidEntityError}
+     */
+    getStack(): string[];
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidEntityError}
+     */
+    getTags(): string[];
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidEntityError}
+     */
+    pop(tag?: string): string | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link FogSettingsError}
+     *
+     * {@link InvalidEntityError}
+     */
+    push(fogId: string, tag?: string): number;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidEntityError}
+     */
+    remove(tag?: string): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link FogSettingsError}
+     *
+     * {@link InvalidEntityError}
+     */
+    setStack(fogIds: string[], tag?: string): void;
 }
 
 export class GameRuleChangeAfterEvent {
@@ -4089,8 +5756,119 @@ export class InputInfo {
     getMovementVector(): Vector2;
 }
 
+// @ts-ignore
+export class IsBabyCondition extends LootItemCondition {
+    private constructor();
+}
+
 export class ISerializable {
     private constructor();
+}
+
+// @ts-ignore
+export class ItemBlockDynamicPropertiesComponent extends ItemComponent {
+    private constructor();
+    static readonly componentId = "minecraft:block_dynamic_properties";
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidItemStackError}
+     */
+    get(key: string): boolean | number | string | Vector3 | undefined;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidItemStackError}
+     */
+    set(key: string, value?: boolean | number | string | Vector3): void;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidItemStackError}
+     */
+    totalByteCount(): number;
+}
+
+// @ts-ignore
+export class ItemBlockEntityStorageComponent extends ItemComponent {
+    private constructor();
+    static readonly componentId = "minecraft:block_entity_storage";
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidItemStackError}
+     */
+    getEntities(): BlockEntityStorageInfo[];
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidItemStackError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    release(entityId: string, location: DimensionLocation): Entity;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidItemStackError}
+     */
+    remove(entityId: string): void;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidItemStackError}
+     */
+    size(): number;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidItemStackError}
+     */
+    store(entity: Entity): string;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidItemStackError}
+     */
+    totalSize(): number;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link InvalidItemStackError}
+     *
+     * {@link LocationInUnloadedChunkError}
+     *
+     * {@link LocationOutOfWorldBoundariesError}
+     */
+    transfer(entityId: string, targetBlock: Block): void;
 }
 
 // @ts-ignore
@@ -4368,6 +6146,10 @@ export class ItemDurabilityComponent extends ItemComponent {
      * @throws This property can throw when used.
      */
     readonly maxDurability: number;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    unbreakable: boolean;
     static readonly componentId = "minecraft:durability";
     /**
      * @remarks This function can't be called in restricted-execution mode.
@@ -4497,6 +6279,40 @@ export class ItemFoodComponent extends ItemComponent {
     static readonly componentId = "minecraft:food";
 }
 
+// @ts-ignore
+export class ItemInventoryComponent extends ItemComponent {
+    private constructor();
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link InvalidContainerError}
+     */
+    readonly container: Container;
+    static readonly componentId = "minecraft:inventory";
+}
+
+// @ts-ignore
+export class ItemPotionComponent extends ItemComponent {
+    private constructor();
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link Error}
+     */
+    readonly potionDeliveryType: PotionDeliveryType;
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link Error}
+     */
+    readonly potionEffectType: PotionEffectType;
+    static readonly componentId = "minecraft:potion";
+}
+
 export class ItemReleaseUseAfterEvent {
     private constructor();
     readonly itemStack?: ItemStack;
@@ -4547,6 +6363,7 @@ export class ItemStack {
     nameTag?: string;
     readonly "type": ItemType;
     readonly typeId: string;
+    readonly weight: number;
     /**
      * @throws This function can throw errors.
      */
@@ -4585,6 +6402,14 @@ export class ItemStack {
      * @throws This function can throw errors.
      */
     setCanPlaceOn(blockIdentifiers?: string[]): void;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link minecraftcommon.UnsupportedFunctionalityError}
+     */
+    setDynamicProperties(values: Record<string, boolean | number | string | Vector3>): void;
     /**
      * @throws This function can throw errors.
      *
@@ -4701,6 +6526,7 @@ export class ItemStopUseOnAfterEventSignal {
 export class ItemType {
     private constructor();
     readonly id: string;
+    readonly localizationKey: string;
 }
 
 export class ItemTypes {
@@ -4762,6 +6588,22 @@ export class ItemUseOnEvent {
 }
 
 // @ts-ignore
+export class KilledByEntityCondition extends LootItemCondition {
+    private constructor();
+    readonly entityType: string;
+}
+
+// @ts-ignore
+export class KilledByPlayerCondition extends LootItemCondition {
+    private constructor();
+}
+
+// @ts-ignore
+export class KilledByPlayerOrPetsCondition extends LootItemCondition {
+    private constructor();
+}
+
+// @ts-ignore
 export class LeverActionAfterEvent extends BlockEvent {
     private constructor();
     readonly isPowered: boolean;
@@ -4784,11 +6626,134 @@ export class LeverActionAfterEventSignal {
     unsubscribe(callback: (arg0: LeverActionAfterEvent) => void): void;
 }
 
+export class LinearSpline {
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    controlPoints: Vector3[];
+}
+
 // @ts-ignore
 export class ListBlockVolume extends BlockVolumeBase {
     constructor(locations: Vector3[]);
     add(locations: Vector3[]): void;
     remove(locations: Vector3[]): void;
+}
+
+// @ts-ignore
+export class LocationWaypoint extends Waypoint {
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidWaypointTextureSelectorError}
+     */
+    constructor(dimensionLocation: DimensionLocation, textureSelector: WaypointTextureSelector, color?: RGB);
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setDimensionLocation(dimensionLocation: DimensionLocation): void;
+}
+
+export class LocatorBar {
+    private constructor();
+    readonly count: number;
+    readonly maxCount: number;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link InvalidWaypointError}
+     *
+     * {@link LocatorBarError}
+     */
+    addWaypoint(waypoint: Waypoint): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    getAllWaypoints(): Waypoint[];
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    hasWaypoint(waypoint: Waypoint): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     */
+    removeAllWaypoints(): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link LocatorBarError}
+     */
+    removeWaypoint(waypoint: Waypoint): void;
+}
+
+// @ts-ignore
+export class LootingEnchantFunction extends LootItemFunction {
+    private constructor();
+    readonly count: minecraftcommon.NumberRange;
+}
+
+// @ts-ignore
+export class LootItem extends LootPoolEntry {
+    private constructor();
+    readonly conditions: LootItemCondition[];
+    readonly functions: LootItemFunction[];
+    readonly name?: ItemType;
+}
+
+export class LootItemCondition {
+    private constructor();
+}
+
+export class LootItemFunction {
+    private constructor();
+    readonly conditions: LootItemCondition[];
+}
+
+export class LootPool {
+    private constructor();
+    readonly bonusRolls: minecraftcommon.NumberRange;
+    readonly conditions: LootItemCondition[];
+    readonly entries: LootPoolEntry[];
+    readonly rolls: minecraftcommon.NumberRange;
+    readonly tiers?: LootPoolTiers;
+}
+
+export class LootPoolEntry {
+    private constructor();
+    readonly quality: number;
+    readonly subTable?: LootPoolEntry;
+    readonly weight: number;
+}
+
+export class LootPoolTiers {
+    private constructor();
+    readonly bonusChance: number;
+    readonly bonusRolls: number;
+    readonly initialRange: number;
+}
+
+export class LootTable {
+    private constructor();
+    readonly path: string;
+    readonly pools: LootPool[];
+}
+
+// @ts-ignore
+export class LootTableEntry extends LootPoolEntry {
+    private constructor();
+    readonly lootTable: LootTable;
 }
 
 export class LootTableManager {
@@ -4812,6 +6777,26 @@ export class LootTableManager {
      */
     generateLootFromEntity(entity: Entity, tool?: ItemStack): ItemStack[] | undefined;
     generateLootFromEntityType(entityType: EntityType, tool?: ItemStack): ItemStack[] | undefined;
+    generateLootFromTable(lootTable: LootTable, tool?: ItemStack): ItemStack[] | undefined;
+    getLootTable(path: string): LootTable | undefined;
+}
+
+// @ts-ignore
+export class LootTableReference extends LootPoolEntry {
+    private constructor();
+    readonly path: string;
+}
+
+// @ts-ignore
+export class MatchToolCondition extends LootItemCondition {
+    private constructor();
+    readonly count: minecraftcommon.NumberRange;
+    readonly durability: minecraftcommon.NumberRange;
+    readonly enchantments: EnchantInfo[];
+    readonly itemName: string;
+    readonly itemTagsAll: string[];
+    readonly itemTagsAny: string[];
+    readonly itemTagsNone: string[];
 }
 
 export class MolangVariableMap {
@@ -4835,6 +6820,12 @@ export class MolangVariableMap {
      * @throws This function can throw errors.
      */
     setVector3(variableName: string, vector: Vector3): void;
+}
+
+// @ts-ignore
+export class PassengerOfEntityCondition extends LootItemCondition {
+    private constructor();
+    readonly entityType: string;
 }
 
 // @ts-ignore
@@ -4875,6 +6866,7 @@ export class Player extends Entity {
      * @remarks This property can't be edited in restricted-execution mode.
      */
     commandPermissionLevel: CommandPermissionLevel;
+    readonly fogSettings: FogSettings;
     /**
      * @throws This property can throw when used.
      *
@@ -4903,6 +6895,7 @@ export class Player extends Entity {
      * @throws This property can throw when used.
      */
     readonly level: number;
+    readonly locatorBar: LocatorBar;
     /**
      * @throws This property can throw when used.
      */
@@ -4947,6 +6940,13 @@ export class Player extends Entity {
      * @throws This function can throw errors.
      */
     clearPropertyOverridesForEntity(targetEntity: Entity | string): void;
+    getAimAssist(): PlayerAimAssist;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidEntityError}
+     */
+    getControlScheme(): ControlScheme;
     /**
      * @throws This function can throw errors.
      */
@@ -5009,6 +7009,18 @@ export class Player extends Entity {
      * @remarks This function can't be called in restricted-execution mode.
      *
      * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link InvalidEntityError}
+     */
+    setControlScheme(controlScheme?: ControlScheme): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
      */
     setGameMode(gameMode?: GameMode): void;
     /**
@@ -5051,6 +7063,29 @@ export class Player extends Entity {
      * @throws This function can throw errors.
      */
     stopMusic(): void;
+}
+
+export class PlayerAimAssist {
+    private constructor();
+    readonly settings?: PlayerAimAssistSettings;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link Error}
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link InvalidEntityError}
+     *
+     * {@link NamespaceNameError}
+     */
+    set(settings?: PlayerAimAssistSettings): void;
 }
 
 // @ts-ignore
@@ -5135,6 +7170,61 @@ export class PlayerButtonInputAfterEventSignal {
 }
 
 // @ts-ignore
+export class PlayerCancelBreakingBlockAfterEvent extends BlockEvent {
+    private constructor();
+    readonly blockPermutation: BlockPermutation;
+    readonly breakProgress: number;
+    readonly face: Direction;
+    readonly heldItemStack?: ItemStack;
+    readonly player: Player;
+}
+
+export class PlayerCancelBreakingBlockAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: PlayerCancelBreakingBlockAfterEvent) => void,
+        options?: PlayerBreakingBlockEventOptions,
+    ): (arg0: PlayerCancelBreakingBlockAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: PlayerCancelBreakingBlockAfterEvent) => void): void;
+}
+
+export class PlayerCraftRecipeAfterEvent {
+    private constructor();
+    readonly block?: Block;
+    readonly itemStack?: ItemStack;
+    readonly player: Player;
+}
+
+export class PlayerCraftRecipeAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: PlayerCraftRecipeAfterEvent) => void,
+        options?: PlayerCraftRecipeEventOptions,
+    ): (arg0: PlayerCraftRecipeAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: PlayerCraftRecipeAfterEvent) => void): void;
+}
+
+// @ts-ignore
 export class PlayerCursorInventoryComponent extends EntityComponent {
     private constructor();
     /**
@@ -5150,11 +7240,58 @@ export class PlayerCursorInventoryComponent extends EntityComponent {
     clear(): void;
 }
 
+export class PlayerCursorItemGrabAfterEvent {
+    private constructor();
+    readonly item: ItemStack;
+    readonly player: Player;
+}
+
+export class PlayerCursorItemGrabAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(callback: (arg0: PlayerCursorItemGrabAfterEvent) => void): (arg0: PlayerCursorItemGrabAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: PlayerCursorItemGrabAfterEvent) => void): void;
+}
+
+export class PlayerCursorItemReleaseAfterEvent {
+    private constructor();
+    readonly item: ItemStack;
+    readonly player: Player;
+}
+
+export class PlayerCursorItemReleaseAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: PlayerCursorItemReleaseAfterEvent) => void,
+    ): (arg0: PlayerCursorItemReleaseAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: PlayerCursorItemReleaseAfterEvent) => void): void;
+}
+
 export class PlayerDimensionChangeAfterEvent {
     private constructor();
     readonly fromDimension: Dimension;
     readonly fromLocation: Vector3;
     readonly player: Player;
+    readonly source: PlayerDimensionChangeSource;
     readonly toDimension: Dimension;
     readonly toLocation: Vector3;
 }
@@ -5598,6 +7735,226 @@ export class PlayerSpawnAfterEventSignal {
 }
 
 // @ts-ignore
+export class PlayerStartBreakingBlockAfterEvent extends BlockEvent {
+    private constructor();
+    readonly blockPermutation: BlockPermutation;
+    readonly face: Direction;
+    readonly heldItemStack?: ItemStack;
+    readonly player: Player;
+}
+
+export class PlayerStartBreakingBlockAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: PlayerStartBreakingBlockAfterEvent) => void,
+        options?: PlayerBreakingBlockEventOptions,
+    ): (arg0: PlayerStartBreakingBlockAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: PlayerStartBreakingBlockAfterEvent) => void): void;
+}
+
+export class PlayerSwingStartAfterEvent {
+    private constructor();
+    readonly heldItemStack?: ItemStack;
+    readonly player: Player;
+    readonly swingSource: EntitySwingSource;
+}
+
+export class PlayerSwingStartAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: PlayerSwingStartAfterEvent) => void,
+        options?: PlayerSwingEventOptions,
+    ): (arg0: PlayerSwingStartAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: PlayerSwingStartAfterEvent) => void): void;
+}
+
+// @ts-ignore
+export class PlayerWaypoint extends EntityWaypoint {
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link InvalidWaypointError}
+     *
+     * {@link InvalidWaypointTextureSelectorError}
+     */
+    readonly playerRules: PlayerVisibilityRules;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidWaypointTextureSelectorError}
+     */
+    constructor(
+        player: Player,
+        textureSelector: WaypointTextureSelector,
+        playerRules: PlayerVisibilityRules,
+        color?: RGB,
+    );
+}
+
+export class PoiBlockInstance {
+    private constructor();
+    readonly position: Vector3;
+    readonly tickets: number;
+    readonly "type": PoiBlockType;
+}
+
+export class PoiBlockManager {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    addTemporary(position: Vector3, poi: PoiBlockType | string | number): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    at(position: Vector3): PoiBlockType | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    exists(position: Vector3, filter: (arg0: PoiBlockType) => boolean | PoiNameFilter | PoiTagFilter): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    getInRange(
+        filter: (arg0: PoiBlockType) => boolean | PoiNameFilter | PoiTagFilter,
+        center: Vector3,
+        blockRadius: number,
+        occupancyFilter?: PoiBlockOccupancyFilter,
+    ): PoiBlockInstance[];
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    getInRangeSorted(
+        filter: (arg0: PoiBlockType) => boolean | PoiNameFilter | PoiTagFilter,
+        center: Vector3,
+        blockRadius: number,
+        occupancyFilter?: PoiBlockOccupancyFilter,
+    ): PoiDistancePair[];
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    getInSquare(
+        filter: (arg0: PoiBlockType) => boolean | PoiNameFilter | PoiTagFilter,
+        center: Vector3,
+        blockRadius: number,
+        occupancyFilter?: PoiBlockOccupancyFilter,
+    ): PoiBlockInstance[];
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    release(center: Vector3): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    take(
+        filter: (arg0: PoiBlockType) => boolean | PoiNameFilter | PoiTagFilter,
+        center: Vector3,
+        blockRadius: number,
+    ): Vector3 | undefined;
+}
+
+export class PoiBlockType {
+    private constructor();
+    readonly id: number;
+    readonly name: string;
+    readonly tickets: number;
+    readonly usableRange: number;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    equals(other: PoiBlockType): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    hasTag(tag: string): boolean;
+}
+
+export class PoiManager {
+    private constructor();
+    readonly blocks: PoiBlockManager;
+}
+
+export class PortalActivateAfterEvent {
+    private constructor();
+    readonly dimension: Dimension;
+    readonly location: Vector3;
+    readonly player?: Player;
+}
+
+export class PortalActivateAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(callback: (arg0: PortalActivateAfterEvent) => void): (arg0: PortalActivateAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: PortalActivateAfterEvent) => void): void;
+}
+
+export class PotionDeliveryType {
+    private constructor();
+    readonly id: string;
+}
+
+export class PotionEffectType {
+    private constructor();
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link minecraftcommon.EngineError}
+     */
+    readonly durationTicks?: number;
+    readonly id: string;
+}
+
+export class Potions {
+    private constructor();
+    static getAllDeliveryTypes(): PotionDeliveryType[];
+    static getAllEffectTypes(): PotionEffectType[];
+    static getDeliveryType(potionDeliveryId: string): PotionDeliveryType | undefined;
+    static getEffectType(potionEffectId: string): PotionEffectType | undefined;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link InvalidPotionDeliveryTypeError}
+     *
+     * {@link InvalidPotionEffectTypeError}
+     */
+    static resolve(
+        potionEffectType: PotionEffectType | string,
+        potionDeliveryType: PotionDeliveryType | string,
+    ): ItemStack;
+}
+
+// @ts-ignore
 export class PressurePlatePopAfterEvent extends BlockEvent {
     private constructor();
     readonly previousRedstonePower: number;
@@ -5642,6 +7999,41 @@ export class PressurePlatePushAfterEventSignal {
      * This function can be called in early-execution mode.
      */
     unsubscribe(callback: (arg0: PressurePlatePushAfterEvent) => void): void;
+}
+
+export class PrimitiveShape {
+    private constructor();
+    attachedTo?: Entity;
+    color: RGBA;
+    defaultVisibleToAll: boolean;
+    readonly dimension: Dimension;
+    readonly hasDuration: boolean;
+    hiddenFrom: Player[];
+    readonly location: Vector3;
+    maximumRenderDistance?: number;
+    rotation: Vector3;
+    scale: number;
+    timeLeft?: number;
+    readonly totalTimeLeft?: number;
+    visibleTo: Player[];
+    remove(): void;
+    setLocation(location: DimensionLocation | Vector3): void;
+}
+
+export class PrimitiveShapesManager {
+    private constructor();
+    readonly maxShapes: number;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link PrimitiveShapeError}
+     */
+    addText(text: TextPrimitive, dimension?: Dimension): void;
+    getShapes(options?: PrimitiveShapeQueryOptions): PrimitiveShape[];
+    removeAll(): void;
+    removeText(text: TextPrimitive): void;
 }
 
 export class ProjectileHitBlockAfterEvent {
@@ -5700,6 +8092,102 @@ export class ProjectileHitEntityAfterEventSignal {
      * This function can be called in early-execution mode.
      */
     unsubscribe(callback: (arg0: ProjectileHitEntityAfterEvent) => void): void;
+}
+
+// @ts-ignore
+export class RandomAuxValueFunction extends LootItemFunction {
+    private constructor();
+    readonly values: minecraftcommon.NumberRange;
+}
+
+// @ts-ignore
+export class RandomBlockStateFunction extends LootItemFunction {
+    private constructor();
+    readonly blockState: string;
+    readonly values: minecraftcommon.NumberRange;
+}
+
+// @ts-ignore
+export class RandomChanceCondition extends LootItemCondition {
+    private constructor();
+    readonly chance: number;
+}
+
+// @ts-ignore
+export class RandomChanceWithLootingCondition extends LootItemCondition {
+    private constructor();
+    readonly chance: number;
+    readonly lootingMultiplier: number;
+}
+
+// @ts-ignore
+export class RandomDifficultyChanceCondition extends LootItemCondition {
+    private constructor();
+    readonly chances: number[];
+}
+
+// @ts-ignore
+export class RandomDyeFunction extends LootItemFunction {
+    private constructor();
+}
+
+// @ts-ignore
+export class RandomRegionalDifficultyChanceCondition extends LootItemCondition {
+    private constructor();
+    readonly maxChance: number;
+}
+
+export class RecipeCraftingContext {
+    private constructor();
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link minecraftcommon.EngineError}
+     */
+    readonly inputSlotCount: number;
+    readonly isValid: boolean;
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link minecraftcommon.EngineError}
+     */
+    readonly validRecipes: string[];
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link minecraftcommon.EngineError}
+     */
+    getInputItem(slot: number): ItemStack | undefined;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link minecraftcommon.EngineError}
+     */
+    getOutputItem(): ItemStack | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link minecraftcommon.EngineError}
+     */
+    setInputItem(slot: number, item?: ItemStack): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link InvalidRecipeError}
+     */
+    setSelectedRecipe(recipeId: string): void;
 }
 
 export class Scoreboard {
@@ -5915,6 +8403,86 @@ export class Seat {
     readonly seatRotation: number;
 }
 
+// @ts-ignore
+export class SetArmorTrimFunction extends LootItemFunction {
+    private constructor();
+    readonly material: string;
+    readonly pattern: string;
+}
+
+// @ts-ignore
+export class SetBannerDetailsFunction extends LootItemFunction {
+    private constructor();
+    readonly "type": number;
+}
+
+// @ts-ignore
+export class SetBookContentsFunction extends LootItemFunction {
+    private constructor();
+    readonly author: string;
+    readonly pages: string[];
+    readonly title: string;
+}
+
+// @ts-ignore
+export class SetDataFromColorIndexFunction extends LootItemFunction {
+    private constructor();
+}
+
+// @ts-ignore
+export class SetItemCountFunction extends LootItemFunction {
+    private constructor();
+    readonly count: minecraftcommon.NumberRange;
+}
+
+// @ts-ignore
+export class SetItemDamageFunction extends LootItemFunction {
+    private constructor();
+    readonly damage: minecraftcommon.NumberRange;
+}
+
+// @ts-ignore
+export class SetItemDataFunction extends LootItemFunction {
+    private constructor();
+    readonly data: minecraftcommon.NumberRange;
+}
+
+// @ts-ignore
+export class SetItemLoreFunction extends LootItemFunction {
+    private constructor();
+    readonly lore: string[];
+}
+
+// @ts-ignore
+export class SetItemNameFunction extends LootItemFunction {
+    private constructor();
+    readonly name: string;
+}
+
+// @ts-ignore
+export class SetOminousBottleFunction extends LootItemFunction {
+    private constructor();
+    readonly amplifier: minecraftcommon.NumberRange;
+}
+
+// @ts-ignore
+export class SetPotionFunction extends LootItemFunction {
+    private constructor();
+    readonly id: string;
+}
+
+// @ts-ignore
+export class SetSpawnEggFunction extends LootItemFunction {
+    private constructor();
+    readonly id: string;
+}
+
+// @ts-ignore
+export class SetStewEffectFunction extends LootItemFunction {
+    private constructor();
+    readonly effects: number[];
+}
+
 export class ShutdownBeforeEventSignal {
     private constructor();
     /**
@@ -5935,12 +8503,104 @@ export class ShutdownEvent {
     private constructor();
 }
 
+// @ts-ignore
+export class SmeltItemFunction extends LootItemFunction {
+    private constructor();
+}
+
+export class SoundCompletedAfterEvent {
+    private constructor();
+    readonly soundInstanceId: string;
+}
+
+export class SoundCompletedAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(callback: (arg0: SoundCompletedAfterEvent) => void): (arg0: SoundCompletedAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: SoundCompletedAfterEvent) => void): void;
+}
+
 export class SoundDefinition {
     private constructor();
+    readonly durationInfo?: SoundDefinitionDurationInfo;
+    readonly musicInfo?: SoundDefinitionMusicInfo;
+    readonly soundEventId: string;
+    readonly tags?: Record<string, string[]>;
+}
+
+export class SoundDefinitionRegistry {
+    private constructor();
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     */
+    getDefinitions(filter?: SoundDefinitionFilter): SoundDefinition[];
+}
+
+export class SoundDurationInfo {
+    private constructor();
+    readonly duration: number;
+    readonly isActive: boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    getPlaybackPosition(): number;
 }
 
 export class SoundInstance {
     private constructor();
+    readonly durationInfo?: SoundDurationInfo;
+    readonly id: string;
+    readonly recipient?: Player;
+    readonly soundEventId: string;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    fade(duration: number, targetVolume: number): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    pause(): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    resume(): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     */
+    seekTo(seconds: number): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setPitch(pitch: number): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setVolume(volume: number): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    stop(): void;
+}
+
+// @ts-ignore
+export class SpecificEnchantFunction extends LootItemFunction {
+    private constructor();
+    readonly enchantments: EnchantInfo[];
 }
 
 export class StartupBeforeEventSignal {
@@ -5972,7 +8632,15 @@ export class StartupEvent {
     /**
      * @remarks This property can be read in early-execution mode.
      */
+    readonly dimensionRegistry: DimensionRegistry;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
     readonly itemComponentRegistry: ItemComponentRegistry;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly worldClockRegistry: WorldClockRegistry;
 }
 
 // @ts-ignore
@@ -6072,6 +8740,10 @@ export class StructureManager {
      * @remarks This function can't be called in restricted-execution mode.
      */
     get(identifier: string): Structure | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    getPackStructureIds(): string[];
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
@@ -6239,6 +8911,101 @@ export class TargetBlockHitAfterEventSignal {
     unsubscribe(callback: (arg0: TargetBlockHitAfterEvent) => void): void;
 }
 
+// @ts-ignore
+export class TextPrimitive extends PrimitiveShape {
+    backfaceVisible: boolean;
+    backgroundColorOverride?: RGBA;
+    depthTest: boolean;
+    lineGapHeight: number;
+    readonly text: RawMessage | string;
+    textBackfaceVisible: boolean;
+    useRotation: boolean;
+    constructor(location: DimensionLocation | Vector3, text: RawMessage | string);
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link RawMessageError}
+     */
+    setText(text: RawMessage | string): void;
+}
+
+export class TickingAreaManager {
+    private constructor();
+    readonly chunkCount: number;
+    readonly maxChunkCount: number;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link TickingAreaError}
+     */
+    createTickingArea(identifier: string, options: TickingAreaOptions): Promise<void>;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     */
+    getAllTickingAreas(): TickingArea[];
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     */
+    getTickingArea(identifier: string | TickingArea): TickingArea | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    hasCapacity(options: TickingAreaOptions): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    hasTickingArea(identifier: string): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     */
+    removeAllTickingAreas(): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link TickingAreaError}
+     */
+    removeTickingArea(identifier: string | TickingArea): void;
+}
+
+export class TimeMarker {
+    private constructor();
+    readonly name: string;
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link WorldClockInvalidTimeMarkerError}
+     */
+    readonly period?: number;
+    /**
+     * @throws This property can throw when used.
+     *
+     * {@link WorldClockInvalidTimeMarkerError}
+     */
+    readonly time: number;
+}
+
 export class Trigger {
     eventName: string;
     constructor(eventName: string);
@@ -6265,6 +9032,37 @@ export class TripWireTripAfterEventSignal {
      * This function can be called in early-execution mode.
      */
     unsubscribe(callback: (arg0: TripWireTripAfterEvent) => void): void;
+}
+
+export class Waypoint {
+    private constructor();
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    color?: RGB;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    isEnabled: boolean;
+    readonly isValid: boolean;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    textureSelector: WaypointTextureSelector;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidWaypointError}
+     *
+     * {@link InvalidWaypointTextureSelectorError}
+     */
+    getDimensionLocation(): DimensionLocation;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    remove(): void;
 }
 
 export class WeatherChangeAfterEvent {
@@ -6326,10 +9124,15 @@ export class World {
     readonly beforeEvents: WorldBeforeEvents;
     readonly gameRules: GameRules;
     readonly isHardcore: boolean;
+    readonly primitiveShapesManager: PrimitiveShapesManager;
     readonly scoreboard: Scoreboard;
+    readonly seed: string;
+    readonly soundDefinitionRegistry: SoundDefinitionRegistry;
     readonly structureManager: StructureManager;
+    readonly tickingAreaManager: TickingAreaManager;
     clearDynamicProperties(): void;
     getAbsoluteTime(): number;
+    getAimAssist(): AimAssistRegistry;
     /**
      * @throws This function can throw errors.
      *
@@ -6338,6 +9141,12 @@ export class World {
      * {@link minecraftcommon.InvalidArgumentError}
      */
     getAllPlayers(): Player[];
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link WorldClockNotFoundError}
+     */
+    getClock(name: string): WorldClock;
     getDay(): number;
     getDefaultSpawnLocation(): Vector3;
     getDifficulty(): Difficulty;
@@ -6354,6 +9163,10 @@ export class World {
     getEntity(id: string): Entity | undefined;
     getLootTableManager(): LootTableManager;
     getMoonPhase(): MoonPhase;
+    /**
+     * @remarks This function can be called in early-execution mode.
+     */
+    getPackSettings(): Record<string, string[] | boolean | number | string>;
     /**
      * @throws This function can throw errors.
      *
@@ -6406,6 +9219,12 @@ export class World {
      *
      * {@link minecraftcommon.ArgumentOutOfBoundsError}
      */
+    setDynamicProperties(values: Record<string, boolean | number | string | Vector3>): void;
+    /**
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     */
     setDynamicProperty(identifier: string, value?: boolean | number | string | Vector3): void;
     /**
      * @remarks This function can't be called in restricted-execution mode.
@@ -6421,6 +9240,14 @@ export class World {
 
 export class WorldAfterEvents {
     private constructor();
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly blockContainerClosed: BlockContainerClosedAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly blockContainerOpened: BlockContainerOpenedAfterEventSignal;
     /**
      * @remarks This property can be read in early-execution mode.
      */
@@ -6440,7 +9267,19 @@ export class WorldAfterEvents {
     /**
      * @remarks This property can be read in early-execution mode.
      */
+    readonly entityContainerClosed: EntityContainerClosedAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly entityContainerOpened: EntityContainerOpenedAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
     readonly entityDie: EntityDieAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly entityHeal: EntityHealAfterEventSignal;
     /**
      * @remarks This property can be read in early-execution mode.
      */
@@ -6456,6 +9295,18 @@ export class WorldAfterEvents {
     /**
      * @remarks This property can be read in early-execution mode.
      */
+    readonly entityHurt: EntityHurtAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly entityItemDrop: EntityItemDropAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly entityItemPickup: EntityItemPickupAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
     readonly entityLoad: EntityLoadAfterEventSignal;
     /**
      * @remarks This property can be read in early-execution mode.
@@ -6465,6 +9316,22 @@ export class WorldAfterEvents {
      * @remarks This property can be read in early-execution mode.
      */
     readonly entitySpawn: EntitySpawnAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly entityStartSneaking: EntityStartSneakingAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly entityStopSneaking: EntityStopSneakingAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly entityTamed: EntityTamedAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly entityUpgrade: EntityUpgradeAfterEventSignal;
     /**
      * @remarks This property can be read in early-execution mode.
      */
@@ -6520,6 +9387,22 @@ export class WorldAfterEvents {
     /**
      * @remarks This property can be read in early-execution mode.
      */
+    readonly playerCancelBreakingBlock: PlayerCancelBreakingBlockAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly playerCraftRecipe: PlayerCraftRecipeAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly playerCursorItemGrab: PlayerCursorItemGrabAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly playerCursorItemRelease: PlayerCursorItemReleaseAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
     readonly playerDimensionChange: PlayerDimensionChangeAfterEventSignal;
     /**
      * @remarks This property can be read in early-execution mode.
@@ -6572,6 +9455,18 @@ export class WorldAfterEvents {
     /**
      * @remarks This property can be read in early-execution mode.
      */
+    readonly playerStartBreakingBlock: PlayerStartBreakingBlockAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly playerSwingStart: PlayerSwingStartAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly portalActivate: PortalActivateAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
     readonly pressurePlatePop: PressurePlatePopAfterEventSignal;
     /**
      * @remarks This property can be read in early-execution mode.
@@ -6588,6 +9483,10 @@ export class WorldAfterEvents {
     /**
      * @remarks This property can be read in early-execution mode.
      */
+    readonly soundCompleted: SoundCompletedAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
     readonly targetBlockHit: TargetBlockHitAfterEventSignal;
     /**
      * @remarks This property can be read in early-execution mode.
@@ -6597,6 +9496,22 @@ export class WorldAfterEvents {
      * @remarks This property can be read in early-execution mode.
      */
     readonly weatherChange: WeatherChangeAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly worldClockOnPaused: WorldClockOnPausedAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly worldClockOnResumed: WorldClockOnResumedAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly worldClockOnTimeMarker: WorldClockOnTimeMarkerAfterEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly worldClockOnTimeModified: WorldClockOnTimeModifiedAfterEventSignal;
     /**
      * @remarks This property can be read in early-execution mode.
      */
@@ -6612,7 +9527,23 @@ export class WorldBeforeEvents {
     /**
      * @remarks This property can be read in early-execution mode.
      */
+    readonly entityHeal: EntityHealBeforeEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly entityHurt: EntityHurtBeforeEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly entityItemPickup: EntityItemPickupBeforeEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
     readonly entityRemove: EntityRemoveBeforeEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly entityTamed: EntityTamedBeforeEventSignal;
     /**
      * @remarks This property can be read in early-execution mode.
      */
@@ -6645,6 +9576,209 @@ export class WorldBeforeEvents {
      * @remarks This property can be read in early-execution mode.
      */
     readonly weatherChange: WeatherChangeBeforeEventSignal;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly worldClockOnRestart: WorldClockOnRestartBeforeEventSignal;
+}
+
+export class WorldClock {
+    private constructor();
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    isPaused: boolean;
+    readonly name: string;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    time: number;
+    readonly timeMarkers: TimeMarker[];
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link WorldClockAddTimeMarkerError}
+     */
+    addTimeMarker(timeMarkerOptions: TimeMarkerOptions): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link WorldClockRemoveMinecraftTimeMarkerError}
+     *
+     * {@link WorldClockTimeMarkerNotFoundError}
+     */
+    removeTimeMarker(timeMarker: string | TimeMarker): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link WorldClockRewindError}
+     *
+     * {@link WorldClockTimeMarkerNotFoundError}
+     */
+    rewindTo(timeMarker: string | TimeMarker): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link WorldClockTimeMarkerNotFoundError}
+     */
+    set(timeMarker: string | TimeMarker): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link WorldClockTimeMarkerNotFoundError}
+     */
+    skipTo(timeMarker: string | TimeMarker): void;
+}
+
+export class WorldClockOnPausedAfterEvent {
+    private constructor();
+    readonly clock: WorldClock;
+}
+
+export class WorldClockOnPausedAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: WorldClockOnPausedAfterEvent) => void,
+        options?: WorldClockEventOptions,
+    ): (arg0: WorldClockOnPausedAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: WorldClockOnPausedAfterEvent) => void): void;
+}
+
+export class WorldClockOnRestartBeforeEvent {
+    private constructor();
+    cancel: boolean;
+    readonly clock: WorldClock;
+    newTime: number;
+}
+
+export class WorldClockOnRestartBeforeEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: WorldClockOnRestartBeforeEvent) => void,
+        options?: WorldClockEventOptions,
+    ): (arg0: WorldClockOnRestartBeforeEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: WorldClockOnRestartBeforeEvent) => void): void;
+}
+
+export class WorldClockOnResumedAfterEvent {
+    private constructor();
+    readonly clock: WorldClock;
+}
+
+export class WorldClockOnResumedAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: WorldClockOnResumedAfterEvent) => void,
+        options?: WorldClockEventOptions,
+    ): (arg0: WorldClockOnResumedAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: WorldClockOnResumedAfterEvent) => void): void;
+}
+
+export class WorldClockOnTimeMarkerAfterEvent {
+    private constructor();
+    readonly clock: WorldClock;
+    readonly timeMarker: TimeMarker;
+}
+
+export class WorldClockOnTimeMarkerAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: WorldClockOnTimeMarkerAfterEvent) => void,
+        options?: WorldClockTimeMarkerEventOptions,
+    ): (arg0: WorldClockOnTimeMarkerAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: WorldClockOnTimeMarkerAfterEvent) => void): void;
+}
+
+export class WorldClockOnTimeModifiedAfterEvent {
+    private constructor();
+    readonly clock: WorldClock;
+}
+
+export class WorldClockOnTimeModifiedAfterEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    subscribe(
+        callback: (arg0: WorldClockOnTimeModifiedAfterEvent) => void,
+        options?: WorldClockEventOptions,
+    ): (arg0: WorldClockOnTimeModifiedAfterEvent) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * This function can be called in early-execution mode.
+     */
+    unsubscribe(callback: (arg0: WorldClockOnTimeModifiedAfterEvent) => void): void;
+}
+
+export class WorldClockRegistry {
+    private constructor();
+    /**
+     * @remarks This function can be called in early-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link WorldClockInvalidRegistryError}
+     *
+     * {@link WorldClockRegistrationError}
+     *
+     * {@link WorldClockReloadNewWorldClockError}
+     *
+     * {@link WorldClockReloadTimeMarkerError}
+     */
+    registerClock(name: string, registrationOptions?: WorldClockRegistrationOptions): void;
 }
 
 export class WorldLoadAfterEvent {
@@ -6667,9 +9801,35 @@ export class WorldLoadAfterEventSignal {
     unsubscribe(callback: (arg0: WorldLoadAfterEvent) => void): void;
 }
 
+export interface AABB {
+    center: Vector3;
+    extent: Vector3;
+}
+
+export interface AnimationOptions {
+    animation: SplineAnimation;
+    totalTimeSeconds: number;
+}
+
+export interface BiomeFilter {
+    excludeBiomes?: string[];
+    excludeTags?: string[];
+    includeBiomes?: string[];
+    includeTags?: string[];
+}
+
+export interface BiomeSearchOptions {
+    boundingSize?: Vector3;
+}
+
 export interface BlockBoundingBox {
     max: Vector3;
     min: Vector3;
+}
+
+export interface BlockContainerAccessEventOptions {
+    accessSourceFilter?: ContainerAccessSourceFilter;
+    blockFilter?: BlockFilter;
 }
 
 export interface BlockCustomComponent {
@@ -6677,7 +9837,15 @@ export interface BlockCustomComponent {
         arg0: BlockComponentPlayerPlaceBeforeEvent,
         arg1: CustomComponentParameters,
     ) => void;
+    onBlockStateChange?: (arg0: BlockComponentBlockStateChangeEvent, arg1: CustomComponentParameters) => void;
+    onBreak?: (arg0: BlockComponentBlockBreakEvent, arg1: CustomComponentParameters) => void;
+    onEntity?: (arg0: BlockComponentEntityEvent, arg1: CustomComponentParameters) => void;
     onEntityFallOn?: (arg0: BlockComponentEntityFallOnEvent, arg1: CustomComponentParameters) => void;
+    onNamedTick?: (arg0: BlockComponentNamedTickEvent, arg1: CustomComponentParameters) => void;
+    onNeighborChanged?: (
+        arg0: BlockComponentNeighborChangedAfterEvent,
+        arg1: CustomComponentParameters,
+    ) => void;
     onPlace?: (arg0: BlockComponentOnPlaceEvent, arg1: CustomComponentParameters) => void;
     onPlayerBreak?: (arg0: BlockComponentPlayerBreakEvent, arg1: CustomComponentParameters) => void;
     onPlayerInteract?: (arg0: BlockComponentPlayerInteractEvent, arg1: CustomComponentParameters) => void;
@@ -6713,6 +9881,13 @@ export interface BlockHitInformation {
     faceLocation: Vector3;
 }
 
+// @ts-ignore
+export interface BlockQueryOptions extends BlockFilter {
+    closest?: number;
+    farthest?: number;
+    location?: Vector3;
+}
+
 export interface BlockRaycastHit {
     block: Block;
     face: Direction;
@@ -6731,6 +9906,11 @@ export interface BlockSearchOptions extends BlockFilter {
     includeLiquidBlocks?: boolean;
     includePassableBlocks?: boolean;
     maxDistance?: number;
+}
+
+export interface CameraAttachOptions {
+    entity: Entity;
+    locator: EntityAttachPoint;
 }
 
 export interface CameraFadeOptions {
@@ -6777,9 +9957,30 @@ export interface CameraSetRotOptions {
     rotation: Vector2;
 }
 
+export interface CameraShakeOptions {
+    duration: number;
+    intensity: number;
+    type: CameraShakeType;
+}
+
 export interface CameraTargetOptions {
     offsetFromTargetCenter?: Vector3;
     targetEntity: Entity;
+}
+
+export interface ContainerAccessSource {
+    entity?: Entity;
+}
+
+export interface ContainerAccessSourceFilter {
+    entityFilter?: EntityFilter;
+}
+
+export interface ContainerRules {
+    allowedItems: string[];
+    allowNestedStorageItems: boolean;
+    bannedItems: string[];
+    weightLimit?: number;
 }
 
 export interface CustomCommand {
@@ -6799,6 +10000,12 @@ export interface CustomCommandParameter {
 export interface CustomCommandResult {
     message?: string;
     status: CustomCommandStatus;
+}
+
+export interface CustomTexture {
+    iconHeight: number;
+    iconWidth: number;
+    path: string;
 }
 
 export interface DefinitionModifier {
@@ -6831,6 +10038,11 @@ export interface EntityApplyDamageByProjectileOptions {
 export interface EntityApplyDamageOptions {
     cause: EntityDamageCause;
     damagingEntity?: Entity;
+}
+
+export interface EntityContainerAccessEventOptions {
+    accessSourceFilter?: ContainerAccessSourceFilter;
+    entityFilter?: EntityFilter;
 }
 
 export interface EntityDamageSource {
@@ -6876,8 +10088,35 @@ export interface EntityFilter {
     type?: string;
 }
 
+export interface EntityHealEventOptions {
+    allowedHealCauses?: EntityHealCause[];
+    entityFilter?: EntityFilter;
+}
+
 export interface EntityHitInformation {
     entity?: Entity;
+}
+
+export interface EntityHurtAfterEventOptions {
+    allowedDamageCauses?: EntityDamageCause[];
+    entities?: Entity[];
+    entityFilter?: EntityFilter;
+    entityTypes?: string[];
+}
+
+export interface EntityHurtBeforeEventOptions {
+    allowedDamageCauses?: EntityDamageCause[];
+    entityFilter?: EntityFilter;
+}
+
+export interface EntityItemDropEventOptions {
+    entityFilter?: EntityFilter;
+    itemFilter?: ItemFilter;
+}
+
+export interface EntityItemPickupEventOptions {
+    entityFilter?: EntityFilter;
+    itemFilter?: ItemFilter;
 }
 
 // @ts-ignore
@@ -6925,6 +10164,21 @@ export interface EntityRaycastOptions extends EntityFilter {
     maxDistance?: number;
 }
 
+export interface EntitySneakingChangedEventOptions {
+    entityFilter?: EntityFilter;
+}
+
+export interface EntityTamedEventOptions {
+    entityFilter?: EntityFilter;
+    tamingEntityFilter?: EntityFilter;
+}
+
+export interface EntityVisibilityRules {
+    showDead?: boolean;
+    showInvisible?: boolean;
+    showSneaking?: boolean;
+}
+
 export interface EqualsComparison {
     equals: boolean | number | string;
 }
@@ -6934,6 +10188,11 @@ export interface ExplosionOptions {
     breaksBlocks?: boolean;
     causesFire?: boolean;
     source?: Entity;
+}
+
+export interface GetBlocksStandingOnOptions {
+    blockFilter?: BlockFilter;
+    ignoreThinBlocks?: boolean;
 }
 
 export interface GreaterThanComparison {
@@ -6976,15 +10235,21 @@ export interface ItemCustomComponent {
     onUseOn?: (arg0: ItemComponentUseOnEvent, arg1: CustomComponentParameters) => void;
 }
 
+export interface ItemFilter {
+    includeTypes?: (ItemType | string)[];
+}
+
 export interface JigsawPlaceOptions {
     includeEntities?: boolean;
     keepJigsaws?: boolean;
+    liquidSettings?: LiquidSettings;
 }
 
 export interface JigsawStructurePlaceOptions {
     ignoreStartHeight?: boolean;
     includeEntities?: boolean;
     keepJigsaws?: boolean;
+    liquidSettings?: LiquidSettings;
 }
 
 export interface LessThanComparison {
@@ -7001,6 +10266,12 @@ export interface MusicOptions {
     volume?: number;
 }
 
+export interface NeighborChange {
+    blockPermutation: BlockPermutation;
+    direction: Direction;
+    previousPermutation: BlockPermutation;
+}
+
 export interface NotEqualsComparison {
     notEquals: boolean | number | string;
 }
@@ -7013,10 +10284,67 @@ export interface PlayAnimationOptions {
     stopExpression?: string;
 }
 
+export interface PlayerAimAssistSettings {
+    distance?: number;
+    presetId: string;
+    targetMode?: AimAssistTargetMode;
+    viewAngle?: Vector2;
+}
+
+export interface PlayerBreakingBlockEventOptions {
+    blockFilter?: BlockFilter;
+    playerFilter?: EntityFilter;
+}
+
+export interface PlayerCraftRecipeEventOptions {
+    blockFilter?: BlockFilter;
+    itemFilter?: ItemFilter;
+    playerFilter?: EntityFilter;
+}
+
 export interface PlayerSoundOptions {
     location?: Vector3;
+    loopCount?: number;
     pitch?: number;
     volume?: number;
+}
+
+export interface PlayerSwingEventOptions {
+    heldItemOption?: HeldItemOption;
+    swingSource?: EntitySwingSource;
+}
+
+// @ts-ignore
+export interface PlayerVisibilityRules extends EntityVisibilityRules {
+    showHidden?: boolean;
+    showSpectator?: boolean;
+    showSpectatorToSpectator?: boolean;
+}
+
+export interface PoiDistancePair {
+    distance: number;
+    poi: PoiBlockInstance;
+}
+
+export interface PoiNameFilter {
+    name: string;
+}
+
+export interface PoiTagFilter {
+    tags: string[];
+}
+
+export interface PrimitiveShapeQueryOptions {
+    attachedTo?: Entity;
+    location?: Vector3;
+    maxDistance?: number;
+    minDistance?: number;
+}
+
+export interface ProgressKeyFrame {
+    alpha: number;
+    easingFunc?: EasingType;
+    timeSeconds: number;
 }
 
 export interface ProjectileShootOptions {
@@ -7056,6 +10384,17 @@ export interface RGBA extends RGB {
     alpha: number;
 }
 
+export interface RotationKeyFrame {
+    easingFunc?: EasingType;
+    rotation: Vector3;
+    timeSeconds: number;
+}
+
+export interface ScheduledNamedTick {
+    eventName: string;
+    tickDelay: number;
+}
+
 export interface ScoreboardObjectiveDisplayOptions {
     objective: ScoreboardObjective;
     sortOrder?: ObjectiveSortOrder;
@@ -7065,8 +10404,36 @@ export interface ScriptEventMessageFilterOptions {
     namespaces: string[];
 }
 
+export interface SoundDefinitionDurationInfo {
+    duration: number;
+}
+
+export interface SoundDefinitionFilter {
+    artists?: string[];
+    genres?: string[];
+    maxDuration?: number;
+    minDuration?: number;
+    moods?: string[];
+    tags?: Record<string, string[]>;
+    titles?: string[];
+}
+
+export interface SoundDefinitionMusicInfo {
+    artist?: string;
+    genres?: string[];
+    moods?: string[];
+    title?: string;
+}
+
 export interface SpawnEntityOptions {
+    initialPersistence?: boolean;
+    initialRotation?: number;
     spawnEvent?: string;
+}
+
+export interface SplineAnimation {
+    progressKeyFrames: ProgressKeyFrame[];
+    rotationKeyFrames: RotationKeyFrame[];
 }
 
 export interface StructureCreateOptions {
@@ -7091,8 +10458,29 @@ export interface TeleportOptions {
     checkForBlocks?: boolean;
     dimension?: Dimension;
     facingLocation?: Vector3;
+    forceProvidedPositionOnDimensionChange?: boolean;
     keepVelocity?: boolean;
     rotation?: Vector2;
+}
+
+export interface TickingArea {
+    boundingBox: BlockBoundingBox;
+    chunkCount: number;
+    dimension: Dimension;
+    identifier: string;
+    isFullyLoaded: boolean;
+}
+
+export interface TickingAreaOptions {
+    dimension: Dimension;
+    from: Vector3;
+    to: Vector3;
+}
+
+export interface TimeMarkerOptions {
+    name: string;
+    period?: number;
+    time: number;
 }
 
 export interface TitleDisplayOptions {
@@ -7118,7 +10506,32 @@ export interface VectorXZ {
     z: number;
 }
 
+export interface WaypointTextureBounds {
+    lowerBound: number;
+    texture: CustomTexture | WaypointTexture;
+    upperBound?: number;
+}
+
+export interface WaypointTextureSelector {
+    textureBoundsList: WaypointTextureBounds[];
+}
+
+export interface WorldClockEventOptions {
+    clock: string;
+}
+
+export interface WorldClockRegistrationOptions {
+    timeMarkers?: TimeMarkerOptions[];
+}
+
+export interface WorldClockTimeMarkerEventOptions {
+    clock: string;
+    timeMarker?: string;
+}
+
 export interface WorldSoundOptions {
+    isBroadcast?: boolean;
+    loopCount?: number;
     pitch?: number;
     volume?: number;
 }
@@ -7173,6 +10586,10 @@ export class CommandError extends Error {
 // @ts-ignore
 export class ContainerRulesError extends Error {
     private constructor();
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly reason: ContainerRulesErrorReason;
 }
 
 // @ts-ignore
@@ -7199,6 +10616,26 @@ export class CustomComponentNameError extends Error {
 }
 
 // @ts-ignore
+export class CustomDimensionAlreadyRegisteredError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class CustomDimensionInvalidRegistryError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class CustomDimensionNameError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class CustomDimensionReloadNewDimensionError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
 export class EnchantmentLevelOutOfBoundsError extends Error {
     private constructor();
 }
@@ -7219,12 +10656,27 @@ export class EntitySpawnError extends Error {
 }
 
 // @ts-ignore
+export class FogSettingsError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class InvalidBlockComponentError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
 export class InvalidContainerError extends Error {
     private constructor();
 }
 
 // @ts-ignore
 export class InvalidContainerSlotError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class InvalidEntityComponentError extends Error {
     private constructor();
 }
 
@@ -7256,7 +10708,36 @@ export class InvalidIteratorError extends Error {
 }
 
 // @ts-ignore
+export class InvalidPotionDeliveryTypeError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class InvalidPotionEffectTypeError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class InvalidRecipeError extends Error {
+    private constructor();
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly recipeId: string;
+}
+
+// @ts-ignore
 export class InvalidStructureError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class InvalidWaypointError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class InvalidWaypointTextureSelectorError extends Error {
     private constructor();
 }
 
@@ -7291,6 +10772,15 @@ export class LocationOutOfWorldBoundariesError extends Error {
 }
 
 // @ts-ignore
+export class LocatorBarError extends Error {
+    private constructor();
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly reason: LocatorBarErrorReason;
+}
+
+// @ts-ignore
 export class NamespaceNameError extends Error {
     private constructor();
     /**
@@ -7305,12 +10795,76 @@ export class PlaceJigsawError extends Error {
 }
 
 // @ts-ignore
+export class PrimitiveShapeError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
 export class RawMessageError extends Error {
     private constructor();
 }
 
 // @ts-ignore
+export class TickingAreaError extends Error {
+    private constructor();
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly reason: TickingAreaErrorReason;
+}
+
+// @ts-ignore
 export class UnloadedChunksError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class WorldClockAddTimeMarkerError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class WorldClockInvalidRegistryError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class WorldClockInvalidTimeMarkerError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class WorldClockNotFoundError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class WorldClockRegistrationError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class WorldClockReloadNewWorldClockError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class WorldClockReloadTimeMarkerError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class WorldClockRemoveMinecraftTimeMarkerError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class WorldClockRewindError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class WorldClockTimeMarkerNotFoundError extends Error {
     private constructor();
 }
 

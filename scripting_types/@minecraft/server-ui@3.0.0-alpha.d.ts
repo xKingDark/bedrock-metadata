@@ -17,6 +17,11 @@ export enum DataDrivenScreenClosedReason {
     UserBusy     = "UserBusy",
 }
 
+export enum DataStoreErrorReason {
+    IdAlreadyInUse = "IdAlreadyInUse",
+    IdMismatch     = "IdMismatch",
+}
+
 export enum FormCancelationReason {
     UserBusy   = "UserBusy",
     UserClosed = "UserClosed",
@@ -234,6 +239,41 @@ export class CustomForm {
         toggled: ObservableBoolean,
         options?: ToggleOptions,
     ): CustomForm;
+}
+
+export class DataStore {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link minecraftserver.InvalidEntityError}
+     */
+    setVariable(
+        name: string,
+        value?: boolean | number | ObservableBoolean | ObservableNumber | ObservableString | string,
+    ): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link DataStoreError}
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link minecraftserver.InvalidEntityError}
+     */
+    static get(player: minecraftserver.Player, id: string): DataStore;
 }
 
 export class Form {
@@ -748,6 +788,23 @@ export interface UIRawMessage {
     text?: string;
     translate?: string;
     with?: string[] | UIRawMessage;
+}
+
+// @ts-ignore
+export class DataStoreError extends Error {
+    private constructor();
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly dataStoreId: string;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly existingDataStoreId: string;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly reason: DataStoreErrorReason;
 }
 
 // @ts-ignore

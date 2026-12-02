@@ -404,6 +404,14 @@
             ]
         },
         {
+            "name": "down",
+            "type": "boolean",
+            "values": [
+                { "value": false },
+                { "value": true }
+            ]
+        },
+        {
             "name": "drag_down",
             "type": "boolean",
             "values": [
@@ -420,6 +428,14 @@
                 { "value": "middle" },
                 { "value": "base" },
                 { "value": "merge" }
+            ]
+        },
+        {
+            "name": "east",
+            "type": "boolean",
+            "values": [
+                { "value": false },
+                { "value": true }
             ]
         },
         {
@@ -799,6 +815,14 @@
             ]
         },
         {
+            "name": "north",
+            "type": "boolean",
+            "values": [
+                { "value": false },
+                { "value": true }
+            ]
+        },
+        {
             "name": "occupied_bit",
             "type": "boolean",
             "values": [
@@ -1123,6 +1147,14 @@
             ]
         },
         {
+            "name": "south",
+            "type": "boolean",
+            "values": [
+                { "value": false },
+                { "value": true }
+            ]
+        },
+        {
             "name": "sponge_type",
             "type": "string",
             "values": [
@@ -1278,6 +1310,42 @@
             ]
         },
         {
+            "name": "tipped_vine_type_east",
+            "type": "string",
+            "values": [
+                { "value": "none" },
+                { "value": "base" },
+                { "value": "tip" }
+            ]
+        },
+        {
+            "name": "tipped_vine_type_north",
+            "type": "string",
+            "values": [
+                { "value": "none" },
+                { "value": "base" },
+                { "value": "tip" }
+            ]
+        },
+        {
+            "name": "tipped_vine_type_south",
+            "type": "string",
+            "values": [
+                { "value": "none" },
+                { "value": "base" },
+                { "value": "tip" }
+            ]
+        },
+        {
+            "name": "tipped_vine_type_west",
+            "type": "string",
+            "values": [
+                { "value": "none" },
+                { "value": "base" },
+                { "value": "tip" }
+            ]
+        },
+        {
             "name": "toggle_bit",
             "type": "boolean",
             "values": [
@@ -1338,6 +1406,14 @@
                 "min": 0,
                 "max": 25
             }
+        },
+        {
+            "name": "up",
+            "type": "boolean",
+            "values": [
+                { "value": false },
+                { "value": true }
+            ]
         },
         {
             "name": "update_bit",
@@ -1460,6 +1536,14 @@
                 "min": 0,
                 "max": 3
             }
+        },
+        {
+            "name": "west",
+            "type": "boolean",
+            "values": [
+                { "value": false },
+                { "value": true }
+            ]
         },
         {
             "name": "wood_type",

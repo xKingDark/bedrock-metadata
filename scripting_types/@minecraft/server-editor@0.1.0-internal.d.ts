@@ -177,6 +177,15 @@ export enum EntityOperationType {
     Delete = 1,
 }
 
+export enum ExportProgressStep {
+    Starting                = 0,
+    RemovingLeftoverLayouts = 1,
+    BakingLayouts           = 2,
+    ExportingWorld          = 3,
+    RemovingBakedLayouts    = 4,
+    Finishing               = 5,
+}
+
 export enum ExportResult {
     ValidWorldExport            = 0,
     LevelFetchFailed            = 1,
@@ -186,6 +195,7 @@ export enum ExportResult {
     WorldExportFailed           = 5,
     WorldExportBusy             = 6,
     EditorSystemFailure         = 7,
+    ExportCancelled             = 8,
 }
 
 export enum FeatureFlagCategory {
@@ -388,6 +398,12 @@ export enum PlaytestSessionResult {
     PlayerNotFound       = 9,
     ResponseTimeout      = 10,
     UnspecifiedError     = 11,
+    Cancelled            = 12,
+}
+
+export enum PrefabBakeActivity {
+    Baking    = 0,
+    Restoring = 1,
 }
 
 export enum PrefabInstanceInteractionEventType {
@@ -443,6 +459,7 @@ export enum RealmsWorldUploadResult {
     EditorSystemFailure   = 4,
     WorldUploadBusy       = 5,
     WorldNameNonCompliant = 6,
+    Cancelled             = 7,
 }
 
 export enum RenderPlaneGridResolution {
@@ -1776,6 +1793,7 @@ export class DataStore {
     readonly menuContainer: DataStoreMenuContainer;
     readonly modalToolContainer: DataStoreModalToolContainer;
     readonly paneContainer: DataStorePaneContainer;
+    readonly statusBarContainer: DataStoreStatusBarContainer;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
@@ -2051,6 +2069,50 @@ export class DataStorePayloadAfterEventSignal {
      * This function can be called in early-execution mode.
      */
     unsubscribe(callback: (arg0: DataStorePayloadAfterEvent) => void): void;
+}
+
+export class DataStoreStatusBarContainer {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    getItemPayload(id: string): string;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    getItemProperty(id: string, property: string): boolean | number | string | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    hasItemPayload(id: string): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    hasItemProperty(id: string, property: string): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    registerItem(id: string, payload: string): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    unregisterItem(id: string): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    updateRegisteredItem(id: string, payload: string): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    updateRegisteredItemProperty(id: string, payload: string, property: string): void;
 }
 
 export class DataTransferBiomeConfigData {
@@ -2345,13 +2407,25 @@ export class ExportManager {
      *
      * @throws This function can throw errors.
      */
-    beginExportProject(options: GameOptions): Promise<ExportResult>;
+    beginExportProject(options: GameOptions, bakeLayouts?: boolean): Promise<ExportResult>;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    cancelExportProject(): boolean;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
      * @throws This function can throw errors.
      */
     canExportProject(): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    getExportProgress(): ExportProgress | undefined;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
@@ -2572,6 +2646,12 @@ export class GuidePlaneManager {
         outlineColor: minecraftserver.RGBA,
         fillColor: minecraftserver.RGBA,
     ): string;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    addTransientPlane(origin: minecraftserver.Vector3, normal: minecraftserver.Vector3): string;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -3360,7 +3440,19 @@ export class PlaytestManager {
      *
      * @throws This function can throw errors.
      */
-    beginPlaytest(options: GameOptions): Promise<PlaytestSessionResult>;
+    beginPlaytest(options: GameOptions, bakeLayouts?: boolean): Promise<PlaytestSessionResult>;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    cancelPlaytest(): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    getPlaytestProgress(): ExportProgress | undefined;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -3545,6 +3637,8 @@ export class PrefabManager {
      * {@link PrefabServiceError}
      */
     endCapturingMouseClicks(): void;
+    getBakeProgress(): PrefabBakeProgress | undefined;
+    getBakeRecoveryProgress(): PrefabBakeProgress | undefined;
     getChangeRevision(): number;
     /**
      * @remarks This function can't be called in restricted-execution mode.
@@ -4119,7 +4213,7 @@ export class RealmsService {
      *
      * @throws This function can throw errors.
      */
-    beginDownloadFromRealms(realmsWorldId: string, slotId: number): Promise<string>;
+    beginDownloadFromRealms(realmsWorldId: string, slotId: number, downloadAsProject: boolean): Promise<string>;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -4129,7 +4223,12 @@ export class RealmsService {
         realmsWorldId: string,
         slotId: number,
         gameOptions: GameOptions,
+        bakeLayouts?: boolean,
     ): Promise<RealmsWorldUploadResult>;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    cancelUploadToRealms(): boolean;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
@@ -5867,6 +5966,14 @@ export interface EditorStructureSearchOptions {
     tags?: string[];
 }
 
+export interface ExportProgress {
+    completed: number;
+    progress: number;
+    secondsRemaining?: number;
+    step: ExportProgressStep;
+    total: number;
+}
+
 export interface ExtensionOptionalParameters {
     description?: string;
     notes?: string;
@@ -6075,6 +6182,14 @@ export interface PersistenceQueryGroupOptions {
     namespacedName?: string;
     scope?: PersistenceScope;
     version?: number;
+}
+
+export interface PrefabBakeProgress {
+    activity: PrefabBakeActivity;
+    completed: number;
+    progress: number;
+    secondsRemaining?: number;
+    total: number;
 }
 
 export interface PrefabBakeResult {

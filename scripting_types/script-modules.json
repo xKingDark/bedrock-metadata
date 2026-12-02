@@ -40,7 +40,7 @@
                             "name": "@minecraft/server",
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
-                                { "version": "2.13.0-beta" },
+                                { "version": "2.14.0-beta" },
                                 { "version": "2.0.0" },
                                 { "version": "1.17.0" }
                             ]
@@ -85,52 +85,43 @@
                             "name": "@minecraft/common",
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
-                                { "version": "1.1.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "3.0.0-alpha" }
+                                { "version": "1.2.0" }
                             ]
                         }
                     ]
                 },
                 {
-                    "name": "2.13.0-internal",
+                    "name": "2.14.0-internal",
                     "dependencies": [
                         {
                             "name": "@minecraft/common",
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
-                                { "version": "1.1.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "2.13.0-internal" }
+                                { "version": "1.2.0" }
                             ]
                         }
                     ]
                 },
                 {
-                    "name": "2.13.0-beta",
+                    "name": "2.14.0-beta",
                     "dependencies": [
                         {
                             "name": "@minecraft/common",
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
-                                { "version": "1.1.0" }
+                                { "version": "1.2.0" }
                             ]
-                        },
+                        }
+                    ]
+                },
+                {
+                    "name": "2.13.0",
+                    "dependencies": [
                         {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
+                            "name": "@minecraft/common",
+                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
-                                { "version": "2.13.0-beta" }
+                                { "version": "1.2.0" }
                             ]
                         }
                     ]
@@ -144,13 +135,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "2.12.0" }
-                            ]
                         }
                     ]
                 },
@@ -162,13 +146,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "2.11.0" }
                             ]
                         }
                     ]
@@ -182,13 +159,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "2.10.0" }
-                            ]
                         }
                     ]
                 },
@@ -200,13 +170,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "2.9.0" }
                             ]
                         }
                     ]
@@ -220,13 +183,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "2.8.0" }
-                            ]
                         }
                     ]
                 },
@@ -238,13 +194,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "2.7.0" }
                             ]
                         }
                     ]
@@ -258,13 +207,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "2.6.0" }
-                            ]
                         }
                     ]
                 },
@@ -276,13 +218,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "2.5.0" }
                             ]
                         }
                     ]
@@ -296,13 +231,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "2.4.0" }
-                            ]
                         }
                     ]
                 },
@@ -314,13 +242,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "2.3.0" }
                             ]
                         }
                     ]
@@ -334,13 +255,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "2.2.0" }
-                            ]
                         }
                     ]
                 },
@@ -352,13 +266,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "2.1.0" }
                             ]
                         }
                     ]
@@ -372,13 +279,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "2.0.0" }
-                            ]
                         }
                     ]
                 },
@@ -390,13 +290,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.19.0" }
                             ]
                         }
                     ]
@@ -410,13 +303,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.18.0" }
-                            ]
                         }
                     ]
                 },
@@ -428,13 +314,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.17.0" }
                             ]
                         }
                     ]
@@ -448,13 +327,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.16.0" }
-                            ]
                         }
                     ]
                 },
@@ -466,13 +338,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.15.0" }
                             ]
                         }
                     ]
@@ -486,13 +351,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.14.0" }
-                            ]
                         }
                     ]
                 },
@@ -504,13 +362,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.13.0" }
                             ]
                         }
                     ]
@@ -524,13 +375,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.12.0" }
-                            ]
                         }
                     ]
                 },
@@ -542,13 +386,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.11.0" }
                             ]
                         }
                     ]
@@ -562,13 +399,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.10.0" }
-                            ]
                         }
                     ]
                 },
@@ -580,13 +410,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.9.0" }
                             ]
                         }
                     ]
@@ -600,13 +423,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.8.0" }
-                            ]
                         }
                     ]
                 },
@@ -618,13 +434,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.7.0" }
                             ]
                         }
                     ]
@@ -638,13 +447,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.6.0" }
-                            ]
                         }
                     ]
                 },
@@ -656,13 +458,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.5.0" }
                             ]
                         }
                     ]
@@ -676,13 +471,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.4.0" }
-                            ]
                         }
                     ]
                 },
@@ -695,13 +483,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.3.0" }
-                            ]
                         }
                     ]
                 },
@@ -711,13 +492,6 @@
                         {
                             "name": "@minecraft/common",
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
@@ -733,13 +507,6 @@
                             "versions": [
                                 { "version": "1.2.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.1.0" }
-                            ]
                         }
                     ]
                 },
@@ -751,13 +518,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "1.0.0" }
                             ]
                         }
                     ]
@@ -791,456 +551,6 @@
             ]
         },
         {
-            "name": "@minecraft/server-bindings",
-            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-            "versions": [
-                {
-                    "name": "3.0.0-alpha",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.13.0-internal",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.13.0-beta",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.12.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.11.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.10.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.9.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.8.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.7.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.6.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.5.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.4.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.3.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.2.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.1.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.0.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.19.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.18.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.17.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.16.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.15.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.14.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.13.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.12.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.11.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.10.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.9.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.8.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.7.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.6.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.5.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.4.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.3.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.2.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.1.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.0.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "0.1.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.0.0" }
-                            ]
-                        }
-                    ]
-                }
-            ]
-        },
-        {
             "name": "@minecraft/server-editor",
             "uuid": "1d565354-296d-11ed-a261-0242ac120002",
             "versions": [
@@ -1258,8 +568,8 @@
                             "name": "@minecraft/server",
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
-                                { "version": "2.13.0-internal" },
-                                { "version": "2.13.0-beta" }
+                                { "version": "2.14.0-internal" },
+                                { "version": "2.14.0-beta" }
                             ]
                         },
                         {
@@ -1292,7 +602,7 @@
                             "name": "@minecraft/server",
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
-                                { "version": "2.13.0-beta" }
+                                { "version": "2.14.0-beta" }
                             ]
                         },
                         {
@@ -1331,8 +641,8 @@
                             "name": "@minecraft/server",
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
-                                { "version": "2.13.0-internal" },
-                                { "version": "2.13.0-beta" }
+                                { "version": "2.14.0-internal" },
+                                { "version": "2.14.0-beta" }
                             ]
                         }
                     ]
@@ -1351,7 +661,7 @@
                             "name": "@minecraft/server",
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
-                                { "version": "2.13.0-beta" }
+                                { "version": "2.14.0-beta" }
                             ]
                         }
                     ]
@@ -1376,8 +686,8 @@
                             "name": "@minecraft/server",
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
-                                { "version": "2.13.0-internal" },
-                                { "version": "2.13.0-beta" }
+                                { "version": "2.14.0-internal" },
+                                { "version": "2.14.0-beta" }
                             ]
                         },
                         {
@@ -1429,7 +739,7 @@
                             "name": "@minecraft/server",
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
-                                { "version": "2.13.0-internal" },
+                                { "version": "2.14.0-internal" },
                                 { "version": "1.17.0" }
                             ]
                         }
@@ -1449,7 +759,7 @@
                             "name": "@minecraft/server",
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
-                                { "version": "2.13.0-beta" },
+                                { "version": "2.14.0-beta" },
                                 { "version": "2.0.0" },
                                 { "version": "1.17.0" }
                             ]
@@ -1495,8 +805,8 @@
                             "name": "@minecraft/server",
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
-                                { "version": "2.13.0-internal" },
-                                { "version": "2.13.0-beta" },
+                                { "version": "2.14.0-internal" },
+                                { "version": "2.14.0-beta" },
                                 { "version": "2.0.0" },
                                 { "version": "1.17.0" }
                             ]
@@ -1517,7 +827,7 @@
                             "name": "@minecraft/server",
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
-                                { "version": "2.13.0-beta" },
+                                { "version": "2.14.0-beta" },
                                 { "version": "2.0.0" },
                                 { "version": "1.17.0" }
                             ]
@@ -1598,25 +908,11 @@
                             "versions": [
                                 { "version": "3.0.0-alpha" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-bindings",
-                            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
-                            "versions": [
-                                { "version": "3.0.0-alpha" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-private-bindings",
-                            "uuid": "8a5eed43-cadf-4465-9ba8-35c0760ea32e",
-                            "versions": [
-                                { "version": "0.1.0-internal" }
-                            ]
                         }
                     ]
                 },
                 {
-                    "name": "2.5.0-internal",
+                    "name": "2.6.0-internal",
                     "dependencies": [
                         {
                             "name": "@minecraft/common",
@@ -1629,27 +925,13 @@
                             "name": "@minecraft/server",
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
-                                { "version": "2.13.0-internal" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-bindings",
-                            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
-                            "versions": [
-                                { "version": "2.5.0-internal" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-private-bindings",
-                            "uuid": "8a5eed43-cadf-4465-9ba8-35c0760ea32e",
-                            "versions": [
-                                { "version": "0.1.0-internal" }
+                                { "version": "2.14.0-internal" }
                             ]
                         }
                     ]
                 },
                 {
-                    "name": "2.5.0-beta",
+                    "name": "2.6.0-beta",
                     "dependencies": [
                         {
                             "name": "@minecraft/common",
@@ -1662,28 +944,14 @@
                             "name": "@minecraft/server",
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
-                                { "version": "2.13.0-beta" },
+                                { "version": "2.14.0-beta" },
                                 { "version": "2.0.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-bindings",
-                            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
-                            "versions": [
-                                { "version": "2.5.0-beta" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-private-bindings",
-                            "uuid": "8a5eed43-cadf-4465-9ba8-35c0760ea32e",
-                            "versions": [
-                                { "version": "0.1.0-internal" }
-                            ]
                         }
                     ]
                 },
                 {
-                    "name": "2.4.0",
+                    "name": "2.5.0",
                     "dependencies": [
                         {
                             "name": "@minecraft/common",
@@ -1696,348 +964,6 @@
                             "name": "@minecraft/server",
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
-                                { "version": "2.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-bindings",
-                            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
-                            "versions": [
-                                { "version": "2.4.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-private-bindings",
-                            "uuid": "8a5eed43-cadf-4465-9ba8-35c0760ea32e",
-                            "versions": [
-                                { "version": "0.1.0-internal" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.3.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server",
-                            "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
-                            "versions": [
-                                { "version": "2.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-bindings",
-                            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
-                            "versions": [
-                                { "version": "2.3.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-private-bindings",
-                            "uuid": "8a5eed43-cadf-4465-9ba8-35c0760ea32e",
-                            "versions": [
-                                { "version": "0.1.0-internal" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.2.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server",
-                            "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
-                            "versions": [
-                                { "version": "2.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-bindings",
-                            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
-                            "versions": [
-                                { "version": "2.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-private-bindings",
-                            "uuid": "8a5eed43-cadf-4465-9ba8-35c0760ea32e",
-                            "versions": [
-                                { "version": "0.1.0-internal" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.1.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server",
-                            "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
-                            "versions": [
-                                { "version": "2.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-bindings",
-                            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
-                            "versions": [
-                                { "version": "2.1.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-private-bindings",
-                            "uuid": "8a5eed43-cadf-4465-9ba8-35c0760ea32e",
-                            "versions": [
-                                { "version": "0.1.0-internal" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.0.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server",
-                            "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
-                            "versions": [
-                                { "version": "2.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-bindings",
-                            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
-                            "versions": [
-                                { "version": "2.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-private-bindings",
-                            "uuid": "8a5eed43-cadf-4465-9ba8-35c0760ea32e",
-                            "versions": [
-                                { "version": "0.1.0-internal" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.3.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server",
-                            "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
-                            "versions": [
-                                { "version": "1.3.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-bindings",
-                            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
-                            "versions": [
-                                { "version": "1.3.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-private-bindings",
-                            "uuid": "8a5eed43-cadf-4465-9ba8-35c0760ea32e",
-                            "versions": [
-                                { "version": "0.1.0-internal" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.2.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server",
-                            "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-bindings",
-                            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-private-bindings",
-                            "uuid": "8a5eed43-cadf-4465-9ba8-35c0760ea32e",
-                            "versions": [
-                                { "version": "0.1.0-internal" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.1.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server",
-                            "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-bindings",
-                            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
-                            "versions": [
-                                { "version": "1.1.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-private-bindings",
-                            "uuid": "8a5eed43-cadf-4465-9ba8-35c0760ea32e",
-                            "versions": [
-                                { "version": "0.1.0-internal" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "1.0.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server",
-                            "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
-                            "versions": [
-                                { "version": "1.2.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-bindings",
-                            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
-                            "versions": [
-                                { "version": "1.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-private-bindings",
-                            "uuid": "8a5eed43-cadf-4465-9ba8-35c0760ea32e",
-                            "versions": [
-                                { "version": "0.1.0-internal" }
-                            ]
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "name": "@minecraft/server-ui-bindings",
-            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
-            "versions": [
-                {
-                    "name": "3.0.0-alpha",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server",
-                            "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
-                            "versions": [
-                                { "version": "3.0.0-alpha" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.5.0-internal",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server",
-                            "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
-                            "versions": [
-                                { "version": "2.13.0-internal" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "2.5.0-beta",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server",
-                            "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
-                            "versions": [
-                                { "version": "2.13.0-beta" },
                                 { "version": "2.0.0" }
                             ]
                         }
@@ -2210,25 +1136,6 @@
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
                                 { "version": "1.2.0" }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "name": "0.1.0",
-                    "dependencies": [
-                        {
-                            "name": "@minecraft/common",
-                            "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
-                            "versions": [
-                                { "version": "1.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "mojang-minecraft",
-                            "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
-                            "versions": [
-                                { "version": "0.1.0" }
                             ]
                         }
                     ]
@@ -2254,20 +1161,20 @@
                             "uuid": "b26a4d4c-afdf-4690-88f8-931846312678",
                             "versions": [
                                 { "version": "3.0.0-alpha" },
-                                { "version": "2.13.0-internal" },
-                                { "version": "2.13.0-beta" },
+                                { "version": "2.14.0-internal" },
+                                { "version": "2.14.0-beta" },
                                 { "version": "2.0.0" },
                                 { "version": "1.0.0" },
                                 { "version": "0.1.0" }
                             ]
                         },
                         {
-                            "name": "@minecraft/server-ui-bindings",
-                            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
+                            "name": "@minecraft/server-ui",
+                            "uuid": "2bd50a27-ab5f-4f40-a596-3641627c635e",
                             "versions": [
                                 { "version": "3.0.0-alpha" },
-                                { "version": "2.5.0-internal" },
-                                { "version": "2.5.0-beta" },
+                                { "version": "2.6.0-internal" },
+                                { "version": "2.6.0-beta" },
                                 { "version": "2.0.0" },
                                 { "version": "1.0.0" },
                                 { "version": "0.1.0" }
@@ -2290,13 +1197,6 @@
                             "versions": [
                                 { "version": "1.0.0" }
                             ]
-                        },
-                        {
-                            "name": "@minecraft/server-bindings",
-                            "uuid": "0196a2fa-8fb5-79a7-b29e-ce3cbc644f82",
-                            "versions": [
-                                { "version": "0.1.0" }
-                            ]
                         }
                     ]
                 }
@@ -2314,20 +1214,6 @@
                             "uuid": "77ec12b4-1b2b-4c98-8d34-d1cd63f849d5",
                             "versions": [
                                 { "version": "1.0.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-bindings",
-                            "uuid": "ceded7ee-4d9d-4bcc-badf-0ecddb8e238a",
-                            "versions": [
-                                { "version": "0.1.0" }
-                            ]
-                        },
-                        {
-                            "name": "@minecraft/server-ui-private-bindings",
-                            "uuid": "8a5eed43-cadf-4465-9ba8-35c0760ea32e",
-                            "versions": [
-                                { "version": "0.1.0-internal" }
                             ]
                         },
                         {

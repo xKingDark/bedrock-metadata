@@ -74,6 +74,7 @@ export class CustomForm {
     constructor(
         player: minecraftserver.Player,
         title: ObservableString | ObservableUIRawMessage | string | UIRawMessage,
+        options?: CustomFormOptions,
     );
     /**
      * @remarks This function can't be called in restricted-execution mode.
@@ -575,6 +576,10 @@ export interface ButtonOptions {
     imageDetails?: ImageDetails;
     tooltip?: ObservableString | ObservableUIRawMessage | string | UIRawMessage;
     visible?: boolean | ObservableBoolean;
+}
+
+export interface CustomFormOptions {
+    topCloseButtonVisible?: boolean | ObservableBoolean;
 }
 
 export interface DividerOptions {

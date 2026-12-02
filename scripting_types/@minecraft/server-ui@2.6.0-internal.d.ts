@@ -6,7 +6,7 @@
  * @packageDocumentation
  * Manifest Details
  * ```json
- * { "module_name": "@minecraft/server-ui", "version": "2.5.0-internal" }
+ * { "module_name": "@minecraft/server-ui", "version": "2.6.0-internal" }
  * ```
  */
 import * as minecraftcommon from "@minecraft/common";
@@ -15,6 +15,11 @@ export enum DataDrivenScreenClosedReason {
     ClientClosed = "ClientClosed",
     ServerClosed = "ServerClosed",
     UserBusy     = "UserBusy",
+}
+
+export enum DataStoreErrorReason {
+    IdAlreadyInUse = "IdAlreadyInUse",
+    IdMismatch     = "IdMismatch",
 }
 
 export enum FormCancelationReason {
@@ -243,9 +248,32 @@ export class DataStore {
      *
      * @throws This function can throw errors.
      *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
      * {@link minecraftserver.InvalidEntityError}
      */
-    getVariable(player: minecraftserver.Player, variableName: string): boolean | number | string | undefined;
+    setVariable(
+        name: string,
+        value?: boolean | number | ObservableBoolean | ObservableNumber | ObservableString | string,
+    ): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link DataStoreError}
+     *
+     * {@link minecraftcommon.EngineError}
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     *
+     * {@link minecraftserver.InvalidEntityError}
+     */
+    static get(player: minecraftserver.Player, id: string): DataStore;
 }
 
 export class Form {
@@ -763,6 +791,23 @@ export interface UIRawMessage {
 }
 
 // @ts-ignore
+export class DataStoreError extends Error {
+    private constructor();
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly dataStoreId: string;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly existingDataStoreId: string;
+    /**
+     * @remarks This property can be read in early-execution mode.
+     */
+    readonly reason: DataStoreErrorReason;
+}
+
+// @ts-ignore
 export class FormRejectError extends Error {
     private constructor();
     /**
@@ -816,7 +861,4 @@ export class PlayerLeftError extends Error {
     readonly formId: string;
 }
 
-export const testConstant = 5;
-
-export const ddui: DataStore;
 export const uiManager: UIManager;

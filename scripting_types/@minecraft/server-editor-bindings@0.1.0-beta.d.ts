@@ -1447,6 +1447,12 @@ export class GuidePlaneManager {
      *
      * @throws This function can throw errors.
      */
+    addTransientPlane(origin: minecraftserver.Vector3, normal: minecraftserver.Vector3): string;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
     getPlane(planeId: string): GuidePlane | undefined;
     /**
      * @remarks This function can't be called in restricted-execution mode.
