@@ -34,6 +34,23 @@ export enum BlockPaletteItemType {
     Probability = 1,
 }
 
+export enum BlockUtilityExtrudeDirection {
+    Down  = 0,
+    Up    = 1,
+    North = 2,
+    South = 3,
+    West  = 4,
+    East  = 5,
+}
+
+export enum BlockUtilityFloodMatchCriteria {
+    NonAir                 = 0,
+    SameBlockType          = 1,
+    Solid                  = 2,
+    Custom                 = 3,
+    SameBlockTypeAndStates = 4,
+}
+
 export enum BrushDirectionalPlacementMode {
     IgnoreCamera    = 0,
     NormalCamera    = 1,
@@ -93,17 +110,6 @@ export enum EntityOperationType {
     Delete = 1,
 }
 
-export enum ExportResult {
-    ValidWorldExport            = 0,
-    LevelFetchFailed            = 1,
-    FileArchiverFetchFailed     = 2,
-    ProjectConverterFetchFailed = 3,
-    PlayerNotFound              = 4,
-    WorldExportFailed           = 5,
-    WorldExportBusy             = 6,
-    EditorSystemFailure         = 7,
-}
-
 export enum FlattenMode {
     Both = 0,
     Down = 1,
@@ -120,12 +126,14 @@ export enum GamePublishSetting {
 
 export enum GraphicsSettingsProperty {
     DisableBlockEntityRendering = "DisableBlockEntityRendering",
+    DisableCloudRendering       = "DisableCloudRendering",
     DisableEntityRendering      = "DisableEntityRendering",
     DisableParticleRendering    = "DisableParticleRendering",
     DisableTerrainRendering     = "DisableTerrainRendering",
     DisableWeatherRendering     = "DisableWeatherRendering",
     GraphicsMode                = "GraphicsMode",
     NightVision                 = "NightVision",
+    ShowChat                    = "ShowChat",
     ShowChunkBoundaries         = "ShowChunkBoundaries",
     ShowCompass                 = "ShowCompass",
     ShowInvisibleBlocks         = "ShowInvisibleBlocks",
@@ -197,21 +205,6 @@ export enum Plane {
     XY   = 1,
     XZ   = 2,
     YZ   = 4,
-}
-
-export enum PlaytestSessionResult {
-    OK                   = 0,
-    InvalidSessionHandle = 1,
-    SessionInfoNotFound  = 2,
-    TooManyPlayers       = 3,
-    WorldExportFailed    = 4,
-    WorldExportBusy      = 5,
-    UnsupportedScenario  = 6,
-    EditorSystemFailure  = 7,
-    InvalidLevelId       = 8,
-    PlayerNotFound       = 9,
-    ResponseTimeout      = 10,
-    UnspecifiedError     = 11,
 }
 
 export enum PrimitiveType {
@@ -338,6 +331,11 @@ export enum ThemeSettingsColorKey {
     Warning                      = "Warning",
 }
 
+export enum TransactionProcessState {
+    Ended   = "Ended",
+    Started = "Started",
+}
+
 export enum WidgetCollisionType {
     None   = 0,
     Radius = 1,
@@ -369,6 +367,13 @@ export enum WidgetGizmoEventType {
     OriginReleased    = "OriginReleased",
 }
 
+export enum WidgetGizmoRotationEventType {
+    Cancelled = "Cancelled",
+    Grabbed   = "Grabbed",
+    Moved     = "Moved",
+    Released  = "Released",
+}
+
 export enum WidgetGizmoScaleMode {
     World  = 0,
     Screen = 1,
@@ -378,6 +383,17 @@ export enum WidgetGroupSelectionMode {
     Multiple = "Multiple",
     None     = "None",
     Single   = "Single",
+}
+
+export enum WidgetGuideSensorDirection {
+    None      = 0,
+    PositiveY = 1,
+    NegativeY = 2,
+    PositiveZ = 4,
+    NegativeZ = 8,
+    PositiveX = 16,
+    NegativeX = 32,
+    All       = 63,
 }
 
 export enum WidgetMouseButtonActionType {
@@ -551,6 +567,15 @@ export class BlockUtilities {
     getFacePreviewSelection(properties?: QuickExtrudeProperties): minecraftserver.ListBlockVolume;
     /**
      * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    isHighPriorityFillBlock(
+        block: minecraftserver.BlockPermutation | minecraftserver.BlockType | string,
+        location: minecraftserver.Vector3,
+    ): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
      */
     isLocationInsideCurrentDimensionBounds(
         locationOrVolumeOrBounds: 
@@ -585,8 +610,105 @@ export class BlockUtilities {
     ): RelativeVolumeListBlockVolume;
 }
 
+export class BlockUtilityShapeVolumeOptionsCone {
+    constructor(
+        width: number,
+        height: number,
+        depth: number,
+        rotX?: number,
+        rotY?: number,
+        rotZ?: number,
+        isHollow?: boolean,
+        thickness?: number,
+    );
+}
+
+export class BlockUtilityShapeVolumeOptionsCuboid {
+    constructor(
+        width: number,
+        height: number,
+        depth: number,
+        rotX?: number,
+        rotY?: number,
+        rotZ?: number,
+        isHollow?: boolean,
+        thickness?: number,
+    );
+}
+
+export class BlockUtilityShapeVolumeOptionsCylinder {
+    constructor(
+        width: number,
+        height: number,
+        depth: number,
+        rotX?: number,
+        rotY?: number,
+        rotZ?: number,
+        isHollow?: boolean,
+        thickness?: number,
+    );
+}
+
+export class BlockUtilityShapeVolumeOptionsEllipsoid {
+    constructor(
+        width: number,
+        height: number,
+        depth: number,
+        rotX?: number,
+        rotY?: number,
+        rotZ?: number,
+        isHollow?: boolean,
+        thickness?: number,
+    );
+}
+
+export class BlockUtilityShapeVolumeOptionsPyramid {
+    constructor(
+        width: number,
+        height: number,
+        depth: number,
+        rotX?: number,
+        rotY?: number,
+        rotZ?: number,
+        isHollow?: boolean,
+        thickness?: number,
+    );
+}
+
 export class BlockUtilityTasks {
     private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    createShapeVolume(
+        options: 
+            | BlockUtilityShapeVolumeOptionsCone
+            | BlockUtilityShapeVolumeOptionsCuboid
+            | BlockUtilityShapeVolumeOptionsCylinder
+            | BlockUtilityShapeVolumeOptionsEllipsoid
+            | BlockUtilityShapeVolumeOptionsPyramid,
+        maxBlocksPerTick?: number,
+    ): VolumeTaskPromise;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    extrude(
+        location: minecraftserver.Vector3,
+        direction?: BlockUtilityExtrudeDirection,
+        faceRadius?: number,
+        layerCount?: number,
+        isShrink?: boolean,
+        criteria?: BlockUtilityFloodMatchCriteria,
+        customBlockList?: string[],
+        maxBlocksPerTick?: number,
+        buildGeometry?: boolean,
+        tolerance?: number,
+        faceVolume?: minecraftserver.BlockVolumeBase | RelativeVolumeListBlockVolume,
+    ): VolumeTaskPromise;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -596,7 +718,7 @@ export class BlockUtilityTasks {
         volume: minecraftserver.BlockVolumeBase | RelativeVolumeListBlockVolume,
         block?: minecraftserver.BlockPermutation | minecraftserver.BlockType | string,
         maxBlocksPerTick?: number,
-    ): Promise<number>;
+    ): NumberTaskPromise;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -605,7 +727,21 @@ export class BlockUtilityTasks {
     findObscuredBlocksWithinVolume(
         volume: minecraftserver.BlockVolumeBase | RelativeVolumeListBlockVolume,
         maxBlocksPerTick?: number,
-    ): Promise<RelativeVolumeListBlockVolume>;
+    ): VolumeTaskPromise;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    floodSearch(
+        location: minecraftserver.Vector3,
+        criteria?: BlockUtilityFloodMatchCriteria,
+        radius?: number,
+        customBlockList?: string[],
+        maxResultBlocks?: number,
+        maxBlocksPerTick?: number,
+        directionMask?: number,
+    ): VolumeTaskPromise;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -614,7 +750,7 @@ export class BlockUtilityTasks {
     generateManifest(
         volume: minecraftserver.BlockVolumeBase | RelativeVolumeListBlockVolume,
         maxBlocksPerTick?: number,
-    ): Promise<BlockUtilityManifest>;
+    ): ManifestTaskPromise;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -625,7 +761,7 @@ export class BlockUtilityTasks {
         fromBlockIdentifier: string,
         toBlock?: minecraftserver.BlockPermutation | minecraftserver.BlockType | string,
         maxBlocksPerTick?: number,
-    ): Promise<number>;
+    ): NumberTaskPromise;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -634,7 +770,7 @@ export class BlockUtilityTasks {
     shrinkWrapVolume(
         volume: minecraftserver.BlockVolumeBase | RelativeVolumeListBlockVolume,
         maxBlocksPerTick?: number,
-    ): Promise<RelativeVolumeListBlockVolume>;
+    ): VolumeTaskPromise;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -647,7 +783,7 @@ export class BlockUtilityTasks {
         ignoreNoCollision: boolean,
         blockMask?: BlockMaskList,
         maxBlocksPerTick?: number,
-    ): Promise<RelativeVolumeListBlockVolume>;
+    ): VolumeTaskPromise;
 }
 
 export class BrushShapeManager {
@@ -1182,32 +1318,6 @@ export class EditorStructureManager {
     searchStructures(options?: EditorStructureSearchOptions): EditorStructure[];
 }
 
-export class ExportManager {
-    private constructor();
-    /**
-     * @remarks This function can't be called in restricted-execution mode.
-     *
-     * @throws This function can throw errors.
-     */
-    beginExportProject(options: GameOptions): Promise<ExportResult>;
-    /**
-     * @remarks This function can't be called in restricted-execution mode.
-     *
-     * @throws This function can throw errors.
-     */
-    canExportProject(): boolean;
-    /**
-     * @remarks This function can't be called in restricted-execution mode.
-     */
-    getGameOptions(useDefault?: boolean): GameOptions;
-    /**
-     * @remarks This function can't be called in restricted-execution mode.
-     *
-     * @throws This function can throw errors.
-     */
-    getGameVersion(): string;
-}
-
 export class Extension {
     private constructor();
     readonly defaultToolGroupId: string;
@@ -1225,12 +1335,10 @@ export class ExtensionContext {
     readonly brushShapeManager: BrushShapeManager;
     readonly clipboardManager: ClipboardManager;
     readonly cursor: Cursor;
-    readonly exportManager: ExportManager;
     readonly extensionInfo: Extension;
     readonly guidePlaneManager: GuidePlaneManager;
     readonly minimapManager: MinimapManager;
     readonly player: minecraftserver.Player;
-    readonly playtest: PlaytestManager;
     readonly selectionManager: SelectionManager;
     readonly settings: SettingsManager;
     readonly structureManager: EditorStructureManager;
@@ -1391,6 +1499,12 @@ export class Logger {
     warning(message: LocalizationEntry | string, properties?: LogProperties): void;
 }
 
+// @ts-ignore
+export class ManifestTaskPromise extends TaskPromiseBase {
+    private constructor();
+    readonly promise: Promise<BlockUtilityManifest>;
+}
+
 export class MinecraftEditor {
     private constructor();
     /**
@@ -1535,13 +1649,13 @@ export class MinimapManager {
      *
      * @throws This function can throw errors.
      */
-    setVanillaBiomeColorMap(colorMap: Record<string, minecraftserver.RGB>): void;
+    setVanillaBiomeColorMap(minimapId: string, colorMap: Record<string, minecraftserver.RGB>): void;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
      * @throws This function can throw errors.
      */
-    updateVanillaColorMap(biomeType: minecraftserver.BiomeType, color: minecraftserver.RGB): void;
+    updateVanillaColorMap(minimapId: string, biomeType: minecraftserver.BiomeType, color: minecraftserver.RGB): void;
 }
 
 export class ModeChangeAfterEvent {
@@ -1565,6 +1679,12 @@ export class ModeChangeAfterEventSignal {
     unsubscribe(callback: (arg0: ModeChangeAfterEvent) => void): void;
 }
 
+// @ts-ignore
+export class NumberTaskPromise extends TaskPromiseBase {
+    private constructor();
+    readonly promise: Promise<number>;
+}
+
 export class PendingTransaction {
     private constructor();
     /**
@@ -1579,9 +1699,20 @@ export class PendingTransaction {
      * @throws This function can throw errors.
      */
     addUserDefinedOperation(
-        transactionHandlerId: UserDefinedTransactionHandlerId,
-        operationData: string,
+        transactionHandler: UserDefinedTransactionOperationHandler,
+        prevData: string,
+        currentData: string,
         operationName?: string,
+    ): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    addVolumeListOperation(
+        operationHandler: VolumeListTransactionOperationHandler,
+        previous: RelativeVolumeListBlockVolume[],
+        current: RelativeVolumeListBlockVolume[],
     ): void;
     /**
      * @remarks This function can't be called in restricted-execution mode.
@@ -1610,7 +1741,7 @@ export class PendingTransaction {
      *
      * @throws This function can throw errors.
      */
-    submit(): void;
+    submit(transactionHandler?: TransactionHandler): void;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -1629,22 +1760,6 @@ export class PendingTransaction {
      * @throws This function can throw errors.
      */
     trackBlockChangeVolume(blockVolume: minecraftserver.BlockVolumeBase): boolean;
-}
-
-export class PlaytestManager {
-    private constructor();
-    /**
-     * @remarks This function can't be called in restricted-execution mode.
-     *
-     * @throws This function can throw errors.
-     */
-    beginPlaytest(options: GameOptions): Promise<PlaytestSessionResult>;
-    /**
-     * @remarks This function can't be called in restricted-execution mode.
-     *
-     * @throws This function can throw errors.
-     */
-    getPlaytestSessionAvailability(): PlaytestSessionResult;
 }
 
 // @ts-ignore
@@ -1697,6 +1812,7 @@ export class RelativeVolumeListBlockVolume extends minecraftserver.BlockVolumeBa
      * @remarks This function can't be called in restricted-execution mode.
      */
     clear(): void;
+    clone(): RelativeVolumeListBlockVolume;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
@@ -1911,6 +2027,16 @@ export class SpeedSettings {
     setAll(properties: Record<string, number>): void;
 }
 
+export class TaskPromiseBase {
+    private constructor();
+    readonly cancelled: boolean;
+    readonly progress: number;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    cancel(): void;
+}
+
 export class ThemeSettings {
     private constructor();
     /**
@@ -1954,6 +2080,39 @@ export class ThemeSettings {
     updateThemeColor(id: string, key: ThemeSettingsColorKey, newColor: minecraftserver.RGBA): void;
 }
 
+export class TransactionEvent {
+    private constructor();
+    readonly error?: Error;
+    readonly isUndo: boolean;
+    readonly state: TransactionProcessState;
+}
+
+export class TransactionHandler {
+    private constructor();
+    readonly id: string;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    addUserDefinedOperationHandler(payloadClosure: (arg0: string) => void): UserDefinedTransactionOperationHandler;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    addVolumeListOperationHandler(
+        closure: (arg0: RelativeVolumeListBlockVolume[]) => void,
+    ): VolumeListTransactionOperationHandler;
+    isValid(): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    unregister(): void;
+}
+
 export class TransactionManager {
     private constructor();
     /**
@@ -1962,15 +2121,6 @@ export class TransactionManager {
      * @throws This function can throw errors.
      */
     createPendingTransaction(name: string): PendingTransaction;
-    /**
-     * @remarks This function can't be called in restricted-execution mode.
-     *
-     * @throws This function can throw errors.
-     */
-    createUserDefinedTransactionHandler(
-        undoClosure: (arg0: string) => void,
-        redoClosure: (arg0: string) => void,
-    ): UserDefinedTransactionHandlerId;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -1988,6 +2138,12 @@ export class TransactionManager {
      *
      * @throws This function can throw errors.
      */
+    registerTransactionHandler(onEvent?: (arg0: TransactionEvent) => void): TransactionHandler;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
     undo(): void;
     /**
      * @remarks This function can't be called in restricted-execution mode.
@@ -1997,8 +2153,30 @@ export class TransactionManager {
     undoSize(): number;
 }
 
-export class UserDefinedTransactionHandlerId {
+export class TransactionOperationHandler {
     private constructor();
+}
+
+// @ts-ignore
+export class UserDefinedTransactionOperationHandler extends TransactionOperationHandler {
+    private constructor();
+}
+
+// @ts-ignore
+export class VoidTaskPromise extends TaskPromiseBase {
+    private constructor();
+    readonly promise: Promise<void>;
+}
+
+// @ts-ignore
+export class VolumeListTransactionOperationHandler extends TransactionOperationHandler {
+    private constructor();
+}
+
+// @ts-ignore
+export class VolumeTaskPromise extends TaskPromiseBase {
+    private constructor();
+    readonly promise: Promise<RelativeVolumeListBlockVolume>;
 }
 
 export class Widget {
@@ -2356,6 +2534,10 @@ export class WidgetComponentGizmo extends WidgetComponentBase {
      * @remarks This property can't be edited in restricted-execution mode.
      */
     normalizedOffsetOverride?: minecraftserver.Vector3;
+    /**
+     * @throws This property can throw when used.
+     */
+    readonly rotation: WidgetGizmoRotation;
     /**
      * @remarks This property can't be edited in restricted-execution mode.
      */
@@ -2906,6 +3088,42 @@ export class WidgetComponentVolumeOutline extends WidgetComponentBase {
     ): void;
 }
 
+export class WidgetGizmoRotation {
+    private constructor();
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    preferredRingRadius: number;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    rotationAxes: Axis;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    rotationOriginOffset: minecraftserver.Vector3;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    visualStepDegrees: number;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    setStateChangeEvent(eventFunction?: (arg0: WidgetGizmoRotationEvent) => void): void;
+}
+
+export class WidgetGizmoRotationEvent {
+    private constructor();
+    readonly axis: Axis;
+    readonly component: WidgetComponentGizmo;
+    readonly deltaDegrees: number;
+    readonly eventType: WidgetGizmoRotationEventType;
+    readonly totalDegrees: number;
+    readonly widget: Widget;
+}
+
 export class WidgetGroup {
     private constructor();
     /**
@@ -3133,6 +3351,7 @@ export interface LocalizationEntry {
 }
 
 export interface LogProperties {
+    alert?: boolean;
     channelMask?: LogChannel;
     player?: minecraftserver.Player;
     subMessage?: LocalizationEntry | string;
@@ -3248,6 +3467,7 @@ export interface WidgetComponentGizmoOptions extends WidgetComponentBaseOptions 
     axes?: Axis;
     enablePlanes?: boolean;
     normalizedAutoOffset?: minecraftserver.Vector3;
+    rotationAxes?: Axis;
     scaleMode?: WidgetGizmoScaleMode;
     stateChangeEvent?: (arg0: WidgetComponentGizmoStateChangeEventParameters) => void;
 }
@@ -3261,7 +3481,9 @@ export interface WidgetComponentGridOptions extends WidgetComponentBaseOptions {
 }
 
 // @ts-ignore
-export interface WidgetComponentGuideOptions extends WidgetComponentBaseOptions {}
+export interface WidgetComponentGuideOptions extends WidgetComponentBaseOptions {
+    directions?: WidgetGuideSensorDirection;
+}
 
 // @ts-ignore
 export interface WidgetComponentRenderPlaneOptions extends WidgetComponentBaseOptions {
@@ -3341,6 +3563,11 @@ export class InvalidWidgetError extends Error {
 
 // @ts-ignore
 export class InvalidWidgetGroupError extends Error {
+    private constructor();
+}
+
+// @ts-ignore
+export class TaskCancelledError extends Error {
     private constructor();
 }
 

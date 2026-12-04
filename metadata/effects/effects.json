@@ -1,0 +1,186 @@
+{
+    "data_items": [
+        {
+            "name": "minecraft:absorption",
+            "localization_key": "potion.absorption",
+            "display_name": "Absorption"
+        },
+        {
+            "name": "minecraft:bad_omen",
+            "localization_key": "effect.badOmen",
+            "display_name": "Bad Omen"
+        },
+        {
+            "name": "minecraft:blindness",
+            "localization_key": "potion.blindness",
+            "display_name": "Blindness"
+        },
+        {
+            "name": "minecraft:breath_of_the_nautilus",
+            "localization_key": "effect.customNautilus",
+            "display_name": "Breath of the Nautilus"
+        },
+        {
+            "name": "minecraft:conduit_power",
+            "localization_key": "potion.conduitPower",
+            "display_name": "Conduit Power"
+        },
+        {
+            "name": "minecraft:darkness",
+            "localization_key": "effect.darkness",
+            "display_name": "Darkness"
+        },
+        { "name": "minecraft:fatal_poison" },
+        {
+            "name": "minecraft:fire_resistance",
+            "localization_key": "potion.fireResistance",
+            "display_name": "Fire Resistance"
+        },
+        { "name": "minecraft:freezing" },
+        {
+            "name": "minecraft:haste",
+            "localization_key": "potion.digSpeed",
+            "display_name": "Haste"
+        },
+        {
+            "name": "minecraft:health_boost",
+            "localization_key": "potion.healthBoost",
+            "display_name": "Health Boost"
+        },
+        {
+            "name": "minecraft:hunger",
+            "localization_key": "potion.hunger",
+            "display_name": "Hunger"
+        },
+        {
+            "name": "minecraft:infested",
+            "localization_key": "effect.infested",
+            "display_name": "Infested"
+        },
+        {
+            "name": "minecraft:instant_damage",
+            "localization_key": "potion.harm",
+            "display_name": "Instant Damage"
+        },
+        {
+            "name": "minecraft:instant_health",
+            "localization_key": "potion.heal",
+            "display_name": "Instant Health"
+        },
+        {
+            "name": "minecraft:invisibility",
+            "localization_key": "potion.invisibility",
+            "display_name": "Invisibility"
+        },
+        {
+            "name": "minecraft:jump_boost",
+            "localization_key": "potion.jump",
+            "display_name": "Jump Boost"
+        },
+        {
+            "name": "minecraft:levitation",
+            "localization_key": "potion.levitation",
+            "display_name": "Levitation"
+        },
+        {
+            "name": "minecraft:mining_fatigue",
+            "localization_key": "potion.digSlowDown",
+            "display_name": "Mining Fatigue"
+        },
+        {
+            "name": "minecraft:nausea",
+            "localization_key": "potion.confusion",
+            "display_name": "Nausea"
+        },
+        {
+            "name": "minecraft:night_vision",
+            "localization_key": "potion.nightVision",
+            "display_name": "Night Vision"
+        },
+        {
+            "name": "minecraft:oozing",
+            "localization_key": "effect.oozing",
+            "display_name": "Oozing"
+        },
+        {
+            "name": "minecraft:poison",
+            "localization_key": "potion.poison",
+            "display_name": "Poison"
+        },
+        {
+            "name": "minecraft:raid_omen",
+            "localization_key": "effect.raid_omen",
+            "display_name": "Raid Omen"
+        },
+        {
+            "name": "minecraft:regeneration",
+            "localization_key": "potion.regeneration",
+            "display_name": "Regeneration"
+        },
+        {
+            "name": "minecraft:resistance",
+            "localization_key": "potion.resistance",
+            "display_name": "Resistance"
+        },
+        {
+            "name": "minecraft:saturation",
+            "localization_key": "potion.saturation",
+            "display_name": "Saturation"
+        },
+        {
+            "name": "minecraft:slow_falling",
+            "localization_key": "potion.slowFalling",
+            "display_name": "Slow Falling"
+        },
+        {
+            "name": "minecraft:slowness",
+            "localization_key": "potion.moveSlowdown",
+            "display_name": "Slowness"
+        },
+        {
+            "name": "minecraft:speed",
+            "localization_key": "potion.moveSpeed",
+            "display_name": "Speed"
+        },
+        {
+            "name": "minecraft:strength",
+            "localization_key": "potion.damageBoost",
+            "display_name": "Strength"
+        },
+        {
+            "name": "minecraft:trial_omen",
+            "localization_key": "effect.trial_omen",
+            "display_name": "Trial Omen"
+        },
+        {
+            "name": "minecraft:village_hero",
+            "localization_key": "effect.villageHero",
+            "display_name": "Hero of the Village"
+        },
+        {
+            "name": "minecraft:water_breathing",
+            "localization_key": "potion.waterBreathing",
+            "display_name": "Water Breathing"
+        },
+        {
+            "name": "minecraft:weakness",
+            "localization_key": "potion.weakness",
+            "display_name": "Weakness"
+        },
+        {
+            "name": "minecraft:weaving",
+            "localization_key": "effect.weaving",
+            "display_name": "Weaving"
+        },
+        {
+            "name": "minecraft:wind_charged",
+            "localization_key": "effect.wind_charged",
+            "display_name": "Wind Charged"
+        },
+        {
+            "name": "minecraft:wither",
+            "localization_key": "potion.wither",
+            "display_name": "Wither"
+        }
+    ]
+}

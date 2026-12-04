@@ -1,0 +1,651 @@
+{
+    "data_items": [
+        {
+            "name": "minecraft:agent",
+            "localization_key": "entity.agent.name",
+            "display_name": "Agent"
+        },
+        {
+            "name": "minecraft:allay",
+            "localization_key": "entity.allay.name",
+            "display_name": "Allay"
+        },
+        {
+            "name": "minecraft:area_effect_cloud",
+            "localization_key": "entity.area_effect_cloud.name",
+            "display_name": "Area Effect Cloud"
+        },
+        {
+            "name": "minecraft:armadillo",
+            "localization_key": "entity.armadillo.name",
+            "display_name": "Armadillo"
+        },
+        {
+            "name": "minecraft:armor_stand",
+            "localization_key": "entity.armor_stand.name",
+            "display_name": "Armor Stand"
+        },
+        {
+            "name": "minecraft:arrow",
+            "localization_key": "entity.arrow.name",
+            "display_name": "Arrow"
+        },
+        {
+            "name": "minecraft:axolotl",
+            "localization_key": "entity.axolotl.name",
+            "display_name": "Axolotl"
+        },
+        {
+            "name": "minecraft:bat",
+            "localization_key": "entity.bat.name",
+            "display_name": "Bat"
+        },
+        {
+            "name": "minecraft:bee",
+            "localization_key": "entity.bee.name",
+            "display_name": "Bee"
+        },
+        {
+            "name": "minecraft:blaze",
+            "localization_key": "entity.blaze.name",
+            "display_name": "Blaze"
+        },
+        {
+            "name": "minecraft:boat",
+            "localization_key": "entity.boat.name",
+            "display_name": "Boat"
+        },
+        {
+            "name": "minecraft:bogged",
+            "localization_key": "entity.bogged.name",
+            "display_name": "Bogged"
+        },
+        {
+            "name": "minecraft:breeze",
+            "localization_key": "entity.breeze.name",
+            "display_name": "Breeze"
+        },
+        {
+            "name": "minecraft:breeze_wind_charge_projectile",
+            "localization_key": "entity.breeze_wind_charge_projectile.name",
+            "display_name": "Wind Charge"
+        },
+        {
+            "name": "minecraft:camel",
+            "localization_key": "entity.camel.name",
+            "display_name": "Camel"
+        },
+        {
+            "name": "minecraft:camel_husk",
+            "localization_key": "entity.camel_husk.name",
+            "display_name": "Camel Husk"
+        },
+        {
+            "name": "minecraft:cat",
+            "localization_key": "entity.cat.name",
+            "display_name": "Cat"
+        },
+        {
+            "name": "minecraft:cave_spider",
+            "localization_key": "entity.cave_spider.name",
+            "display_name": "Cave Spider"
+        },
+        {
+            "name": "minecraft:chest_boat",
+            "localization_key": "entity.chest_boat.name",
+            "display_name": "Boat with Chest"
+        },
+        {
+            "name": "minecraft:chest_minecart",
+            "localization_key": "entity.chest_minecart.name",
+            "display_name": "Minecart with Chest"
+        },
+        {
+            "name": "minecraft:chicken",
+            "localization_key": "entity.chicken.name",
+            "display_name": "Chicken"
+        },
+        {
+            "name": "minecraft:cod",
+            "localization_key": "entity.cod.name",
+            "display_name": "Cod"
+        },
+        {
+            "name": "minecraft:command_block_minecart",
+            "localization_key": "entity.command_block_minecart.name",
+            "display_name": "Minecart with Command Block"
+        },
+        {
+            "name": "minecraft:copper_golem",
+            "localization_key": "entity.copper_golem.name",
+            "display_name": "Copper Golem"
+        },
+        {
+            "name": "minecraft:cow",
+            "localization_key": "entity.cow.name",
+            "display_name": "Cow"
+        },
+        {
+            "name": "minecraft:creaking",
+            "localization_key": "entity.creaking.name",
+            "display_name": "Creaking"
+        },
+        {
+            "name": "minecraft:creeper",
+            "localization_key": "entity.creeper.name",
+            "display_name": "Creeper"
+        },
+        {
+            "name": "minecraft:cushion",
+            "localization_key": "entity.cushion.name",
+            "display_name": "Cushion"
+        },
+        {
+            "name": "minecraft:dolphin",
+            "localization_key": "entity.dolphin.name",
+            "display_name": "Dolphin"
+        },
+        {
+            "name": "minecraft:donkey",
+            "localization_key": "entity.donkey.name",
+            "display_name": "Donkey"
+        },
+        {
+            "name": "minecraft:dragon_fireball",
+            "localization_key": "entity.dragon_fireball.name",
+            "display_name": "Dragon Fireball"
+        },
+        {
+            "name": "minecraft:drowned",
+            "localization_key": "entity.drowned.name",
+            "display_name": "Drowned"
+        },
+        {
+            "name": "minecraft:egg",
+            "localization_key": "entity.egg.name",
+            "display_name": "Egg"
+        },
+        {
+            "name": "minecraft:elder_guardian",
+            "localization_key": "entity.elder_guardian.name",
+            "display_name": "Elder Guardian"
+        },
+        {
+            "name": "minecraft:ender_crystal",
+            "localization_key": "entity.ender_crystal.name",
+            "display_name": "Ender Crystal"
+        },
+        {
+            "name": "minecraft:ender_dragon",
+            "localization_key": "entity.ender_dragon.name",
+            "display_name": "Ender Dragon"
+        },
+        {
+            "name": "minecraft:ender_pearl",
+            "localization_key": "entity.ender_pearl.name",
+            "display_name": "Ender Pearl"
+        },
+        {
+            "name": "minecraft:enderman",
+            "localization_key": "entity.enderman.name",
+            "display_name": "Enderman"
+        },
+        {
+            "name": "minecraft:endermite",
+            "localization_key": "entity.endermite.name",
+            "display_name": "Endermite"
+        },
+        {
+            "name": "minecraft:evocation_illager",
+            "localization_key": "entity.evocation_illager.name",
+            "display_name": "Evoker"
+        },
+        {
+            "name": "minecraft:eye_of_ender_signal",
+            "localization_key": "entity.eye_of_ender_signal.name",
+            "display_name": "Eye of Ender"
+        },
+        {
+            "name": "minecraft:fireball",
+            "localization_key": "entity.fireball.name",
+            "display_name": "Fireball"
+        },
+        {
+            "name": "minecraft:fireworks_rocket",
+            "localization_key": "entity.fireworks_rocket.name",
+            "display_name": "Firework Rocket"
+        },
+        {
+            "name": "minecraft:fishing_hook",
+            "localization_key": "entity.fishing_hook.name",
+            "display_name": "Fishing Hook"
+        },
+        {
+            "name": "minecraft:fox",
+            "localization_key": "entity.fox.name",
+            "display_name": "Fox"
+        },
+        {
+            "name": "minecraft:frog",
+            "localization_key": "entity.frog.name",
+            "display_name": "Frog"
+        },
+        { "name": "minecraft:frostbite" },
+        {
+            "name": "minecraft:ghast",
+            "localization_key": "entity.ghast.name",
+            "display_name": "Ghast"
+        },
+        {
+            "name": "minecraft:glow_squid",
+            "localization_key": "entity.glow_squid.name",
+            "display_name": "Glow Squid"
+        },
+        {
+            "name": "minecraft:goat",
+            "localization_key": "entity.goat.name",
+            "display_name": "Goat"
+        },
+        {
+            "name": "minecraft:guardian",
+            "localization_key": "entity.guardian.name",
+            "display_name": "Guardian"
+        },
+        {
+            "name": "minecraft:happy_ghast",
+            "localization_key": "entity.happy_ghast.name",
+            "display_name": "Happy Ghast"
+        },
+        {
+            "name": "minecraft:hoglin",
+            "localization_key": "entity.hoglin.name",
+            "display_name": "Hoglin"
+        },
+        {
+            "name": "minecraft:hopper_minecart",
+            "localization_key": "entity.hopper_minecart.name",
+            "display_name": "Minecart with Hopper"
+        },
+        {
+            "name": "minecraft:horse",
+            "localization_key": "entity.horse.name",
+            "display_name": "Horse"
+        },
+        {
+            "name": "minecraft:husk",
+            "localization_key": "entity.husk.name",
+            "display_name": "Husk"
+        },
+        { "name": "minecraft:ice_ball" },
+        {
+            "name": "minecraft:iron_golem",
+            "localization_key": "entity.iron_golem.name",
+            "display_name": "Iron Golem"
+        },
+        {
+            "name": "minecraft:lightning_bolt",
+            "localization_key": "entity.lightning_bolt.name",
+            "display_name": "Lightning Bolt"
+        },
+        {
+            "name": "minecraft:lingering_potion",
+            "localization_key": "entity.lingering_potion.name",
+            "display_name": "Lingering Potion"
+        },
+        {
+            "name": "minecraft:llama",
+            "localization_key": "entity.llama.name",
+            "display_name": "Llama"
+        },
+        {
+            "name": "minecraft:llama_spit",
+            "localization_key": "entity.llama_spit.name",
+            "display_name": "Llama Spit"
+        },
+        {
+            "name": "minecraft:magma_cube",
+            "localization_key": "entity.magma_cube.name",
+            "display_name": "Magma Cube"
+        },
+        {
+            "name": "minecraft:minecart",
+            "localization_key": "entity.minecart.name",
+            "display_name": "Minecart"
+        },
+        {
+            "name": "minecraft:mooshroom",
+            "localization_key": "entity.mooshroom.name",
+            "display_name": "Mooshroom"
+        },
+        {
+            "name": "minecraft:mule",
+            "localization_key": "entity.mule.name",
+            "display_name": "Mule"
+        },
+        {
+            "name": "minecraft:nautilus",
+            "localization_key": "entity.nautilus.name",
+            "display_name": "Nautilus"
+        },
+        {
+            "name": "minecraft:npc",
+            "localization_key": "entity.npc.name",
+            "display_name": "NPC"
+        },
+        {
+            "name": "minecraft:ocelot",
+            "localization_key": "entity.ocelot.name",
+            "display_name": "Ocelot"
+        },
+        {
+            "name": "minecraft:ominous_item_spawner",
+            "localization_key": "entity.ominous_item_spawner.name",
+            "display_name": "Ominous Item Spawner"
+        },
+        {
+            "name": "minecraft:panda",
+            "localization_key": "entity.panda.name",
+            "display_name": "Panda"
+        },
+        {
+            "name": "minecraft:parched",
+            "localization_key": "entity.parched.name",
+            "display_name": "Parched"
+        },
+        {
+            "name": "minecraft:parrot",
+            "localization_key": "entity.parrot.name",
+            "display_name": "Parrot"
+        },
+        {
+            "name": "minecraft:phantom",
+            "localization_key": "entity.phantom.name",
+            "display_name": "Phantom"
+        },
+        {
+            "name": "minecraft:pig",
+            "localization_key": "entity.pig.name",
+            "display_name": "Pig"
+        },
+        {
+            "name": "minecraft:piglin",
+            "localization_key": "entity.piglin.name",
+            "display_name": "Piglin"
+        },
+        {
+            "name": "minecraft:piglin_brute",
+            "localization_key": "entity.piglin_brute.name",
+            "display_name": "Piglin Brute"
+        },
+        {
+            "name": "minecraft:pillager",
+            "localization_key": "entity.pillager.name",
+            "display_name": "Pillager"
+        },
+        {
+            "name": "minecraft:player",
+            "localization_key": "entity.player.name",
+            "display_name": "Player"
+        },
+        {
+            "name": "minecraft:polar_bear",
+            "localization_key": "entity.polar_bear.name",
+            "display_name": "Polar Bear"
+        },
+        {
+            "name": "minecraft:pufferfish",
+            "localization_key": "entity.pufferfish.name",
+            "display_name": "Pufferfish"
+        },
+        {
+            "name": "minecraft:rabbit",
+            "localization_key": "entity.rabbit.name",
+            "display_name": "Rabbit"
+        },
+        {
+            "name": "minecraft:ravager",
+            "localization_key": "entity.ravager.name",
+            "display_name": "Ravager"
+        },
+        {
+            "name": "minecraft:salmon",
+            "localization_key": "entity.salmon.name",
+            "display_name": "Salmon"
+        },
+        {
+            "name": "minecraft:sheep",
+            "localization_key": "entity.sheep.name",
+            "display_name": "Sheep"
+        },
+        {
+            "name": "minecraft:shulker",
+            "localization_key": "entity.shulker.name",
+            "display_name": "Shulker"
+        },
+        {
+            "name": "minecraft:shulker_bullet",
+            "localization_key": "entity.shulker_bullet.name",
+            "display_name": "Shulker Bullet"
+        },
+        {
+            "name": "minecraft:silverfish",
+            "localization_key": "entity.silverfish.name",
+            "display_name": "Silverfish"
+        },
+        {
+            "name": "minecraft:skeleton",
+            "localization_key": "entity.skeleton.name",
+            "display_name": "Skeleton"
+        },
+        {
+            "name": "minecraft:skeleton_horse",
+            "localization_key": "entity.skeleton_horse.name",
+            "display_name": "Skeleton Horse"
+        },
+        {
+            "name": "minecraft:slime",
+            "localization_key": "entity.slime.name",
+            "display_name": "Slime"
+        },
+        {
+            "name": "minecraft:small_fireball",
+            "localization_key": "entity.small_fireball.name",
+            "display_name": "Small Fireball"
+        },
+        {
+            "name": "minecraft:sniffer",
+            "localization_key": "entity.sniffer.name",
+            "display_name": "Sniffer"
+        },
+        {
+            "name": "minecraft:snow_golem",
+            "localization_key": "entity.snow_golem.name",
+            "display_name": "Snow Golem"
+        },
+        {
+            "name": "minecraft:snowball",
+            "localization_key": "entity.snowball.name",
+            "display_name": "Snowball"
+        },
+        {
+            "name": "minecraft:spider",
+            "localization_key": "entity.spider.name",
+            "display_name": "Spider"
+        },
+        {
+            "name": "minecraft:splash_potion",
+            "localization_key": "entity.splash_potion.name",
+            "display_name": "Potion"
+        },
+        {
+            "name": "minecraft:squid",
+            "localization_key": "entity.squid.name",
+            "display_name": "Squid"
+        },
+        {
+            "name": "minecraft:stray",
+            "localization_key": "entity.stray.name",
+            "display_name": "Stray"
+        },
+        {
+            "name": "minecraft:strider",
+            "localization_key": "entity.strider.name",
+            "display_name": "Strider"
+        },
+        {
+            "name": "minecraft:sulfur_cube",
+            "localization_key": "entity.sulfur_cube.name",
+            "display_name": "Sulfur Cube"
+        },
+        {
+            "name": "minecraft:tadpole",
+            "localization_key": "entity.tadpole.name",
+            "display_name": "Tadpole"
+        },
+        {
+            "name": "minecraft:thrown_trident",
+            "localization_key": "entity.thrown_trident.name",
+            "display_name": "Trident"
+        },
+        {
+            "name": "minecraft:tnt",
+            "localization_key": "entity.tnt.name",
+            "display_name": "Block of TNT"
+        },
+        {
+            "name": "minecraft:tnt_minecart",
+            "localization_key": "entity.tnt_minecart.name",
+            "display_name": "Minecart with TNT"
+        },
+        {
+            "name": "minecraft:trader_llama",
+            "localization_key": "entity.trader_llama.name",
+            "display_name": "Trader Llama"
+        },
+        {
+            "name": "minecraft:tripod_camera",
+            "localization_key": "entity.tripod_camera.name",
+            "display_name": "Tripod Camera"
+        },
+        {
+            "name": "minecraft:tropicalfish",
+            "localization_key": "entity.tropicalfish.name",
+            "display_name": "Tropical Fish"
+        },
+        {
+            "name": "minecraft:turtle",
+            "localization_key": "entity.turtle.name",
+            "display_name": "Turtle"
+        },
+        {
+            "name": "minecraft:vex",
+            "localization_key": "entity.vex.name",
+            "display_name": "Vex"
+        },
+        {
+            "name": "minecraft:villager",
+            "localization_key": "entity.villager.name",
+            "display_name": "Villager"
+        },
+        {
+            "name": "minecraft:villager_v2",
+            "localization_key": "entity.villager_v2.name",
+            "display_name": "Villager"
+        },
+        {
+            "name": "minecraft:vindicator",
+            "localization_key": "entity.vindicator.name",
+            "display_name": "Vindicator"
+        },
+        {
+            "name": "minecraft:wandering_trader",
+            "localization_key": "entity.wandering_trader.name",
+            "display_name": "Wandering Trader"
+        },
+        {
+            "name": "minecraft:warden",
+            "localization_key": "entity.warden.name",
+            "display_name": "Warden"
+        },
+        {
+            "name": "minecraft:wind_charge_projectile",
+            "localization_key": "entity.wind_charge_projectile.name",
+            "display_name": "Wind Charge"
+        },
+        {
+            "name": "minecraft:witch",
+            "localization_key": "entity.witch.name",
+            "display_name": "Witch"
+        },
+        {
+            "name": "minecraft:wither",
+            "localization_key": "entity.wither.name",
+            "display_name": "Wither"
+        },
+        {
+            "name": "minecraft:wither_skeleton",
+            "localization_key": "entity.wither_skeleton.name",
+            "display_name": "Wither Skeleton"
+        },
+        {
+            "name": "minecraft:wither_skull",
+            "localization_key": "entity.wither_skull.name",
+            "display_name": "Wither Skull"
+        },
+        {
+            "name": "minecraft:wither_skull_dangerous",
+            "localization_key": "entity.wither_skull_dangerous.name",
+            "display_name": "Wither Skull"
+        },
+        {
+            "name": "minecraft:wolf",
+            "localization_key": "entity.wolf.name",
+            "display_name": "Wolf"
+        },
+        {
+            "name": "minecraft:xp_bottle",
+            "localization_key": "entity.xp_bottle.name",
+            "display_name": "Bottle o' Enchanting"
+        },
+        {
+            "name": "minecraft:xp_orb",
+            "localization_key": "entity.xp_orb.name",
+            "display_name": "Experience Orb"
+        },
+        {
+            "name": "minecraft:zoglin",
+            "localization_key": "entity.zoglin.name",
+            "display_name": "Zoglin"
+        },
+        {
+            "name": "minecraft:zombie",
+            "localization_key": "entity.zombie.name",
+            "display_name": "Zombie"
+        },
+        {
+            "name": "minecraft:zombie_horse",
+            "localization_key": "entity.zombie_horse.name",
+            "display_name": "Zombie Horse"
+        },
+        {
+            "name": "minecraft:zombie_nautilus",
+            "localization_key": "entity.zombie_nautilus.name",
+            "display_name": "Zombie Nautilus"
+        },
+        {
+            "name": "minecraft:zombie_pigman",
+            "localization_key": "entity.zombie_pigman.name",
+            "display_name": "Zombified Piglin"
+        },
+        {
+            "name": "minecraft:zombie_villager",
+            "localization_key": "entity.zombie_villager.name",
+            "display_name": "Zombie Villager"
+        },
+        {
+            "name": "minecraft:zombie_villager_v2",
+            "localization_key": "entity.zombie_villager_v2.name",
+            "display_name": "Zombie Villager"
+        }
+    ]
+}

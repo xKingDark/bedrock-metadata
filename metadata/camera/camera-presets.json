@@ -1,0 +1,11 @@
+{
+    "data_items": [
+        { "name": "minecraft:control_scheme_camera" },
+        { "name": "minecraft:first_person" },
+        { "name": "minecraft:fixed_boom" },
+        { "name": "minecraft:follow_orbit" },
+        { "name": "minecraft:free" },
+        { "name": "minecraft:third_person" },
+        { "name": "minecraft:third_person_front" }
+    ]
+}

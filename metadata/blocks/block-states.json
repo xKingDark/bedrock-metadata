@@ -628,6 +628,14 @@
             ]
         },
         {
+            "name": "minecraft:connection_down",
+            "type": "boolean",
+            "values": [
+                { "value": false },
+                { "value": true }
+            ]
+        },
+        {
             "name": "minecraft:connection_east",
             "type": "boolean",
             "values": [
@@ -645,6 +653,14 @@
         },
         {
             "name": "minecraft:connection_south",
+            "type": "boolean",
+            "values": [
+                { "value": false },
+                { "value": true }
+            ]
+        },
+        {
+            "name": "minecraft:connection_up",
             "type": "boolean",
             "values": [
                 { "value": false },
@@ -967,12 +983,48 @@
             }
         },
         {
+            "name": "redstone_east",
+            "type": "string",
+            "values": [
+                { "value": "none" },
+                { "value": "side" },
+                { "value": "up" }
+            ]
+        },
+        {
+            "name": "redstone_north",
+            "type": "string",
+            "values": [
+                { "value": "none" },
+                { "value": "side" },
+                { "value": "up" }
+            ]
+        },
+        {
             "name": "redstone_signal",
             "type": "number",
             "values": {
                 "min": 0,
                 "max": 15
             }
+        },
+        {
+            "name": "redstone_south",
+            "type": "string",
+            "values": [
+                { "value": "none" },
+                { "value": "side" },
+                { "value": "up" }
+            ]
+        },
+        {
+            "name": "redstone_west",
+            "type": "string",
+            "values": [
+                { "value": "none" },
+                { "value": "side" },
+                { "value": "up" }
+            ]
         },
         {
             "name": "rehydration_level",

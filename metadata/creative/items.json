@@ -13,7 +13,9 @@
                         { "name": "minecraft:acacia_planks" },
                         { "name": "minecraft:dark_oak_planks" },
                         { "name": "minecraft:mangrove_planks" },
+                        { "name": "minecraft:poplar_planks" },
                         { "name": "minecraft:cherry_planks" },
+                        { "name": "minecraft:pale_oak_planks" },
                         { "name": "minecraft:bamboo_planks" },
                         { "name": "minecraft:bamboo_mosaic" },
                         { "name": "minecraft:crimson_planks" },
@@ -44,7 +46,17 @@
                         { "name": "minecraft:deepslate_tile_wall" },
                         { "name": "minecraft:polished_deepslate_wall" },
                         { "name": "minecraft:deepslate_brick_wall" },
-                        { "name": "minecraft:mud_brick_wall" }
+                        { "name": "minecraft:tuff_wall" },
+                        { "name": "minecraft:tuff_brick_wall" },
+                        { "name": "minecraft:polished_tuff_wall" },
+                        { "name": "minecraft:mud_brick_wall" },
+                        { "name": "minecraft:resin_brick_wall" },
+                        { "name": "minecraft:cinnabar_wall" },
+                        { "name": "minecraft:polished_cinnabar_wall" },
+                        { "name": "minecraft:cinnabar_brick_wall" },
+                        { "name": "minecraft:sulfur_wall" },
+                        { "name": "minecraft:polished_sulfur_wall" },
+                        { "name": "minecraft:sulfur_brick_wall" }
                     ]
                 },
                 {
@@ -57,7 +69,9 @@
                         { "name": "minecraft:acacia_fence" },
                         { "name": "minecraft:dark_oak_fence" },
                         { "name": "minecraft:mangrove_fence" },
+                        { "name": "minecraft:poplar_fence" },
                         { "name": "minecraft:cherry_fence" },
+                        { "name": "minecraft:pale_oak_fence" },
                         { "name": "minecraft:bamboo_fence" },
                         { "name": "minecraft:nether_brick_fence" },
                         { "name": "minecraft:crimson_fence" },
@@ -74,7 +88,9 @@
                         { "name": "minecraft:acacia_fence_gate" },
                         { "name": "minecraft:dark_oak_fence_gate" },
                         { "name": "minecraft:mangrove_fence_gate" },
+                        { "name": "minecraft:poplar_fence_gate" },
                         { "name": "minecraft:cherry_fence_gate" },
+                        { "name": "minecraft:pale_oak_fence_gate" },
                         { "name": "minecraft:bamboo_fence_gate" },
                         { "name": "minecraft:crimson_fence_gate" },
                         { "name": "minecraft:warped_fence_gate" }
@@ -93,7 +109,9 @@
                         { "name": "minecraft:acacia_stairs" },
                         { "name": "minecraft:dark_oak_stairs" },
                         { "name": "minecraft:mangrove_stairs" },
+                        { "name": "minecraft:poplar_stairs" },
                         { "name": "minecraft:cherry_stairs" },
+                        { "name": "minecraft:pale_oak_stairs" },
                         { "name": "minecraft:bamboo_stairs" },
                         { "name": "minecraft:bamboo_mosaic_stairs" },
                         { "name": "minecraft:stone_brick_stairs" },
@@ -127,6 +145,9 @@
                         { "name": "minecraft:deepslate_tile_stairs" },
                         { "name": "minecraft:polished_deepslate_stairs" },
                         { "name": "minecraft:deepslate_brick_stairs" },
+                        { "name": "minecraft:tuff_stairs" },
+                        { "name": "minecraft:polished_tuff_stairs" },
+                        { "name": "minecraft:tuff_brick_stairs" },
                         { "name": "minecraft:mud_brick_stairs" },
                         { "name": "minecraft:cut_copper_stairs" },
                         { "name": "minecraft:exposed_cut_copper_stairs" },
@@ -135,7 +156,46 @@
                         { "name": "minecraft:waxed_cut_copper_stairs" },
                         { "name": "minecraft:waxed_exposed_cut_copper_stairs" },
                         { "name": "minecraft:waxed_weathered_cut_copper_stairs" },
-                        { "name": "minecraft:waxed_oxidized_cut_copper_stairs" }
+                        { "name": "minecraft:waxed_oxidized_cut_copper_stairs" },
+                        { "name": "minecraft:resin_brick_stairs" },
+                        { "name": "minecraft:cinnabar_stairs" },
+                        { "name": "minecraft:polished_cinnabar_stairs" },
+                        { "name": "minecraft:cinnabar_brick_stairs" },
+                        { "name": "minecraft:sulfur_stairs" },
+                        { "name": "minecraft:polished_sulfur_stairs" },
+                        { "name": "minecraft:sulfur_brick_stairs" },
+                        { "name": "minecraft:white_wool_stairs" },
+                        { "name": "minecraft:light_gray_wool_stairs" },
+                        { "name": "minecraft:gray_wool_stairs" },
+                        { "name": "minecraft:black_wool_stairs" },
+                        { "name": "minecraft:brown_wool_stairs" },
+                        { "name": "minecraft:red_wool_stairs" },
+                        { "name": "minecraft:orange_wool_stairs" },
+                        { "name": "minecraft:yellow_wool_stairs" },
+                        { "name": "minecraft:lime_wool_stairs" },
+                        { "name": "minecraft:green_wool_stairs" },
+                        { "name": "minecraft:cyan_wool_stairs" },
+                        { "name": "minecraft:light_blue_wool_stairs" },
+                        { "name": "minecraft:blue_wool_stairs" },
+                        { "name": "minecraft:purple_wool_stairs" },
+                        { "name": "minecraft:magenta_wool_stairs" },
+                        { "name": "minecraft:pink_wool_stairs" },
+                        { "name": "minecraft:white_concrete_stairs" },
+                        { "name": "minecraft:light_gray_concrete_stairs" },
+                        { "name": "minecraft:gray_concrete_stairs" },
+                        { "name": "minecraft:black_concrete_stairs" },
+                        { "name": "minecraft:brown_concrete_stairs" },
+                        { "name": "minecraft:red_concrete_stairs" },
+                        { "name": "minecraft:orange_concrete_stairs" },
+                        { "name": "minecraft:yellow_concrete_stairs" },
+                        { "name": "minecraft:lime_concrete_stairs" },
+                        { "name": "minecraft:green_concrete_stairs" },
+                        { "name": "minecraft:cyan_concrete_stairs" },
+                        { "name": "minecraft:light_blue_concrete_stairs" },
+                        { "name": "minecraft:blue_concrete_stairs" },
+                        { "name": "minecraft:purple_concrete_stairs" },
+                        { "name": "minecraft:magenta_concrete_stairs" },
+                        { "name": "minecraft:pink_concrete_stairs" }
                     ]
                 },
                 {
@@ -148,11 +208,21 @@
                         { "name": "minecraft:acacia_door" },
                         { "name": "minecraft:dark_oak_door" },
                         { "name": "minecraft:mangrove_door" },
+                        { "name": "minecraft:poplar_door" },
                         { "name": "minecraft:cherry_door" },
+                        { "name": "minecraft:pale_oak_door" },
                         { "name": "minecraft:bamboo_door" },
                         { "name": "minecraft:iron_door" },
                         { "name": "minecraft:crimson_door" },
-                        { "name": "minecraft:warped_door" }
+                        { "name": "minecraft:warped_door" },
+                        { "name": "minecraft:copper_door" },
+                        { "name": "minecraft:exposed_copper_door" },
+                        { "name": "minecraft:weathered_copper_door" },
+                        { "name": "minecraft:oxidized_copper_door" },
+                        { "name": "minecraft:waxed_copper_door" },
+                        { "name": "minecraft:waxed_exposed_copper_door" },
+                        { "name": "minecraft:waxed_weathered_copper_door" },
+                        { "name": "minecraft:waxed_oxidized_copper_door" }
                     ]
                 },
                 {
@@ -165,16 +235,35 @@
                         { "name": "minecraft:acacia_trapdoor" },
                         { "name": "minecraft:dark_oak_trapdoor" },
                         { "name": "minecraft:mangrove_trapdoor" },
+                        { "name": "minecraft:poplar_trapdoor" },
                         { "name": "minecraft:cherry_trapdoor" },
+                        { "name": "minecraft:pale_oak_trapdoor" },
                         { "name": "minecraft:bamboo_trapdoor" },
                         { "name": "minecraft:iron_trapdoor" },
                         { "name": "minecraft:crimson_trapdoor" },
-                        { "name": "minecraft:warped_trapdoor" }
+                        { "name": "minecraft:warped_trapdoor" },
+                        { "name": "minecraft:copper_trapdoor" },
+                        { "name": "minecraft:exposed_copper_trapdoor" },
+                        { "name": "minecraft:weathered_copper_trapdoor" },
+                        { "name": "minecraft:oxidized_copper_trapdoor" },
+                        { "name": "minecraft:waxed_copper_trapdoor" },
+                        { "name": "minecraft:waxed_exposed_copper_trapdoor" },
+                        { "name": "minecraft:waxed_weathered_copper_trapdoor" },
+                        { "name": "minecraft:waxed_oxidized_copper_trapdoor" }
                     ]
                 },
                 {
+                    "name": "minecraft:itemGroup.name.bars",
                     "items": [
-                        { "name": "minecraft:iron_bars" }
+                        { "name": "minecraft:iron_bars" },
+                        { "name": "minecraft:copper_bars" },
+                        { "name": "minecraft:exposed_copper_bars" },
+                        { "name": "minecraft:weathered_copper_bars" },
+                        { "name": "minecraft:oxidized_copper_bars" },
+                        { "name": "minecraft:waxed_copper_bars" },
+                        { "name": "minecraft:waxed_exposed_copper_bars" },
+                        { "name": "minecraft:waxed_weathered_copper_bars" },
+                        { "name": "minecraft:waxed_oxidized_copper_bars" }
                     ]
                 },
                 {
@@ -243,7 +332,9 @@
                         { "name": "minecraft:acacia_slab" },
                         { "name": "minecraft:dark_oak_slab" },
                         { "name": "minecraft:mangrove_slab" },
+                        { "name": "minecraft:poplar_slab" },
                         { "name": "minecraft:cherry_slab" },
+                        { "name": "minecraft:pale_oak_slab" },
                         { "name": "minecraft:bamboo_slab" },
                         { "name": "minecraft:bamboo_mosaic_slab" },
                         { "name": "minecraft:stone_brick_slab" },
@@ -279,6 +370,9 @@
                         { "name": "minecraft:polished_deepslate_slab" },
                         { "name": "minecraft:deepslate_tile_slab" },
                         { "name": "minecraft:deepslate_brick_slab" },
+                        { "name": "minecraft:tuff_slab" },
+                        { "name": "minecraft:polished_tuff_slab" },
+                        { "name": "minecraft:tuff_brick_slab" },
                         { "name": "minecraft:mud_brick_slab" },
                         { "name": "minecraft:cut_copper_slab" },
                         { "name": "minecraft:exposed_cut_copper_slab" },
@@ -287,7 +381,46 @@
                         { "name": "minecraft:waxed_cut_copper_slab" },
                         { "name": "minecraft:waxed_exposed_cut_copper_slab" },
                         { "name": "minecraft:waxed_weathered_cut_copper_slab" },
-                        { "name": "minecraft:waxed_oxidized_cut_copper_slab" }
+                        { "name": "minecraft:waxed_oxidized_cut_copper_slab" },
+                        { "name": "minecraft:resin_brick_slab" },
+                        { "name": "minecraft:cinnabar_slab" },
+                        { "name": "minecraft:polished_cinnabar_slab" },
+                        { "name": "minecraft:cinnabar_brick_slab" },
+                        { "name": "minecraft:sulfur_slab" },
+                        { "name": "minecraft:polished_sulfur_slab" },
+                        { "name": "minecraft:sulfur_brick_slab" },
+                        { "name": "minecraft:white_wool_slab" },
+                        { "name": "minecraft:light_gray_wool_slab" },
+                        { "name": "minecraft:gray_wool_slab" },
+                        { "name": "minecraft:black_wool_slab" },
+                        { "name": "minecraft:brown_wool_slab" },
+                        { "name": "minecraft:red_wool_slab" },
+                        { "name": "minecraft:orange_wool_slab" },
+                        { "name": "minecraft:yellow_wool_slab" },
+                        { "name": "minecraft:lime_wool_slab" },
+                        { "name": "minecraft:green_wool_slab" },
+                        { "name": "minecraft:cyan_wool_slab" },
+                        { "name": "minecraft:light_blue_wool_slab" },
+                        { "name": "minecraft:blue_wool_slab" },
+                        { "name": "minecraft:purple_wool_slab" },
+                        { "name": "minecraft:magenta_wool_slab" },
+                        { "name": "minecraft:pink_wool_slab" },
+                        { "name": "minecraft:white_concrete_slab" },
+                        { "name": "minecraft:light_gray_concrete_slab" },
+                        { "name": "minecraft:gray_concrete_slab" },
+                        { "name": "minecraft:black_concrete_slab" },
+                        { "name": "minecraft:brown_concrete_slab" },
+                        { "name": "minecraft:red_concrete_slab" },
+                        { "name": "minecraft:orange_concrete_slab" },
+                        { "name": "minecraft:yellow_concrete_slab" },
+                        { "name": "minecraft:lime_concrete_slab" },
+                        { "name": "minecraft:green_concrete_slab" },
+                        { "name": "minecraft:cyan_concrete_slab" },
+                        { "name": "minecraft:light_blue_concrete_slab" },
+                        { "name": "minecraft:blue_concrete_slab" },
+                        { "name": "minecraft:purple_concrete_slab" },
+                        { "name": "minecraft:magenta_concrete_slab" },
+                        { "name": "minecraft:pink_concrete_slab" }
                     ]
                 },
                 {
@@ -306,8 +439,15 @@
                         { "name": "minecraft:deepslate_tiles" },
                         { "name": "minecraft:cracked_deepslate_tiles" },
                         { "name": "minecraft:deepslate_bricks" },
+                        { "name": "minecraft:tuff_bricks" },
                         { "name": "minecraft:cracked_deepslate_bricks" },
-                        { "name": "minecraft:chiseled_deepslate" }
+                        { "name": "minecraft:chiseled_deepslate" },
+                        { "name": "minecraft:chiseled_tuff" },
+                        { "name": "minecraft:chiseled_tuff_bricks" },
+                        { "name": "minecraft:cinnabar_bricks" },
+                        { "name": "minecraft:chiseled_cinnabar" },
+                        { "name": "minecraft:sulfur_bricks" },
+                        { "name": "minecraft:chiseled_sulfur" }
                     ]
                 },
                 {
@@ -340,13 +480,21 @@
                     "name": "minecraft:itemGroup.name.copper",
                     "items": [
                         { "name": "minecraft:copper_block" },
-                        { "name": "minecraft:weathered_copper" },
                         { "name": "minecraft:exposed_copper" },
+                        { "name": "minecraft:weathered_copper" },
                         { "name": "minecraft:oxidized_copper" },
                         { "name": "minecraft:waxed_copper" },
                         { "name": "minecraft:waxed_exposed_copper" },
                         { "name": "minecraft:waxed_weathered_copper" },
                         { "name": "minecraft:waxed_oxidized_copper" },
+                        { "name": "minecraft:copper_grate" },
+                        { "name": "minecraft:exposed_copper_grate" },
+                        { "name": "minecraft:weathered_copper_grate" },
+                        { "name": "minecraft:oxidized_copper_grate" },
+                        { "name": "minecraft:waxed_copper_grate" },
+                        { "name": "minecraft:waxed_exposed_copper_grate" },
+                        { "name": "minecraft:waxed_weathered_copper_grate" },
+                        { "name": "minecraft:waxed_oxidized_copper_grate" },
                         { "name": "minecraft:cut_copper" },
                         { "name": "minecraft:exposed_cut_copper" },
                         { "name": "minecraft:weathered_cut_copper" },
@@ -354,7 +502,23 @@
                         { "name": "minecraft:waxed_cut_copper" },
                         { "name": "minecraft:waxed_exposed_cut_copper" },
                         { "name": "minecraft:waxed_weathered_cut_copper" },
-                        { "name": "minecraft:waxed_oxidized_cut_copper" }
+                        { "name": "minecraft:waxed_oxidized_cut_copper" },
+                        { "name": "minecraft:chiseled_copper" },
+                        { "name": "minecraft:exposed_chiseled_copper" },
+                        { "name": "minecraft:weathered_chiseled_copper" },
+                        { "name": "minecraft:oxidized_chiseled_copper" },
+                        { "name": "minecraft:waxed_chiseled_copper" },
+                        { "name": "minecraft:waxed_exposed_chiseled_copper" },
+                        { "name": "minecraft:waxed_oxidized_chiseled_copper" },
+                        { "name": "minecraft:waxed_weathered_chiseled_copper" },
+                        { "name": "minecraft:copper_bulb" },
+                        { "name": "minecraft:exposed_copper_bulb" },
+                        { "name": "minecraft:weathered_copper_bulb" },
+                        { "name": "minecraft:oxidized_copper_bulb" },
+                        { "name": "minecraft:waxed_copper_bulb" },
+                        { "name": "minecraft:waxed_exposed_copper_bulb" },
+                        { "name": "minecraft:waxed_weathered_copper_bulb" },
+                        { "name": "minecraft:waxed_oxidized_copper_bulb" }
                     ]
                 },
                 {
@@ -378,8 +542,11 @@
                         { "name": "minecraft:slime" },
                         { "name": "minecraft:honey_block" },
                         { "name": "minecraft:honeycomb_block" },
+                        { "name": "minecraft:resin_block" },
                         { "name": "minecraft:hay_block" },
                         { "name": "minecraft:bone_block" },
+                        { "name": "minecraft:resin_bricks" },
+                        { "name": "minecraft:chiseled_resin_bricks" },
                         { "name": "minecraft:nether_brick" },
                         { "name": "minecraft:red_nether_brick" },
                         { "name": "minecraft:chiseled_nether_bricks" },
@@ -532,6 +699,7 @@
                     "name": "minecraft:itemGroup.name.helmet",
                     "items": [
                         { "name": "minecraft:leather_helmet" },
+                        { "name": "minecraft:copper_helmet" },
                         { "name": "minecraft:chainmail_helmet" },
                         { "name": "minecraft:iron_helmet" },
                         { "name": "minecraft:golden_helmet" },
@@ -543,6 +711,7 @@
                     "name": "minecraft:itemGroup.name.chestplate",
                     "items": [
                         { "name": "minecraft:leather_chestplate" },
+                        { "name": "minecraft:copper_chestplate" },
                         { "name": "minecraft:chainmail_chestplate" },
                         { "name": "minecraft:iron_chestplate" },
                         { "name": "minecraft:golden_chestplate" },
@@ -554,6 +723,7 @@
                     "name": "minecraft:itemGroup.name.leggings",
                     "items": [
                         { "name": "minecraft:leather_leggings" },
+                        { "name": "minecraft:copper_leggings" },
                         { "name": "minecraft:chainmail_leggings" },
                         { "name": "minecraft:iron_leggings" },
                         { "name": "minecraft:golden_leggings" },
@@ -565,6 +735,7 @@
                     "name": "minecraft:itemGroup.name.boots",
                     "items": [
                         { "name": "minecraft:leather_boots" },
+                        { "name": "minecraft:copper_boots" },
                         { "name": "minecraft:chainmail_boots" },
                         { "name": "minecraft:iron_boots" },
                         { "name": "minecraft:golden_boots" },
@@ -577,6 +748,7 @@
                     "items": [
                         { "name": "minecraft:wooden_sword" },
                         { "name": "minecraft:stone_sword" },
+                        { "name": "minecraft:copper_sword" },
                         { "name": "minecraft:iron_sword" },
                         { "name": "minecraft:golden_sword" },
                         { "name": "minecraft:diamond_sword" },
@@ -584,10 +756,23 @@
                     ]
                 },
                 {
+                    "name": "minecraft:itemGroup.name.spear",
+                    "items": [
+                        { "name": "minecraft:wooden_spear" },
+                        { "name": "minecraft:stone_spear" },
+                        { "name": "minecraft:copper_spear" },
+                        { "name": "minecraft:iron_spear" },
+                        { "name": "minecraft:golden_spear" },
+                        { "name": "minecraft:diamond_spear" },
+                        { "name": "minecraft:netherite_spear" }
+                    ]
+                },
+                {
                     "name": "minecraft:itemGroup.name.axe",
                     "items": [
                         { "name": "minecraft:wooden_axe" },
                         { "name": "minecraft:stone_axe" },
+                        { "name": "minecraft:copper_axe" },
                         { "name": "minecraft:iron_axe" },
                         { "name": "minecraft:golden_axe" },
                         { "name": "minecraft:diamond_axe" },
@@ -599,6 +784,7 @@
                     "items": [
                         { "name": "minecraft:wooden_pickaxe" },
                         { "name": "minecraft:stone_pickaxe" },
+                        { "name": "minecraft:copper_pickaxe" },
                         { "name": "minecraft:iron_pickaxe" },
                         { "name": "minecraft:golden_pickaxe" },
                         { "name": "minecraft:diamond_pickaxe" },
@@ -610,6 +796,7 @@
                     "items": [
                         { "name": "minecraft:wooden_shovel" },
                         { "name": "minecraft:stone_shovel" },
+                        { "name": "minecraft:copper_shovel" },
                         { "name": "minecraft:iron_shovel" },
                         { "name": "minecraft:golden_shovel" },
                         { "name": "minecraft:diamond_shovel" },
@@ -621,6 +808,7 @@
                     "items": [
                         { "name": "minecraft:wooden_hoe" },
                         { "name": "minecraft:stone_hoe" },
+                        { "name": "minecraft:copper_hoe" },
                         { "name": "minecraft:iron_hoe" },
                         { "name": "minecraft:golden_hoe" },
                         { "name": "minecraft:diamond_hoe" },
@@ -630,7 +818,9 @@
                 {
                     "items": [
                         { "name": "minecraft:bow" },
-                        { "name": "minecraft:crossbow" }
+                        { "name": "minecraft:crossbow" },
+                        { "name": "minecraft:mace" },
+                        { "name": "minecraft:trident" }
                     ]
                 },
                 {
@@ -674,7 +864,11 @@
                         { "name": "minecraft:arrow:40" },
                         { "name": "minecraft:arrow:41" },
                         { "name": "minecraft:arrow:42" },
-                        { "name": "minecraft:arrow:43" }
+                        { "name": "minecraft:arrow:43" },
+                        { "name": "minecraft:arrow:44" },
+                        { "name": "minecraft:arrow:45" },
+                        { "name": "minecraft:arrow:46" },
+                        { "name": "minecraft:arrow:47" }
                     ]
                 },
                 {
@@ -701,6 +895,19 @@
                         { "name": "minecraft:mushroom_stew" },
                         { "name": "minecraft:beetroot_soup" },
                         { "name": "minecraft:rabbit_stew" },
+                        { "name": "minecraft:suspicious_stew:0" },
+                        { "name": "minecraft:suspicious_stew:1" },
+                        { "name": "minecraft:suspicious_stew:2" },
+                        { "name": "minecraft:suspicious_stew:3" },
+                        { "name": "minecraft:suspicious_stew:4" },
+                        { "name": "minecraft:suspicious_stew:5" },
+                        { "name": "minecraft:suspicious_stew:6" },
+                        { "name": "minecraft:suspicious_stew:7" },
+                        { "name": "minecraft:suspicious_stew:8" },
+                        { "name": "minecraft:suspicious_stew:9" },
+                        { "name": "minecraft:suspicious_stew:10" },
+                        { "name": "minecraft:suspicious_stew:11" },
+                        { "name": "minecraft:suspicious_stew:12" },
                         { "name": "minecraft:baked_potato" },
                         { "name": "minecraft:cookie" },
                         { "name": "minecraft:pumpkin_pie" },
@@ -714,6 +921,7 @@
                         { "name": "minecraft:carrot_on_a_stick" },
                         { "name": "minecraft:warped_fungus_on_a_stick" },
                         { "name": "minecraft:snowball" },
+                        { "name": "minecraft:wind_charge" },
                         { "name": "minecraft:shears" },
                         { "name": "minecraft:flint_and_steel" },
                         { "name": "minecraft:lead" },
@@ -743,17 +951,76 @@
                     ]
                 },
                 {
+                    "name": "minecraft:itemGroup.name.harnesses",
+                    "items": [
+                        { "name": "minecraft:white_harness" },
+                        { "name": "minecraft:light_gray_harness" },
+                        { "name": "minecraft:gray_harness" },
+                        { "name": "minecraft:black_harness" },
+                        { "name": "minecraft:brown_harness" },
+                        { "name": "minecraft:red_harness" },
+                        { "name": "minecraft:orange_harness" },
+                        { "name": "minecraft:yellow_harness" },
+                        { "name": "minecraft:lime_harness" },
+                        { "name": "minecraft:green_harness" },
+                        { "name": "minecraft:cyan_harness" },
+                        { "name": "minecraft:light_blue_harness" },
+                        { "name": "minecraft:blue_harness" },
+                        { "name": "minecraft:purple_harness" },
+                        { "name": "minecraft:magenta_harness" },
+                        { "name": "minecraft:pink_harness" }
+                    ]
+                },
+                {
+                    "name": "minecraft:itemGroup.name.bundles",
+                    "items": [
+                        { "name": "minecraft:bundle" },
+                        { "name": "minecraft:white_bundle" },
+                        { "name": "minecraft:light_gray_bundle" },
+                        { "name": "minecraft:gray_bundle" },
+                        { "name": "minecraft:black_bundle" },
+                        { "name": "minecraft:brown_bundle" },
+                        { "name": "minecraft:red_bundle" },
+                        { "name": "minecraft:orange_bundle" },
+                        { "name": "minecraft:yellow_bundle" },
+                        { "name": "minecraft:lime_bundle" },
+                        { "name": "minecraft:green_bundle" },
+                        { "name": "minecraft:cyan_bundle" },
+                        { "name": "minecraft:light_blue_bundle" },
+                        { "name": "minecraft:blue_bundle" },
+                        { "name": "minecraft:purple_bundle" },
+                        { "name": "minecraft:magenta_bundle" },
+                        { "name": "minecraft:pink_bundle" }
+                    ]
+                },
+                {
                     "name": "minecraft:itemGroup.name.horseArmor",
                     "items": [
                         { "name": "minecraft:leather_horse_armor" },
+                        { "name": "minecraft:copper_horse_armor" },
                         { "name": "minecraft:iron_horse_armor" },
                         { "name": "minecraft:golden_horse_armor" },
-                        { "name": "minecraft:diamond_horse_armor" }
+                        { "name": "minecraft:diamond_horse_armor" },
+                        { "name": "minecraft:netherite_horse_armor" }
                     ]
                 },
                 {
                     "items": [
-                        { "name": "minecraft:trident" },
+                        { "name": "minecraft:wolf_armor" }
+                    ]
+                },
+                {
+                    "name": "minecraft:itemGroup.name.nautilus_armor",
+                    "items": [
+                        { "name": "minecraft:copper_nautilus_armor" },
+                        { "name": "minecraft:iron_nautilus_armor" },
+                        { "name": "minecraft:golden_nautilus_armor" },
+                        { "name": "minecraft:diamond_nautilus_armor" },
+                        { "name": "minecraft:netherite_nautilus_armor" }
+                    ]
+                },
+                {
+                    "items": [
                         { "name": "minecraft:turtle_helmet" },
                         { "name": "minecraft:elytra" },
                         { "name": "minecraft:totem_of_undying" },
@@ -783,6 +1050,7 @@
                         { "name": "minecraft:potion:16" },
                         { "name": "minecraft:potion:17" },
                         { "name": "minecraft:potion:18" },
+                        { "name": "minecraft:potion:42" },
                         { "name": "minecraft:potion:19" },
                         { "name": "minecraft:potion:20" },
                         { "name": "minecraft:potion:21" },
@@ -806,7 +1074,10 @@
                         { "name": "minecraft:potion:39" },
                         { "name": "minecraft:potion:40" },
                         { "name": "minecraft:potion:41" },
-                        { "name": "minecraft:potion:42" }
+                        { "name": "minecraft:potion:43" },
+                        { "name": "minecraft:potion:44" },
+                        { "name": "minecraft:potion:45" },
+                        { "name": "minecraft:potion:46" }
                     ]
                 },
                 {
@@ -831,6 +1102,7 @@
                         { "name": "minecraft:splash_potion:16" },
                         { "name": "minecraft:splash_potion:17" },
                         { "name": "minecraft:splash_potion:18" },
+                        { "name": "minecraft:splash_potion:42" },
                         { "name": "minecraft:splash_potion:19" },
                         { "name": "minecraft:splash_potion:20" },
                         { "name": "minecraft:splash_potion:21" },
@@ -854,7 +1126,10 @@
                         { "name": "minecraft:splash_potion:39" },
                         { "name": "minecraft:splash_potion:40" },
                         { "name": "minecraft:splash_potion:41" },
-                        { "name": "minecraft:splash_potion:42" }
+                        { "name": "minecraft:splash_potion:43" },
+                        { "name": "minecraft:splash_potion:44" },
+                        { "name": "minecraft:splash_potion:45" },
+                        { "name": "minecraft:splash_potion:46" }
                     ]
                 },
                 {
@@ -879,6 +1154,7 @@
                         { "name": "minecraft:lingering_potion:16" },
                         { "name": "minecraft:lingering_potion:17" },
                         { "name": "minecraft:lingering_potion:18" },
+                        { "name": "minecraft:lingering_potion:42" },
                         { "name": "minecraft:lingering_potion:19" },
                         { "name": "minecraft:lingering_potion:20" },
                         { "name": "minecraft:lingering_potion:21" },
@@ -902,7 +1178,20 @@
                         { "name": "minecraft:lingering_potion:39" },
                         { "name": "minecraft:lingering_potion:40" },
                         { "name": "minecraft:lingering_potion:41" },
-                        { "name": "minecraft:lingering_potion:42" }
+                        { "name": "minecraft:lingering_potion:43" },
+                        { "name": "minecraft:lingering_potion:44" },
+                        { "name": "minecraft:lingering_potion:45" },
+                        { "name": "minecraft:lingering_potion:46" }
+                    ]
+                },
+                {
+                    "name": "minecraft:itemGroup.name.ominousBottle",
+                    "items": [
+                        { "name": "minecraft:ominous_bottle" },
+                        { "name": "minecraft:ominous_bottle:1" },
+                        { "name": "minecraft:ominous_bottle:2" },
+                        { "name": "minecraft:ominous_bottle:3" },
+                        { "name": "minecraft:ominous_bottle:4" }
                     ]
                 },
                 {
@@ -939,16 +1228,52 @@
                         { "name": "minecraft:bed:11" },
                         { "name": "minecraft:bed:10" },
                         { "name": "minecraft:bed:2" },
-                        { "name": "minecraft:bed:6" }
+                        { "name": "minecraft:bed:6" },
+                        { "name": "minecraft:straw_bed" }
+                    ]
+                },
+                {
+                    "name": "minecraft:itemGroup.name.cushion",
+                    "items": [
+                        { "name": "minecraft:white_cushion" },
+                        { "name": "minecraft:light_gray_cushion" },
+                        { "name": "minecraft:gray_cushion" },
+                        { "name": "minecraft:black_cushion" },
+                        { "name": "minecraft:brown_cushion" },
+                        { "name": "minecraft:red_cushion" },
+                        { "name": "minecraft:orange_cushion" },
+                        { "name": "minecraft:yellow_cushion" },
+                        { "name": "minecraft:lime_cushion" },
+                        { "name": "minecraft:green_cushion" },
+                        { "name": "minecraft:cyan_cushion" },
+                        { "name": "minecraft:light_blue_cushion" },
+                        { "name": "minecraft:blue_cushion" },
+                        { "name": "minecraft:purple_cushion" },
+                        { "name": "minecraft:magenta_cushion" },
+                        { "name": "minecraft:pink_cushion" }
                     ]
                 },
                 {
                     "items": [
                         { "name": "minecraft:torch" },
                         { "name": "minecraft:soul_torch" },
-                        { "name": "minecraft:sea_pickle" },
+                        { "name": "minecraft:copper_torch" },
+                        { "name": "minecraft:sea_pickle" }
+                    ]
+                },
+                {
+                    "name": "minecraft:itemGroup.name.lanterns",
+                    "items": [
                         { "name": "minecraft:lantern" },
-                        { "name": "minecraft:soul_lantern" }
+                        { "name": "minecraft:soul_lantern" },
+                        { "name": "minecraft:copper_lantern" },
+                        { "name": "minecraft:exposed_copper_lantern" },
+                        { "name": "minecraft:weathered_copper_lantern" },
+                        { "name": "minecraft:oxidized_copper_lantern" },
+                        { "name": "minecraft:waxed_copper_lantern" },
+                        { "name": "minecraft:waxed_exposed_copper_lantern" },
+                        { "name": "minecraft:waxed_weathered_copper_lantern" },
+                        { "name": "minecraft:waxed_oxidized_copper_lantern" }
                     ]
                 },
                 {
@@ -1004,7 +1329,29 @@
                         { "name": "minecraft:grindstone" },
                         { "name": "minecraft:enchanting_table" },
                         { "name": "minecraft:bookshelf" },
-                        { "name": "minecraft:chiseled_bookshelf" },
+                        { "name": "minecraft:chiseled_bookshelf" }
+                    ]
+                },
+                {
+                    "name": "minecraft:itemGroup.name.shelf",
+                    "items": [
+                        { "name": "minecraft:oak_shelf" },
+                        { "name": "minecraft:spruce_shelf" },
+                        { "name": "minecraft:birch_shelf" },
+                        { "name": "minecraft:jungle_shelf" },
+                        { "name": "minecraft:acacia_shelf" },
+                        { "name": "minecraft:dark_oak_shelf" },
+                        { "name": "minecraft:mangrove_shelf" },
+                        { "name": "minecraft:poplar_shelf" },
+                        { "name": "minecraft:cherry_shelf" },
+                        { "name": "minecraft:pale_oak_shelf" },
+                        { "name": "minecraft:bamboo_shelf" },
+                        { "name": "minecraft:crimson_shelf" },
+                        { "name": "minecraft:warped_shelf" }
+                    ]
+                },
+                {
+                    "items": [
                         { "name": "minecraft:lectern" },
                         { "name": "minecraft:cauldron" },
                         { "name": "minecraft:composter" }
@@ -1015,7 +1362,15 @@
                     "items": [
                         { "name": "minecraft:chest" },
                         { "name": "minecraft:trapped_chest" },
-                        { "name": "minecraft:ender_chest" }
+                        { "name": "minecraft:ender_chest" },
+                        { "name": "minecraft:copper_chest" },
+                        { "name": "minecraft:exposed_copper_chest" },
+                        { "name": "minecraft:weathered_copper_chest" },
+                        { "name": "minecraft:oxidized_copper_chest" },
+                        { "name": "minecraft:waxed_copper_chest" },
+                        { "name": "minecraft:waxed_exposed_copper_chest" },
+                        { "name": "minecraft:waxed_weathered_copper_chest" },
+                        { "name": "minecraft:waxed_oxidized_copper_chest" }
                     ]
                 },
                 {
@@ -1047,7 +1402,24 @@
                 },
                 {
                     "items": [
-                        { "name": "minecraft:armor_stand" },
+                        { "name": "minecraft:armor_stand" }
+                    ]
+                },
+                {
+                    "name": "minecraft:itemGroup.name.copper_golem_statue",
+                    "items": [
+                        { "name": "minecraft:copper_golem_statue" },
+                        { "name": "minecraft:exposed_copper_golem_statue" },
+                        { "name": "minecraft:weathered_copper_golem_statue" },
+                        { "name": "minecraft:oxidized_copper_golem_statue" },
+                        { "name": "minecraft:waxed_copper_golem_statue" },
+                        { "name": "minecraft:waxed_exposed_copper_golem_statue" },
+                        { "name": "minecraft:waxed_weathered_copper_golem_statue" },
+                        { "name": "minecraft:waxed_oxidized_copper_golem_statue" }
+                    ]
+                },
+                {
+                    "items": [
                         { "name": "minecraft:noteblock" },
                         { "name": "minecraft:jukebox" }
                     ]
@@ -1070,7 +1442,13 @@
                         { "name": "minecraft:music_disc_otherside" },
                         { "name": "minecraft:music_disc_5" },
                         { "name": "minecraft:music_disc_pigstep" },
-                        { "name": "minecraft:music_disc_relic" }
+                        { "name": "minecraft:music_disc_relic" },
+                        { "name": "minecraft:music_disc_creator" },
+                        { "name": "minecraft:music_disc_creator_music_box" },
+                        { "name": "minecraft:music_disc_precipice" },
+                        { "name": "minecraft:music_disc_tears" },
+                        { "name": "minecraft:music_disc_lava_chicken" },
+                        { "name": "minecraft:music_disc_bounce" }
                     ]
                 },
                 {
@@ -1092,7 +1470,9 @@
                         { "name": "minecraft:acacia_sign" },
                         { "name": "minecraft:dark_oak_sign" },
                         { "name": "minecraft:mangrove_sign" },
+                        { "name": "minecraft:poplar_sign" },
                         { "name": "minecraft:cherry_sign" },
+                        { "name": "minecraft:pale_oak_sign" },
                         { "name": "minecraft:bamboo_sign" },
                         { "name": "minecraft:crimson_sign" },
                         { "name": "minecraft:warped_sign" }
@@ -1108,7 +1488,9 @@
                         { "name": "minecraft:acacia_hanging_sign" },
                         { "name": "minecraft:dark_oak_hanging_sign" },
                         { "name": "minecraft:mangrove_hanging_sign" },
+                        { "name": "minecraft:poplar_hanging_sign" },
                         { "name": "minecraft:cherry_hanging_sign" },
+                        { "name": "minecraft:pale_oak_hanging_sign" },
                         { "name": "minecraft:bamboo_hanging_sign" },
                         { "name": "minecraft:crimson_hanging_sign" },
                         { "name": "minecraft:warped_hanging_sign" }
@@ -1132,7 +1514,8 @@
                         { "name": "minecraft:pufferfish_bucket" },
                         { "name": "minecraft:powder_snow_bucket" },
                         { "name": "minecraft:axolotl_bucket" },
-                        { "name": "minecraft:tadpole_bucket" }
+                        { "name": "minecraft:tadpole_bucket" },
+                        { "name": "minecraft:sulfur_cube_bucket" }
                     ]
                 },
                 {
@@ -1148,6 +1531,19 @@
                     ]
                 },
                 {
+                    "name": "minecraft:itemGroup.name.lightning_rod",
+                    "items": [
+                        { "name": "minecraft:lightning_rod" },
+                        { "name": "minecraft:exposed_lightning_rod" },
+                        { "name": "minecraft:weathered_lightning_rod" },
+                        { "name": "minecraft:oxidized_lightning_rod" },
+                        { "name": "minecraft:waxed_lightning_rod" },
+                        { "name": "minecraft:waxed_exposed_lightning_rod" },
+                        { "name": "minecraft:waxed_weathered_lightning_rod" },
+                        { "name": "minecraft:waxed_oxidized_lightning_rod" }
+                    ]
+                },
+                {
                     "items": [
                         { "name": "minecraft:beacon" },
                         { "name": "minecraft:bell" },
@@ -1159,6 +1555,7 @@
                         { "name": "minecraft:iron_nugget" },
                         { "name": "minecraft:raw_iron" },
                         { "name": "minecraft:raw_gold" },
+                        { "name": "minecraft:copper_nugget" },
                         { "name": "minecraft:raw_copper" },
                         { "name": "minecraft:copper_ingot" },
                         { "name": "minecraft:iron_ingot" },
@@ -1171,12 +1568,14 @@
                         { "name": "minecraft:clay_ball" },
                         { "name": "minecraft:brick" },
                         { "name": "minecraft:netherbrick" },
+                        { "name": "minecraft:resin_brick" },
                         { "name": "minecraft:prismarine_shard" },
                         { "name": "minecraft:amethyst_shard" },
                         { "name": "minecraft:prismarine_crystals" },
                         { "name": "minecraft:nautilus_shell" },
                         { "name": "minecraft:heart_of_the_sea" },
                         { "name": "minecraft:turtle_scute" },
+                        { "name": "minecraft:armadillo_scute" },
                         { "name": "minecraft:phantom_membrane" },
                         { "name": "minecraft:string" },
                         { "name": "minecraft:feather" },
@@ -1187,6 +1586,8 @@
                         { "name": "minecraft:rabbit_foot" },
                         { "name": "minecraft:fire_charge" },
                         { "name": "minecraft:blaze_rod" },
+                        { "name": "minecraft:breeze_rod" },
+                        { "name": "minecraft:heavy_core" },
                         { "name": "minecraft:blaze_powder" },
                         { "name": "minecraft:magma_cream" },
                         { "name": "minecraft:fermented_spider_eye" },
@@ -1199,7 +1600,6 @@
                         { "name": "minecraft:ender_eye" },
                         { "name": "minecraft:nether_star" },
                         { "name": "minecraft:end_rod" },
-                        { "name": "minecraft:lightning_rod" },
                         { "name": "minecraft:end_crystal" },
                         { "name": "minecraft:paper" },
                         { "name": "minecraft:book" },
@@ -1216,7 +1616,9 @@
                         { "name": "minecraft:acacia_boat" },
                         { "name": "minecraft:dark_oak_boat" },
                         { "name": "minecraft:mangrove_boat" },
+                        { "name": "minecraft:poplar_boat" },
                         { "name": "minecraft:cherry_boat" },
+                        { "name": "minecraft:pale_oak_boat" },
                         { "name": "minecraft:bamboo_raft" }
                     ]
                 },
@@ -1230,7 +1632,9 @@
                         { "name": "minecraft:acacia_chest_boat" },
                         { "name": "minecraft:dark_oak_chest_boat" },
                         { "name": "minecraft:mangrove_chest_boat" },
+                        { "name": "minecraft:poplar_chest_boat" },
                         { "name": "minecraft:cherry_chest_boat" },
+                        { "name": "minecraft:pale_oak_chest_boat" },
                         { "name": "minecraft:bamboo_chest_raft" }
                     ]
                 },
@@ -1270,7 +1674,9 @@
                         { "name": "minecraft:acacia_button" },
                         { "name": "minecraft:dark_oak_button" },
                         { "name": "minecraft:mangrove_button" },
+                        { "name": "minecraft:poplar_button" },
                         { "name": "minecraft:cherry_button" },
+                        { "name": "minecraft:pale_oak_button" },
                         { "name": "minecraft:bamboo_button" },
                         { "name": "minecraft:stone_button" },
                         { "name": "minecraft:crimson_button" },
@@ -1293,7 +1699,9 @@
                         { "name": "minecraft:acacia_pressure_plate" },
                         { "name": "minecraft:dark_oak_pressure_plate" },
                         { "name": "minecraft:mangrove_pressure_plate" },
+                        { "name": "minecraft:poplar_pressure_plate" },
                         { "name": "minecraft:cherry_pressure_plate" },
+                        { "name": "minecraft:pale_oak_pressure_plate" },
                         { "name": "minecraft:bamboo_pressure_plate" },
                         { "name": "minecraft:crimson_pressure_plate" },
                         { "name": "minecraft:warped_pressure_plate" },
@@ -1312,6 +1720,7 @@
                         { "name": "minecraft:hopper" },
                         { "name": "minecraft:dropper:3" },
                         { "name": "minecraft:dispenser:3" },
+                        { "name": "minecraft:crafter" },
                         { "name": "minecraft:piston:1" },
                         { "name": "minecraft:sticky_piston:1" },
                         { "name": "minecraft:tnt" },
@@ -1329,7 +1738,9 @@
                         { "name": "minecraft:field_masoned_banner_pattern" },
                         { "name": "minecraft:bordure_indented_banner_pattern" },
                         { "name": "minecraft:piglin_banner_pattern" },
-                        { "name": "minecraft:globe_banner_pattern" }
+                        { "name": "minecraft:globe_banner_pattern" },
+                        { "name": "minecraft:flow_banner_pattern" },
+                        { "name": "minecraft:guster_banner_pattern" }
                     ]
                 },
                 {
@@ -1343,7 +1754,9 @@
                         { "name": "minecraft:burn_pottery_sherd" },
                         { "name": "minecraft:danger_pottery_sherd" },
                         { "name": "minecraft:explorer_pottery_sherd" },
+                        { "name": "minecraft:flow_pottery_sherd" },
                         { "name": "minecraft:friend_pottery_sherd" },
+                        { "name": "minecraft:guster_pottery_sherd" },
                         { "name": "minecraft:heart_pottery_sherd" },
                         { "name": "minecraft:heartbreak_pottery_sherd" },
                         { "name": "minecraft:howl_pottery_sherd" },
@@ -1351,6 +1764,7 @@
                         { "name": "minecraft:mourner_pottery_sherd" },
                         { "name": "minecraft:plenty_pottery_sherd" },
                         { "name": "minecraft:prize_pottery_sherd" },
+                        { "name": "minecraft:scrape_pottery_sherd" },
                         { "name": "minecraft:sheaf_pottery_sherd" },
                         { "name": "minecraft:shelter_pottery_sherd" },
                         { "name": "minecraft:skull_pottery_sherd" },
@@ -1376,14 +1790,31 @@
                         { "name": "minecraft:snout_armor_trim_smithing_template" },
                         { "name": "minecraft:rib_armor_trim_smithing_template" },
                         { "name": "minecraft:eye_armor_trim_smithing_template" },
-                        { "name": "minecraft:spire_armor_trim_smithing_template" }
+                        { "name": "minecraft:spire_armor_trim_smithing_template" },
+                        { "name": "minecraft:flow_armor_trim_smithing_template" },
+                        { "name": "minecraft:bolt_armor_trim_smithing_template" }
+                    ]
+                },
+                {
+                    "name": "minecraft:itemGroup.name.chains",
+                    "items": [
+                        { "name": "minecraft:iron_chain" },
+                        { "name": "minecraft:copper_chain" },
+                        { "name": "minecraft:exposed_copper_chain" },
+                        { "name": "minecraft:weathered_copper_chain" },
+                        { "name": "minecraft:oxidized_copper_chain" },
+                        { "name": "minecraft:waxed_copper_chain" },
+                        { "name": "minecraft:waxed_exposed_copper_chain" },
+                        { "name": "minecraft:waxed_weathered_copper_chain" },
+                        { "name": "minecraft:waxed_oxidized_copper_chain" }
                     ]
                 },
                 {
                     "items": [
-                        { "name": "minecraft:chain" },
                         { "name": "minecraft:target" },
-                        { "name": "minecraft:decorated_pot" }
+                        { "name": "minecraft:decorated_pot" },
+                        { "name": "minecraft:trial_key" },
+                        { "name": "minecraft:ominous_trial_key" }
                     ]
                 }
             ]
@@ -1452,8 +1883,14 @@
                         { "name": "minecraft:polished_andesite" },
                         { "name": "minecraft:polished_blackstone" },
                         { "name": "minecraft:polished_deepslate" },
+                        { "name": "minecraft:polished_tuff" },
                         { "name": "minecraft:polished_basalt" },
-                        { "name": "minecraft:smooth_basalt" }
+                        { "name": "minecraft:smooth_basalt" },
+                        { "name": "minecraft:cinnabar" },
+                        { "name": "minecraft:polished_cinnabar" },
+                        { "name": "minecraft:sulfur" },
+                        { "name": "minecraft:potent_sulfur" },
+                        { "name": "minecraft:polished_sulfur" }
                     ]
                 },
                 {
@@ -1481,8 +1918,12 @@
                         { "name": "minecraft:stripped_dark_oak_log" },
                         { "name": "minecraft:mangrove_log" },
                         { "name": "minecraft:stripped_mangrove_log" },
+                        { "name": "minecraft:poplar_log" },
+                        { "name": "minecraft:stripped_poplar_log" },
                         { "name": "minecraft:cherry_log" },
                         { "name": "minecraft:stripped_cherry_log" },
+                        { "name": "minecraft:pale_oak_log" },
+                        { "name": "minecraft:stripped_pale_oak_log" },
                         { "name": "minecraft:crimson_stem" },
                         { "name": "minecraft:stripped_crimson_stem" },
                         { "name": "minecraft:warped_stem" },
@@ -1506,8 +1947,12 @@
                         { "name": "minecraft:stripped_dark_oak_wood" },
                         { "name": "minecraft:mangrove_wood" },
                         { "name": "minecraft:stripped_mangrove_wood" },
+                        { "name": "minecraft:poplar_wood" },
+                        { "name": "minecraft:stripped_poplar_wood" },
                         { "name": "minecraft:cherry_wood" },
                         { "name": "minecraft:stripped_cherry_wood" },
+                        { "name": "minecraft:pale_oak_wood" },
+                        { "name": "minecraft:stripped_pale_oak_wood" },
                         { "name": "minecraft:crimson_hyphae" },
                         { "name": "minecraft:stripped_crimson_hyphae" },
                         { "name": "minecraft:warped_hyphae" },
@@ -1526,7 +1971,11 @@
                         { "name": "minecraft:acacia_leaves" },
                         { "name": "minecraft:dark_oak_leaves" },
                         { "name": "minecraft:mangrove_leaves" },
+                        { "name": "minecraft:red_poplar_leaves" },
+                        { "name": "minecraft:orange_poplar_leaves" },
+                        { "name": "minecraft:yellow_poplar_leaves" },
                         { "name": "minecraft:cherry_leaves" },
+                        { "name": "minecraft:pale_oak_leaves" },
                         { "name": "minecraft:azalea_leaves" },
                         { "name": "minecraft:azalea_leaves_flowered" }
                     ]
@@ -1541,7 +1990,9 @@
                         { "name": "minecraft:acacia_sapling" },
                         { "name": "minecraft:dark_oak_sapling" },
                         { "name": "minecraft:mangrove_propagule" },
-                        { "name": "minecraft:cherry_sapling" }
+                        { "name": "minecraft:poplar_sapling" },
+                        { "name": "minecraft:cherry_sapling" },
+                        { "name": "minecraft:pale_oak_sapling" }
                     ]
                 },
                 {
@@ -1584,7 +2035,8 @@
                     "items": [
                         { "name": "minecraft:carved_pumpkin" },
                         { "name": "minecraft:lit_pumpkin" },
-                        { "name": "minecraft:honeycomb" }
+                        { "name": "minecraft:honeycomb" },
+                        { "name": "minecraft:resin_clump" }
                     ]
                 },
                 {
@@ -1594,7 +2046,11 @@
                         { "name": "minecraft:large_fern" },
                         { "name": "minecraft:short_grass" },
                         { "name": "minecraft:tall_grass" },
-                        { "name": "minecraft:nether_sprouts" }
+                        { "name": "minecraft:short_dry_grass" },
+                        { "name": "minecraft:tall_dry_grass" },
+                        { "name": "minecraft:bush" },
+                        { "name": "minecraft:nether_sprouts" },
+                        { "name": "minecraft:red_shrub" }
                     ]
                 },
                 {
@@ -1628,6 +2084,7 @@
                         { "name": "minecraft:crimson_roots" },
                         { "name": "minecraft:warped_roots" },
                         { "name": "minecraft:dandelion" },
+                        { "name": "minecraft:golden_dandelion" },
                         { "name": "minecraft:poppy" },
                         { "name": "minecraft:blue_orchid" },
                         { "name": "minecraft:allium" },
@@ -1645,8 +2102,10 @@
                         { "name": "minecraft:peony" },
                         { "name": "minecraft:pitcher_plant" },
                         { "name": "minecraft:pink_petals" },
+                        { "name": "minecraft:wildflowers" },
                         { "name": "minecraft:wither_rose" },
                         { "name": "minecraft:torchflower" },
+                        { "name": "minecraft:cactus_flower" },
                         { "name": "minecraft:closed_eyeblossom" },
                         { "name": "minecraft:open_eyeblossom" }
                     ]
@@ -1694,14 +2153,19 @@
                         { "name": "minecraft:snow_layer" },
                         { "name": "minecraft:pointed_dripstone" },
                         { "name": "minecraft:dripstone_block" },
+                        { "name": "minecraft:leaf_litter" },
                         { "name": "minecraft:moss_carpet" },
                         { "name": "minecraft:moss_block" },
+                        { "name": "minecraft:pale_moss_carpet" },
+                        { "name": "minecraft:pale_moss_block" },
+                        { "name": "minecraft:pale_hanging_moss" },
                         { "name": "minecraft:hanging_roots" },
                         { "name": "minecraft:mangrove_roots" },
                         { "name": "minecraft:muddy_mangrove_roots" },
                         { "name": "minecraft:big_dripleaf" },
                         { "name": "minecraft:small_dripleaf_block" },
                         { "name": "minecraft:spore_blossom" },
+                        { "name": "minecraft:firefly_bush" },
                         { "name": "minecraft:azalea" },
                         { "name": "minecraft:flowering_azalea" },
                         { "name": "minecraft:glow_lichen" },
@@ -1711,7 +2175,8 @@
                         { "name": "minecraft:large_amethyst_bud" },
                         { "name": "minecraft:medium_amethyst_bud" },
                         { "name": "minecraft:small_amethyst_bud" },
-                        { "name": "minecraft:calcite" }
+                        { "name": "minecraft:calcite" },
+                        { "name": "minecraft:sulfur_spike" }
                     ]
                 },
                 {
@@ -1737,12 +2202,15 @@
                         { "name": "minecraft:warped_fungus" },
                         { "name": "minecraft:brown_mushroom_block:14" },
                         { "name": "minecraft:red_mushroom_block:14" },
-                        { "name": "minecraft:mushroom_stem" }
+                        { "name": "minecraft:mushroom_stem" },
+                        { "name": "minecraft:shelf_mushroom" }
                     ]
                 },
                 {
                     "items": [
                         { "name": "minecraft:egg" },
+                        { "name": "minecraft:brown_egg" },
+                        { "name": "minecraft:blue_egg" },
                         { "name": "minecraft:sugar_cane" },
                         { "name": "minecraft:sugar" },
                         { "name": "minecraft:rotten_flesh" },
@@ -1750,6 +2218,9 @@
                         { "name": "minecraft:web" },
                         { "name": "minecraft:spider_eye" },
                         { "name": "minecraft:mob_spawner" },
+                        { "name": "minecraft:trial_spawner" },
+                        { "name": "minecraft:vault" },
+                        { "name": "minecraft:creaking_heart" },
                         { "name": "minecraft:end_portal_frame" }
                     ]
                 },
@@ -1770,6 +2241,7 @@
                         { "name": "minecraft:dragon_egg" },
                         { "name": "minecraft:turtle_egg" },
                         { "name": "minecraft:sniffer_egg" },
+                        { "name": "minecraft:dried_ghast" },
                         { "name": "minecraft:frog_spawn" },
                         { "name": "minecraft:pearlescent_froglight" },
                         { "name": "minecraft:verdant_froglight" },
@@ -1780,80 +2252,91 @@
                     "name": "minecraft:itemGroup.name.mobEgg",
                     "items": [
                         { "name": "minecraft:chicken_spawn_egg" },
-                        { "name": "minecraft:bee_spawn_egg" },
                         { "name": "minecraft:cow_spawn_egg" },
                         { "name": "minecraft:pig_spawn_egg" },
                         { "name": "minecraft:sheep_spawn_egg" },
-                        { "name": "minecraft:wolf_spawn_egg" },
-                        { "name": "minecraft:polar_bear_spawn_egg" },
-                        { "name": "minecraft:ocelot_spawn_egg" },
-                        { "name": "minecraft:cat_spawn_egg" },
-                        { "name": "minecraft:mooshroom_spawn_egg" },
-                        { "name": "minecraft:bat_spawn_egg" },
-                        { "name": "minecraft:parrot_spawn_egg" },
-                        { "name": "minecraft:rabbit_spawn_egg" },
-                        { "name": "minecraft:llama_spawn_egg" },
-                        { "name": "minecraft:horse_spawn_egg" },
+                        { "name": "minecraft:camel_spawn_egg" },
                         { "name": "minecraft:donkey_spawn_egg" },
+                        { "name": "minecraft:horse_spawn_egg" },
                         { "name": "minecraft:mule_spawn_egg" },
-                        { "name": "minecraft:skeleton_horse_spawn_egg" },
-                        { "name": "minecraft:zombie_horse_spawn_egg" },
-                        { "name": "minecraft:tropical_fish_spawn_egg" },
+                        { "name": "minecraft:cat_spawn_egg" },
+                        { "name": "minecraft:parrot_spawn_egg" },
+                        { "name": "minecraft:wolf_spawn_egg" },
+                        { "name": "minecraft:armadillo_spawn_egg" },
+                        { "name": "minecraft:bat_spawn_egg" },
+                        { "name": "minecraft:bee_spawn_egg" },
+                        { "name": "minecraft:fox_spawn_egg" },
+                        { "name": "minecraft:goat_spawn_egg" },
+                        { "name": "minecraft:llama_spawn_egg" },
+                        { "name": "minecraft:ocelot_spawn_egg" },
+                        { "name": "minecraft:panda_spawn_egg" },
+                        { "name": "minecraft:polar_bear_spawn_egg" },
+                        { "name": "minecraft:rabbit_spawn_egg" },
+                        { "name": "minecraft:axolotl_spawn_egg" },
                         { "name": "minecraft:cod_spawn_egg" },
+                        { "name": "minecraft:dolphin_spawn_egg" },
+                        { "name": "minecraft:frog_spawn_egg" },
+                        { "name": "minecraft:glow_squid_spawn_egg" },
+                        { "name": "minecraft:nautilus_spawn_egg" },
                         { "name": "minecraft:pufferfish_spawn_egg" },
                         { "name": "minecraft:salmon_spawn_egg" },
-                        { "name": "minecraft:dolphin_spawn_egg" },
-                        { "name": "minecraft:turtle_spawn_egg" },
-                        { "name": "minecraft:panda_spawn_egg" },
-                        { "name": "minecraft:fox_spawn_egg" },
-                        { "name": "minecraft:creeper_spawn_egg" },
-                        { "name": "minecraft:enderman_spawn_egg" },
-                        { "name": "minecraft:silverfish_spawn_egg" },
-                        { "name": "minecraft:skeleton_spawn_egg" },
-                        { "name": "minecraft:wither_skeleton_spawn_egg" },
-                        { "name": "minecraft:stray_spawn_egg" },
-                        { "name": "minecraft:slime_spawn_egg" },
-                        { "name": "minecraft:spider_spawn_egg" },
-                        { "name": "minecraft:zombie_spawn_egg" },
-                        { "name": "minecraft:zombie_pigman_spawn_egg" },
-                        { "name": "minecraft:husk_spawn_egg" },
-                        { "name": "minecraft:drowned_spawn_egg" },
                         { "name": "minecraft:squid_spawn_egg" },
-                        { "name": "minecraft:glow_squid_spawn_egg" },
-                        { "name": "minecraft:cave_spider_spawn_egg" },
-                        { "name": "minecraft:witch_spawn_egg" },
-                        { "name": "minecraft:guardian_spawn_egg" },
-                        { "name": "minecraft:elder_guardian_spawn_egg" },
-                        { "name": "minecraft:endermite_spawn_egg" },
-                        { "name": "minecraft:magma_cube_spawn_egg" },
-                        { "name": "minecraft:strider_spawn_egg" },
-                        { "name": "minecraft:hoglin_spawn_egg" },
-                        { "name": "minecraft:piglin_spawn_egg" },
-                        { "name": "minecraft:zoglin_spawn_egg" },
-                        { "name": "minecraft:piglin_brute_spawn_egg" },
-                        { "name": "minecraft:goat_spawn_egg" },
-                        { "name": "minecraft:axolotl_spawn_egg" },
-                        { "name": "minecraft:warden_spawn_egg" },
-                        { "name": "minecraft:allay_spawn_egg" },
-                        { "name": "minecraft:frog_spawn_egg" },
                         { "name": "minecraft:tadpole_spawn_egg" },
-                        { "name": "minecraft:trader_llama_spawn_egg" },
-                        { "name": "minecraft:camel_spawn_egg" },
-                        { "name": "minecraft:ghast_spawn_egg" },
-                        { "name": "minecraft:blaze_spawn_egg" },
-                        { "name": "minecraft:shulker_spawn_egg" },
-                        { "name": "minecraft:vindicator_spawn_egg" },
-                        { "name": "minecraft:evoker_spawn_egg" },
-                        { "name": "minecraft:vex_spawn_egg" },
-                        { "name": "minecraft:villager_spawn_egg" },
-                        { "name": "minecraft:wandering_trader_spawn_egg" },
-                        { "name": "minecraft:zombie_villager_spawn_egg" },
-                        { "name": "minecraft:phantom_spawn_egg" },
-                        { "name": "minecraft:pillager_spawn_egg" },
-                        { "name": "minecraft:ravager_spawn_egg" },
+                        { "name": "minecraft:tropical_fish_spawn_egg" },
+                        { "name": "minecraft:turtle_spawn_egg" },
+                        { "name": "minecraft:allay_spawn_egg" },
+                        { "name": "minecraft:mooshroom_spawn_egg" },
+                        { "name": "minecraft:sniffer_spawn_egg" },
+                        { "name": "minecraft:copper_golem_spawn_egg" },
                         { "name": "minecraft:iron_golem_spawn_egg" },
                         { "name": "minecraft:snow_golem_spawn_egg" },
-                        { "name": "minecraft:sniffer_spawn_egg" }
+                        { "name": "minecraft:trader_llama_spawn_egg" },
+                        { "name": "minecraft:villager_spawn_egg" },
+                        { "name": "minecraft:wandering_trader_spawn_egg" },
+                        { "name": "minecraft:bogged_spawn_egg" },
+                        { "name": "minecraft:camel_husk_spawn_egg" },
+                        { "name": "minecraft:drowned_spawn_egg" },
+                        { "name": "minecraft:husk_spawn_egg" },
+                        { "name": "minecraft:parched_spawn_egg" },
+                        { "name": "minecraft:skeleton_spawn_egg" },
+                        { "name": "minecraft:skeleton_horse_spawn_egg" },
+                        { "name": "minecraft:stray_spawn_egg" },
+                        { "name": "minecraft:zombie_spawn_egg" },
+                        { "name": "minecraft:zombie_horse_spawn_egg" },
+                        { "name": "minecraft:zombie_nautilus_spawn_egg" },
+                        { "name": "minecraft:zombie_villager_spawn_egg" },
+                        { "name": "minecraft:cave_spider_spawn_egg" },
+                        { "name": "minecraft:spider_spawn_egg" },
+                        { "name": "minecraft:breeze_spawn_egg" },
+                        { "name": "minecraft:creaking_spawn_egg" },
+                        { "name": "minecraft:creeper_spawn_egg" },
+                        { "name": "minecraft:elder_guardian_spawn_egg" },
+                        { "name": "minecraft:guardian_spawn_egg" },
+                        { "name": "minecraft:phantom_spawn_egg" },
+                        { "name": "minecraft:silverfish_spawn_egg" },
+                        { "name": "minecraft:slime_spawn_egg" },
+                        { "name": "minecraft:sulfur_cube_spawn_egg" },
+                        { "name": "minecraft:warden_spawn_egg" },
+                        { "name": "minecraft:witch_spawn_egg" },
+                        { "name": "minecraft:evoker_spawn_egg" },
+                        { "name": "minecraft:pillager_spawn_egg" },
+                        { "name": "minecraft:ravager_spawn_egg" },
+                        { "name": "minecraft:vex_spawn_egg" },
+                        { "name": "minecraft:vindicator_spawn_egg" },
+                        { "name": "minecraft:blaze_spawn_egg" },
+                        { "name": "minecraft:ghast_spawn_egg" },
+                        { "name": "minecraft:happy_ghast_spawn_egg" },
+                        { "name": "minecraft:hoglin_spawn_egg" },
+                        { "name": "minecraft:magma_cube_spawn_egg" },
+                        { "name": "minecraft:piglin_spawn_egg" },
+                        { "name": "minecraft:piglin_brute_spawn_egg" },
+                        { "name": "minecraft:strider_spawn_egg" },
+                        { "name": "minecraft:wither_skeleton_spawn_egg" },
+                        { "name": "minecraft:zoglin_spawn_egg" },
+                        { "name": "minecraft:zombie_pigman_spawn_egg" },
+                        { "name": "minecraft:enderman_spawn_egg" },
+                        { "name": "minecraft:endermite_spawn_egg" },
+                        { "name": "minecraft:shulker_spawn_egg" }
                     ]
                 },
                 {

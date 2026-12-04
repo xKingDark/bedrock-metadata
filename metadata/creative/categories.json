@@ -32,6 +32,10 @@
                     "name": "minecraft:itemGroup.name.trapdoor"
                 },
                 {
+                    "icon": "minecraft:iron_bars",
+                    "name": "minecraft:itemGroup.name.bars"
+                },
+                {
                     "icon": "minecraft:glass",
                     "name": "minecraft:itemGroup.name.glass"
                 },
@@ -105,6 +109,10 @@
                     "name": "minecraft:itemGroup.name.sword"
                 },
                 {
+                    "icon": "minecraft:wooden_spear",
+                    "name": "minecraft:itemGroup.name.spear"
+                },
+                {
                     "icon": "minecraft:wooden_axe",
                     "name": "minecraft:itemGroup.name.axe"
                 },
@@ -137,8 +145,20 @@
                     "name": "minecraft:itemGroup.name.goatHorn"
                 },
                 {
+                    "icon": "minecraft:white_harness",
+                    "name": "minecraft:itemGroup.name.harnesses"
+                },
+                {
+                    "icon": "minecraft:bundle",
+                    "name": "minecraft:itemGroup.name.bundles"
+                },
+                {
                     "icon": "minecraft:leather_horse_armor",
                     "name": "minecraft:itemGroup.name.horseArmor"
+                },
+                {
+                    "icon": "minecraft:copper_nautilus_armor",
+                    "name": "minecraft:itemGroup.name.nautilus_armor"
                 },
                 {
                     "icon": "minecraft:potion",
@@ -151,6 +171,10 @@
                 {
                     "icon": "minecraft:lingering_potion",
                     "name": "minecraft:itemGroup.name.lingeringPotion"
+                },
+                {
+                    "icon": "minecraft:ominous_bottle",
+                    "name": "minecraft:itemGroup.name.ominousBottle"
                 }
             ]
         },
@@ -162,6 +186,14 @@
                     "name": "minecraft:itemGroup.name.bed"
                 },
                 {
+                    "icon": "minecraft:red_cushion",
+                    "name": "minecraft:itemGroup.name.cushion"
+                },
+                {
+                    "icon": "minecraft:lantern",
+                    "name": "minecraft:itemGroup.name.lanterns"
+                },
+                {
                     "icon": "minecraft:candle",
                     "name": "minecraft:itemGroup.name.candles"
                 },
@@ -170,12 +202,20 @@
                     "name": "minecraft:itemGroup.name.anvil"
                 },
                 {
+                    "icon": "minecraft:oak_shelf",
+                    "name": "minecraft:itemGroup.name.shelf"
+                },
+                {
                     "icon": "minecraft:chest",
                     "name": "minecraft:itemGroup.name.chest"
                 },
                 {
                     "icon": "minecraft:undyed_shulker_box",
                     "name": "minecraft:itemGroup.name.shulkerBox"
+                },
+                {
+                    "icon": "minecraft:copper_golem_statue",
+                    "name": "minecraft:itemGroup.name.copper_golem_statue"
                 },
                 {
                     "icon": "minecraft:music_disc_13",
@@ -192,6 +232,10 @@
                 {
                     "icon": "minecraft:creeper_head",
                     "name": "minecraft:itemGroup.name.skull"
+                },
+                {
+                    "icon": "minecraft:lightning_rod",
+                    "name": "minecraft:itemGroup.name.lightning_rod"
                 },
                 {
                     "icon": "minecraft:oak_boat",
@@ -228,6 +272,10 @@
                 {
                     "icon": "minecraft:netherite_upgrade_smithing_template",
                     "name": "minecraft:itemGroup.name.smithing_templates"
+                },
+                {
+                    "icon": "minecraft:iron_chain",
+                    "name": "minecraft:itemGroup.name.chains"
                 }
             ]
         },

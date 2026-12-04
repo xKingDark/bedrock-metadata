@@ -2,11 +2,11 @@
 // Project: https://github.com/xKingDark/bedrock-metadata
 // Definitions by: xKingDark <https://github.com/xKingDark>
 /**
- * @internal
+ * @beta
  * @packageDocumentation
  * Manifest Details
  * ```json
- * { "module_name": "@minecraft/server-ui", "version": "2.2.0-internal" }
+ * { "module_name": "@minecraft/server-ui", "version": "2.4.0-beta" }
  * ```
  */
 import * as minecraftcommon from "@minecraft/common";
@@ -75,6 +75,7 @@ export class CustomForm {
     constructor(
         player: minecraftserver.Player,
         title: ObservableString | ObservableUIRawMessage | string | UIRawMessage,
+        options?: CustomFormOptions,
     );
     /**
      * @remarks This function can't be called in restricted-execution mode.
@@ -166,6 +167,14 @@ export class CustomForm {
      *
      * @throws This function can throw errors.
      *
+     * {@link InvalidFormModificationError}
+     */
+    multiButtonRow(buttons: ButtonData[], options?: MultiButtonRowOptions): CustomForm;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
      * {@link minecraftcommon.EngineError}
      *
      * {@link FormVisibilityError}
@@ -227,33 +236,6 @@ export class CustomForm {
     ): CustomForm;
 }
 
-export class DataStore {
-    private constructor();
-    /**
-     * @remarks This function can't be called in restricted-execution mode.
-     *
-     * @throws This function can throw errors.
-     *
-     * {@link minecraftserver.InvalidEntityError}
-     */
-    getProperty(player: minecraftserver.Player, dataStoreName: string, property: string): string | undefined;
-    /**
-     * @remarks This function can't be called in restricted-execution mode.
-     *
-     * @throws This function can throw errors.
-     *
-     * {@link minecraftserver.InvalidEntityError}
-     *
-     * {@link InvalidPathError}
-     */
-    getPropertyPath(
-        player: minecraftserver.Player,
-        dataStoreName: string,
-        property: string,
-        path: string,
-    ): string | undefined;
-}
-
 export class FormResponse {
     private constructor();
     readonly cancelationReason?: FormCancelationReason;
@@ -269,6 +251,7 @@ export class MessageBox {
     constructor(
         player: minecraftserver.Player,
         title: ObservableString | ObservableUIRawMessage | string | UIRawMessage,
+        options?: MessageBoxOptions,
     );
     /**
      * @remarks This function can't be called in restricted-execution mode.
@@ -277,7 +260,10 @@ export class MessageBox {
      *
      * {@link InvalidFormModificationError}
      */
-    body(body: ObservableString | ObservableUIRawMessage | string | UIRawMessage): MessageBox;
+    body(
+        body: ObservableString | ObservableUIRawMessage | string | UIRawMessage,
+        options?: MessageBoxBodyOptions,
+    ): MessageBox;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -296,9 +282,42 @@ export class MessageBox {
      *
      * {@link InvalidFormModificationError}
      */
+    button1WithOptions(
+        label: ObservableString | ObservableUIRawMessage | string | UIRawMessage,
+        options?: MessageBoxButtonOptions,
+    ): MessageBox;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidFormModificationError}
+     */
     button2(
         label: ObservableString | ObservableUIRawMessage | string | UIRawMessage,
         tooltip?: ObservableString | ObservableUIRawMessage | string | UIRawMessage,
+    ): MessageBox;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidFormModificationError}
+     */
+    button2WithOptions(
+        label: ObservableString | ObservableUIRawMessage | string | UIRawMessage,
+        options?: MessageBoxButtonOptions,
+    ): MessageBox;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link InvalidFormModificationError}
+     */
+    button3WithOptions(
+        label: ObservableString | ObservableUIRawMessage | string | UIRawMessage,
+        options?: MessageBoxButtonOptions,
     ): MessageBox;
     /**
      * @remarks This function can't be called in restricted-execution mode.
@@ -550,11 +569,20 @@ export class UIManager {
     closeAllForms(player: minecraftserver.Player): void;
 }
 
+export interface ButtonData {
+    label: ObservableString | ObservableUIRawMessage | string | UIRawMessage;
+    onClick: () => void;
+    options?: ButtonOptions;
+}
+
 export interface ButtonOptions {
     disabled?: boolean | ObservableBoolean;
+    imageDetails?: ImageDetails;
     tooltip?: ObservableString | ObservableUIRawMessage | string | UIRawMessage;
     visible?: boolean | ObservableBoolean;
 }
+
+export interface CustomFormOptions {}
 
 export interface DividerOptions {
     visible?: boolean | ObservableBoolean;
@@ -569,7 +597,13 @@ export interface DropdownItemData {
 export interface DropdownOptions {
     description?: ObservableString | ObservableUIRawMessage | string | UIRawMessage;
     disabled?: boolean | ObservableBoolean;
+    tooltip?: ObservableString | ObservableUIRawMessage | string | UIRawMessage;
     visible?: boolean | ObservableBoolean;
+}
+
+export interface ImageDetails {
+    imagePackId: ObservableString | string;
+    imageSrc: ObservableString | string;
 }
 
 export interface ImageOptions {
@@ -577,6 +611,17 @@ export interface ImageOptions {
     tooltip?: ObservableString | ObservableUIRawMessage | string | UIRawMessage;
     visible?: boolean | ObservableBoolean;
     width?: number | ObservableNumber;
+}
+
+export interface MessageBoxBodyOptions {}
+
+export interface MessageBoxButtonOptions {
+    imageDetails?: ImageDetails;
+    tooltip?: ObservableString | ObservableUIRawMessage | string | UIRawMessage;
+}
+
+export interface MessageBoxOptions {
+    showHorizontalButtons: boolean;
 }
 
 export interface MessageBoxResult {
@@ -605,6 +650,10 @@ export interface ModalFormDataToggleOptions {
     tooltip?: minecraftserver.RawMessage | string;
 }
 
+export interface MultiButtonRowOptions {
+    visible?: boolean | ObservableBoolean;
+}
+
 export interface ObservableOptions {
     clientWritable: boolean;
 }
@@ -612,7 +661,9 @@ export interface ObservableOptions {
 export interface SliderOptions {
     description?: ObservableString | ObservableUIRawMessage | string | UIRawMessage;
     disabled?: boolean | ObservableBoolean;
+    fixedFormatDigits?: number | ObservableNumber;
     step?: number | ObservableNumber;
+    tooltip?: ObservableString | ObservableUIRawMessage | string | UIRawMessage;
     visible?: boolean | ObservableBoolean;
 }
 
@@ -623,16 +674,19 @@ export interface SpacingOptions {
 export interface TextFieldOptions {
     description?: ObservableString | ObservableUIRawMessage | string | UIRawMessage;
     disabled?: boolean | ObservableBoolean;
+    tooltip?: ObservableString | ObservableUIRawMessage | string | UIRawMessage;
     visible?: boolean | ObservableBoolean;
 }
 
 export interface TextOptions {
+    tooltip?: ObservableString | ObservableUIRawMessage | string | UIRawMessage;
     visible?: boolean | ObservableBoolean;
 }
 
 export interface ToggleOptions {
     description?: ObservableString | ObservableUIRawMessage | string | UIRawMessage;
     disabled?: boolean | ObservableBoolean;
+    tooltip?: ObservableString | ObservableUIRawMessage | string | UIRawMessage;
     visible?: boolean | ObservableBoolean;
 }
 
@@ -689,15 +743,6 @@ export class InvalidObservableError extends Error {
 }
 
 // @ts-ignore
-export class InvalidPathError extends Error {
-    private constructor();
-    /**
-     * @remarks This property can be read in early-execution mode.
-     */
-    readonly path: string;
-}
-
-// @ts-ignore
 export class PlayerLeftError extends Error {
     private constructor();
     /**
@@ -706,7 +751,4 @@ export class PlayerLeftError extends Error {
     readonly formId: string;
 }
 
-export const testConstant = 5;
-
-export const ddui: DataStore;
 export const uiManager: UIManager;
