@@ -28,12 +28,29 @@ export enum AnnotationFacing {
     Manual = 1,
 }
 
+export enum AnnotationInteractionMode {
+    None    = 0,
+    Drawing = 1,
+    Erasing = 2,
+}
+
+export enum AnnotationNoteType {
+    Csv  = "Csv",
+    Text = "Text",
+}
+
+export enum AnnotationTransactionPayloadType {
+    Everything = 0,
+    Location   = 1,
+    Visibility = 2,
+    Tags       = 3,
+}
+
 export enum AnnotationType {
-    Invalid      = 0,
-    Drawing      = 1,
-    Image        = 2,
-    Text         = 3,
-    CommentBlock = 4,
+    Invalid       = 0,
+    Drawing       = 1,
+    Text          = 3,
+    CommentEntity = 4,
 }
 
 export enum AudioSettingsProperty {
@@ -114,6 +131,11 @@ export enum CursorControlMode {
     Fixed            = 3,
 }
 
+export enum CursorPrecisionMode {
+    Block = 0,
+    Point = 1,
+}
+
 export enum CursorTargetMode {
     Block = 0,
     Face  = 1,
@@ -123,6 +145,17 @@ export enum DaylightCycle {
     Normal    = 0,
     AlwaysDay = 1,
     LockTime  = 2,
+}
+
+export enum DirectionAxisLock {
+    None = 0,
+    X    = 1,
+    Y    = 2,
+    XY   = 3,
+    Z    = 4,
+    XZ   = 5,
+    YZ   = 6,
+    XYZ  = 7,
 }
 
 export enum EditorMode {
@@ -569,6 +602,12 @@ export enum WidgetGroupSelectionMode {
     Single   = "Single",
 }
 
+export enum WidgetGuideSensorBlockFilter {
+    Any        = 0,
+    Collidable = 1,
+    FullBlocks = 2,
+}
+
 export enum WidgetGuideSensorDirection {
     None      = 0,
     PositiveY = 1,
@@ -594,14 +633,63 @@ export enum WorldGeneratorType {
     Void      = "Void",
 }
 
+export class AnnotationDrawingInteractionSettings {
+    readonly mode: AnnotationInteractionMode;
+    readonly target?: string;
+    constructor(target?: string);
+}
+
+export class AnnotationDrawInteractionResult {
+    private constructor();
+    readonly annotationId: string;
+    readonly isCreation: boolean;
+    readonly isSuccess: boolean;
+}
+
+export class AnnotationErasingInteractionSettings {
+    readonly mode: AnnotationInteractionMode;
+    readonly target?: string;
+    constructor(target?: string);
+}
+
 export class AnnotationInstance {
     private constructor();
+    readonly isLocked: boolean;
     readonly isValid: boolean;
     readonly metadata: AnnotationMetadata;
 }
 
 export class AnnotationManager {
     private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    acquireAnnotationLock(id: string, lockId?: string): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    beginDrawingInteraction(
+        targetOrCreateSettings: DrawingAnnotationCreateSettings | string,
+        startPosition: minecraftserver.Vector3,
+        callback: (arg0: AnnotationDrawInteractionResult) => void,
+        segmentSettings: DrawingAnnotationSegmentSettings,
+    ): number;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    cancelDrawingStroke(): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    createCommentEntityAnnotation(
+        dimension: minecraftserver.Dimension,
+        location: minecraftserver.Vector3,
+        settings?: CommentEntityAnnotationSettings,
+    ): AnnotationMetadata | undefined;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
@@ -613,11 +701,19 @@ export class AnnotationManager {
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
-    deleteAnnotation(id: string): void;
+    deleteAnnotation(id: string): boolean;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
-    deleteAnnotations(ids: string[]): void;
+    deleteAnnotations(ids: string[]): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    endDrawingInteraction(requestId: number): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    exportAnnotationNotes(ids: string[], file: SaveFileHandle, format: AnnotationNoteType): Promise<void>;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
@@ -629,7 +725,15 @@ export class AnnotationManager {
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
+    getInteractionMode(): AnnotationInteractionMode;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
     getMetadata(id: string): AnnotationMetadata | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    getPlayerVisibleAnnotations(): string[];
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
@@ -637,7 +741,33 @@ export class AnnotationManager {
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
+    isAnnotationLocked(id: string): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    isAnnotationLockedByMe(id: string): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    isAnnotationVisible(id: string): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
     leaseInstance(id: string): Promise<LeasedAnnotationInstance>;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    releaseAnnotationLock(id: string, lockId?: string): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setDrawingDistanceScalingEnabled(enabled: boolean): void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    setInteractionSettings(
+        settings?: AnnotationDrawingInteractionSettings | AnnotationErasingInteractionSettings,
+    ): void;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
@@ -646,8 +776,10 @@ export class AnnotationManager {
 
 export class AnnotationMetadata {
     private constructor();
+    readonly creationDate: number;
     readonly dimension: string;
     readonly id: string;
+    readonly isLocked: boolean;
     readonly isValid: boolean;
     readonly location: minecraftserver.Vector3;
     readonly name: string;
@@ -670,6 +802,16 @@ export class AnnotationMetadata {
      * @remarks This function can't be called in restricted-execution mode.
      */
     setVisible(visible: boolean): void;
+}
+
+export class AnnotationTransactionOperation {
+    constructor(annotationManager: AnnotationManager, pendingTransaction: PendingTransaction);
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    trackAnnotationChange(payload: AnnotationTransactionPayloadType, annotationIds?: string[]): boolean;
 }
 
 export class AudioSettings {
@@ -1060,7 +1202,7 @@ export class BrushShapeManager {
      *
      * @throws This function can throw errors.
      */
-    beginPainting(onComplete: (arg0: PaintCompletionState) => void): void;
+    beginPainting(onComplete: (arg0: PaintCompletionState) => void, pendingTransaction?: PendingTransaction): void;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
@@ -1174,7 +1316,7 @@ export class BrushShapeManager {
      *
      * @throws This function can throw errors.
      */
-    singlePaint(onComplete: (arg0: PaintCompletionState) => void): void;
+    singlePaint(onComplete: (arg0: PaintCompletionState) => void, pendingTransaction?: PendingTransaction): void;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
@@ -1189,6 +1331,12 @@ export class ClientFilesystem {
      * @throws This function can throw errors.
      */
     chooseFile(options: FileSelectorOptions): Promise<string>;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    chooseSaveFile(options: FileSelectorOptions): Promise<SaveFileHandle>;
 }
 
 export class ClientInteractiveTools {
@@ -1361,6 +1509,55 @@ export class ClipboardManager {
     create(): ClipboardItem;
 }
 
+// @ts-ignore
+export class CommentEntityAnnotationInstance extends AnnotationInstance {
+    private constructor();
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    anchorOrientation: AnnotationAnchorOrientation;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    body: string;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    bodyTextColor: minecraftserver.RGBA;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    bodyTextSize: number;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    facing: AnnotationFacing;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    rotation?: minecraftserver.Vector3;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    showBody: boolean;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    showTitle: boolean;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    titleColor: minecraftserver.RGBA;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    titleTextSize: number;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    widthLimit: number;
+}
+
 export class CurrentThemeChangeAfterEvent {
     private constructor();
     readonly id: string;
@@ -1420,6 +1617,12 @@ export class Cursor {
      * @throws This property can throw when used.
      */
     readonly maxViewBlockDistance: number;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    getCollisionPoint(): minecraftserver.Vector3;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -1950,6 +2153,32 @@ export class DataTransferRequestResponse {
     readonly schema: string;
 }
 
+// @ts-ignore
+export class DrawingAnnotationInstance extends AnnotationInstance {
+    private constructor();
+    readonly lineSegments: DrawingAnnotationLineSegment[];
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    notes: string;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    addLineSegment(segment: DrawingAnnotationLineSegment): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    getBlockBounds(): minecraftserver.BlockBoundingBox | undefined;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    removeLineSegment(segmentIndex: number): boolean;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    updateLineSegment(segmentIndex: number, settings: DrawingAnnotationLineSegmentSettings): boolean;
+}
+
 export class EditorConstants {
     private constructor();
     readonly maxBlockVolume: number;
@@ -2205,10 +2434,8 @@ export class FeatureFlagManager {
     readonly isHost: boolean;
     /**
      * @remarks This function can't be called in restricted-execution mode.
-     *
-     * @throws This function can throw errors.
      */
-    getFlag(name: string): boolean;
+    getFlag(name: string): boolean | undefined;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -2225,6 +2452,12 @@ export class FeatureFlagManager {
      * @remarks This function can't be called in restricted-execution mode.
      */
     getFlagNames(): string[];
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    isFlagReadOnly(name: string): boolean;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -2534,6 +2767,7 @@ export class InternalPlayerServiceContext {
     readonly prefabManager: PrefabManager;
     readonly realmsService: RealmsService;
     readonly regionManager: PlayerProjectRegionManager;
+    readonly studioBridge: StudioBridgeEditSessionManager;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      */
@@ -3135,6 +3369,12 @@ export class PlaytestManager {
     getPlaytestSessionAvailability(): PlaytestSessionResult;
 }
 
+// @ts-ignore
+export class PrefabBakeTaskPromise extends TaskPromiseBase {
+    private constructor();
+    readonly promise: Promise<PrefabBakeResult>;
+}
+
 export class PrefabInstanceInteractionEvent {
     private constructor();
     readonly eventData: 
@@ -3199,6 +3439,18 @@ export class PrefabManager {
         transactionHandler: TransactionHandler,
         closure: (arg0: string, arg1: string) => void,
     ): PrefabInstanceTransactionOperationHandler;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    bakeAllInstances(): PrefabBakeTaskPromise;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    bakeInstances(instances: PrefabTemplateInstance[]): PrefabBakeTaskPromise;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -3293,6 +3545,7 @@ export class PrefabManager {
      * {@link PrefabServiceError}
      */
     endCapturingMouseClicks(): void;
+    getChangeRevision(): number;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -3331,6 +3584,7 @@ export class PrefabManager {
      * {@link PrefabServiceError}
      */
     getTemplateList(): PrefabTemplateMetadata[];
+    isBakeInProgress(): boolean;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -3563,16 +3817,6 @@ export class PrefabTemplateInstance {
      * @remarks This property can't be edited in restricted-execution mode.
      */
     location: minecraftserver.Vector3;
-    /**
-     * @throws This function can throw errors.
-     *
-     * {@link Error}
-     *
-     * {@link PrefabErrorInvalidInstance}
-     *
-     * {@link PrefabServiceError}
-     */
-    bakeInstance(): void;
     /**
      * @throws This function can throw errors.
      *
@@ -3974,6 +4218,15 @@ export class RelativeVolumeListBlockVolume extends minecraftserver.BlockVolumeBa
     translate(offset: minecraftserver.Vector3): void;
 }
 
+export class SaveFileHandle {
+    private constructor();
+    readonly path: string;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    write(contents: string): Promise<void>;
+}
+
 export class SelectionChangeAfterEventSignal {
     private constructor();
     /**
@@ -4151,6 +4404,57 @@ export class SpeedSettings {
     setAll(properties: Record<string, number>): void;
 }
 
+export class StudioBridgeEditSession {
+    private constructor();
+    readonly id: string;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    cancel(): Promise<void>;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    submit(): Promise<void>;
+}
+
+export class StudioBridgeEditSessionManager {
+    private constructor();
+    readonly sessionStarted: StudioBridgeEditSessionStartedEventSignal;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    getSessionId(): string;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     */
+    isSessionActive(): boolean;
+}
+
+export class StudioBridgeEditSessionStartedEventSignal {
+    private constructor();
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    subscribe(callback: (arg0: StudioBridgeEditSession) => void): (arg0: StudioBridgeEditSession) => void;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     */
+    unsubscribe(callback: (arg0: StudioBridgeEditSession) => void): void;
+}
+
+// @ts-ignore
+export class StudioBridgeStructureEditSession extends StudioBridgeEditSession {
+    private constructor();
+}
+
 export class TaskPromiseBase {
     private constructor();
     readonly cancelled: boolean;
@@ -4179,7 +4483,15 @@ export class TextAnnotationInstance extends AnnotationInstance {
     /**
      * @remarks This property can't be edited in restricted-execution mode.
      */
+    bodyTextSize: number;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
     facing: AnnotationFacing;
+    /**
+     * @remarks This property can't be edited in restricted-execution mode.
+     */
+    rotation?: minecraftserver.Vector3;
     /**
      * @remarks This property can't be edited in restricted-execution mode.
      */
@@ -5414,6 +5726,21 @@ export interface ClipboardWriteOptions {
     rotation?: minecraftserver.StructureRotation;
 }
 
+// @ts-ignore
+export interface CommentEntityAnnotationSettings extends AnnotationSettings {
+    anchorOrientation?: AnnotationAnchorOrientation;
+    body?: string;
+    bodyTextColor?: minecraftserver.RGBA;
+    bodyTextSize?: number;
+    facing?: AnnotationFacing;
+    rotation?: minecraftserver.Vector3;
+    showBody?: boolean;
+    showTitle?: boolean;
+    titleColor?: minecraftserver.RGBA;
+    titleTextSize?: number;
+    widthLimit?: number;
+}
+
 export interface ContiguousSelectionProperties {
     checkForAdjacentFace?: boolean;
     contiguousSelectionBlockList?: string[];
@@ -5432,9 +5759,12 @@ export interface CursorPosition {
 
 export interface CursorProperties {
     controlMode?: CursorControlMode;
+    directionAxisLock?: DirectionAxisLock;
     fillColor?: minecraftserver.RGBA;
     fixedModeDistance?: number;
+    offset?: minecraftserver.Vector3;
     outlineColor?: minecraftserver.RGBA;
+    precisionMode?: CursorPrecisionMode;
     projectThroughLiquid?: boolean;
     targetMode?: CursorTargetMode;
     visible?: boolean;
@@ -5476,6 +5806,33 @@ export interface DataTransferRequestDataOptions {
 export interface DataTransferSendDataOptions {
     identifier?: string;
     lockToBiome?: boolean;
+}
+
+// @ts-ignore
+export interface DrawingAnnotationCreateSettings extends AnnotationSettings {
+    notes?: string;
+}
+
+export interface DrawingAnnotationLineSegment {
+    color: minecraftserver.RGBA;
+    lineWeight: number;
+    points: minecraftserver.Vector3[];
+}
+
+export interface DrawingAnnotationLineSegmentSettings {
+    color: minecraftserver.RGBA;
+    lineWeight: number;
+}
+
+export interface DrawingAnnotationSegmentSettings {
+    color: minecraftserver.RGBA;
+    lineWeight: number;
+}
+
+// @ts-ignore
+export interface DrawingAnnotationSettings extends AnnotationSettings {
+    lineSegments: DrawingAnnotationLineSegment[];
+    notes?: string;
 }
 
 export interface EditorJigsawSection {
@@ -5526,6 +5883,7 @@ export interface ExtrudeInteractiveToolOptions {
 }
 
 export interface FileSelectorOptions {
+    defaultFileName?: string;
     extensions: string[];
     maxFileSize: number;
     title?: string;
@@ -5564,6 +5922,7 @@ export interface GameOptions {
     hardcore?: boolean;
     immediateRespawn?: boolean;
     insomnia?: boolean;
+    keepAnnotations?: boolean;
     keepInventory?: boolean;
     keepPlayerData?: boolean;
     lanVisibility?: boolean;
@@ -5718,6 +6077,13 @@ export interface PersistenceQueryGroupOptions {
     version?: number;
 }
 
+export interface PrefabBakeResult {
+    baked: number;
+    failed: number;
+    skipped: number;
+    total: number;
+}
+
 export interface PrefabInstanceInteractionEventClicked {
     altPressed: boolean;
     ctrlPressed: boolean;
@@ -5769,9 +6135,11 @@ export interface PrefabTemplateInstanceLocation {
 }
 
 export interface PrefabTemplateMetadata {
+    creationTime: number;
     description: string;
     displayName: string;
     instanceReferenceCount: number;
+    modifiedTime: number;
     name: string;
     notes: string;
     readOnly: boolean;
@@ -5874,7 +6242,9 @@ export interface TextAnnotationSettings extends AnnotationSettings {
     anchorOrientation?: AnnotationAnchorOrientation;
     body?: string;
     bodyTextColor?: minecraftserver.RGBA;
+    bodyTextSize?: number;
     facing?: AnnotationFacing;
+    rotation?: minecraftserver.Vector3;
     showBody?: boolean;
     showTitle?: boolean;
     titleColor?: minecraftserver.RGBA;
@@ -5947,6 +6317,7 @@ export interface WidgetComponentEntityOptions extends WidgetComponentBaseOptions
 // @ts-ignore
 export interface WidgetComponentGizmoOptions extends WidgetComponentBaseOptions {
     axes?: Axis;
+    constrainToBlockCenters?: boolean;
     enablePlanes?: boolean;
     normalizedAutoOffset?: minecraftserver.Vector3;
     rotationAxes?: Axis;
@@ -5964,6 +6335,7 @@ export interface WidgetComponentGridOptions extends WidgetComponentBaseOptions {
 
 // @ts-ignore
 export interface WidgetComponentGuideOptions extends WidgetComponentBaseOptions {
+    blockFilter?: WidgetGuideSensorBlockFilter;
     directions?: WidgetGuideSensorDirection;
 }
 

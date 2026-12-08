@@ -1962,6 +1962,22 @@
             "display_name": "Brick Wall"
         },
         {
+            "id": 1504,
+            "name": "minecraft:brittle_ice",
+            "states": [
+                {
+                    "name": "age",
+                    "default_value": 0,
+                    "values": {
+                        "min": 0,
+                        "max": 3
+                    }
+                }
+            ],
+            "localization_key": "tile.brittle_ice.name",
+            "display_name": "Brittle Ice"
+        },
+        {
             "id": 680,
             "name": "minecraft:brown_candle",
             "states": [
@@ -2282,6 +2298,90 @@
             "states": [],
             "localization_key": "tile.calcite.name",
             "display_name": "Calcite"
+        },
+        {
+            "id": 1523,
+            "name": "minecraft:calcite_double_slab",
+            "states": [
+                {
+                    "name": "minecraft:vertical_half",
+                    "default_value": "bottom"
+                }
+            ],
+            "localization_key": "tile.calcite_double_slab.name",
+            "display_name": "Calcite Double Slab"
+        },
+        {
+            "id": 1525,
+            "name": "minecraft:calcite_pillar",
+            "states": [
+                {
+                    "name": "pillar_axis",
+                    "default_value": "y"
+                }
+            ],
+            "localization_key": "tile.calcite_pillar.name",
+            "display_name": "Calcite Pillar"
+        },
+        {
+            "id": 1522,
+            "name": "minecraft:calcite_slab",
+            "states": [
+                {
+                    "name": "minecraft:vertical_half",
+                    "default_value": "bottom"
+                }
+            ],
+            "localization_key": "tile.calcite_slab.name",
+            "display_name": "Calcite Slab"
+        },
+        {
+            "id": 1521,
+            "name": "minecraft:calcite_stairs",
+            "states": [
+                {
+                    "name": "minecraft:corner",
+                    "default_value": "none"
+                },
+                {
+                    "name": "upside_down_bit",
+                    "default_value": false
+                },
+                {
+                    "name": "weirdo_direction",
+                    "default_value": 0
+                }
+            ],
+            "localization_key": "tile.calcite_stairs.name",
+            "display_name": "Calcite Stairs"
+        },
+        {
+            "id": 1524,
+            "name": "minecraft:calcite_wall",
+            "states": [
+                {
+                    "name": "wall_connection_type_east",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_north",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_south",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_west",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_post_bit",
+                    "default_value": false
+                }
+            ],
+            "localization_key": "tile.calcite_wall.name",
+            "display_name": "Calcite Wall"
         },
         {
             "id": 835,
@@ -2823,6 +2923,13 @@
             "display_name": "Chiseled Nether Bricks"
         },
         {
+            "id": 1513,
+            "name": "minecraft:chiseled_packed_ice",
+            "states": [],
+            "localization_key": "tile.chiseled_packed_ice.name",
+            "display_name": "Chiseled Packed Ice"
+        },
+        {
             "id": 534,
             "name": "minecraft:chiseled_polished_blackstone",
             "states": [],
@@ -2861,6 +2968,13 @@
             "states": [],
             "localization_key": "tile.sandstone.chiseled.name",
             "display_name": "Chiseled Sandstone"
+        },
+        {
+            "id": 1536,
+            "name": "minecraft:chiseled_soulshale",
+            "states": [],
+            "localization_key": "tile.chiseled_soulshale.name",
+            "display_name": "Chiseled Soulshale"
         },
         {
             "id": 1125,
@@ -5241,17 +5355,6 @@
             "states": [],
             "localization_key": "tile.dirt_with_roots.name",
             "display_name": "Rooted Dirt"
-        },
-        {
-            "id": 1506,
-            "name": "minecraft:disc_press",
-            "states": [
-                {
-                    "name": "minecraft:cardinal_direction",
-                    "default_value": "south"
-                }
-            ],
-            "localization_key": "tile.disc_press.name"
         },
         {
             "id": 23,
@@ -8094,7 +8197,8 @@
                     "default_value": "up"
                 }
             ],
-            "localization_key": "tile.ice_crystal.name"
+            "localization_key": "tile.ice_crystal.name",
+            "display_name": "Ice Crystal"
         },
         {
             "id": 1502,
@@ -8113,7 +8217,8 @@
                     "default_value": true
                 }
             ],
-            "localization_key": "tile.icicle.name"
+            "localization_key": "tile.icicle.name",
+            "display_name": "Icicle"
         },
         {
             "id": 1117,
@@ -11310,6 +11415,85 @@
             "display_name": "Packed Ice"
         },
         {
+            "id": 1515,
+            "name": "minecraft:packed_ice_brick_double_slab",
+            "states": [
+                {
+                    "name": "minecraft:vertical_half",
+                    "default_value": "bottom"
+                }
+            ],
+            "localization_key": "tile.packed_ice_brick_double_slab.name",
+            "display_name": "Packed Ice Brick Double Slab"
+        },
+        {
+            "id": 1511,
+            "name": "minecraft:packed_ice_brick_slab",
+            "states": [
+                {
+                    "name": "minecraft:vertical_half",
+                    "default_value": "bottom"
+                }
+            ],
+            "localization_key": "tile.packed_ice_brick_slab.name",
+            "display_name": "Packed Ice Brick Slab"
+        },
+        {
+            "id": 1512,
+            "name": "minecraft:packed_ice_brick_stairs",
+            "states": [
+                {
+                    "name": "minecraft:corner",
+                    "default_value": "none"
+                },
+                {
+                    "name": "upside_down_bit",
+                    "default_value": false
+                },
+                {
+                    "name": "weirdo_direction",
+                    "default_value": 0
+                }
+            ],
+            "localization_key": "tile.packed_ice_brick_stairs.name",
+            "display_name": "Packed Ice Brick Stairs"
+        },
+        {
+            "id": 1514,
+            "name": "minecraft:packed_ice_brick_wall",
+            "states": [
+                {
+                    "name": "wall_connection_type_east",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_north",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_south",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_west",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_post_bit",
+                    "default_value": false
+                }
+            ],
+            "localization_key": "tile.packed_ice_brick_wall.name",
+            "display_name": "Packed Ice Brick Wall"
+        },
+        {
+            "id": 1505,
+            "name": "minecraft:packed_ice_bricks",
+            "states": [],
+            "localization_key": "tile.packed_ice_bricks.name",
+            "display_name": "Packed Ice Bricks"
+        },
+        {
             "id": 732,
             "name": "minecraft:packed_mud",
             "states": [],
@@ -12271,6 +12455,164 @@
             "display_name": "Polished Blackstone Wall"
         },
         {
+            "id": 1530,
+            "name": "minecraft:polished_calcite",
+            "states": [],
+            "localization_key": "tile.polished_calcite.name",
+            "display_name": "Polished Calcite"
+        },
+        {
+            "id": 1533,
+            "name": "minecraft:polished_calcite_brick_double_slab",
+            "states": [
+                {
+                    "name": "minecraft:vertical_half",
+                    "default_value": "bottom"
+                }
+            ],
+            "localization_key": "tile.polished_calcite_brick_double_slab.name",
+            "display_name": "Polished Calcite Brick Double Slab"
+        },
+        {
+            "id": 1532,
+            "name": "minecraft:polished_calcite_brick_slab",
+            "states": [
+                {
+                    "name": "minecraft:vertical_half",
+                    "default_value": "bottom"
+                }
+            ],
+            "localization_key": "tile.polished_calcite_brick_slab.name",
+            "display_name": "Polished Calcite Brick Slab"
+        },
+        {
+            "id": 1531,
+            "name": "minecraft:polished_calcite_brick_stairs",
+            "states": [
+                {
+                    "name": "minecraft:corner",
+                    "default_value": "none"
+                },
+                {
+                    "name": "upside_down_bit",
+                    "default_value": false
+                },
+                {
+                    "name": "weirdo_direction",
+                    "default_value": 0
+                }
+            ],
+            "localization_key": "tile.polished_calcite_brick_stairs.name",
+            "display_name": "Polished Calcite Brick Stairs"
+        },
+        {
+            "id": 1534,
+            "name": "minecraft:polished_calcite_brick_wall",
+            "states": [
+                {
+                    "name": "wall_connection_type_east",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_north",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_south",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_west",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_post_bit",
+                    "default_value": false
+                }
+            ],
+            "localization_key": "tile.polished_calcite_brick_wall.name",
+            "display_name": "Polished Calcite Brick Wall"
+        },
+        {
+            "id": 1535,
+            "name": "minecraft:polished_calcite_bricks",
+            "states": [],
+            "localization_key": "tile.polished_calcite_bricks.name",
+            "display_name": "Polished Calcite Bricks"
+        },
+        {
+            "id": 1528,
+            "name": "minecraft:polished_calcite_double_slab",
+            "states": [
+                {
+                    "name": "minecraft:vertical_half",
+                    "default_value": "bottom"
+                }
+            ],
+            "localization_key": "tile.polished_calcite_double_slab.name",
+            "display_name": "Polished Calcite Double Slab"
+        },
+        {
+            "id": 1527,
+            "name": "minecraft:polished_calcite_slab",
+            "states": [
+                {
+                    "name": "minecraft:vertical_half",
+                    "default_value": "bottom"
+                }
+            ],
+            "localization_key": "tile.polished_calcite_slab.name",
+            "display_name": "Polished Calcite Slab"
+        },
+        {
+            "id": 1526,
+            "name": "minecraft:polished_calcite_stairs",
+            "states": [
+                {
+                    "name": "minecraft:corner",
+                    "default_value": "none"
+                },
+                {
+                    "name": "upside_down_bit",
+                    "default_value": false
+                },
+                {
+                    "name": "weirdo_direction",
+                    "default_value": 0
+                }
+            ],
+            "localization_key": "tile.polished_calcite_stairs.name",
+            "display_name": "Polished Calcite Stairs"
+        },
+        {
+            "id": 1529,
+            "name": "minecraft:polished_calcite_wall",
+            "states": [
+                {
+                    "name": "wall_connection_type_east",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_north",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_south",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_west",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_post_bit",
+                    "default_value": false
+                }
+            ],
+            "localization_key": "tile.polished_calcite_wall.name",
+            "display_name": "Polished Calcite Wall"
+        },
+        {
             "id": 1369,
             "name": "minecraft:polished_cinnabar",
             "states": [],
@@ -13033,6 +13375,10 @@
             "id": 94,
             "name": "minecraft:powered_repeater",
             "states": [
+                {
+                    "name": "locked",
+                    "default_value": false
+                },
                 {
                     "name": "minecraft:cardinal_direction",
                     "default_value": "south"
@@ -14316,6 +14662,10 @@
             "name": "minecraft:scaffolding",
             "states": [
                 {
+                    "name": "bottom",
+                    "default_value": false
+                },
+                {
                     "name": "stability",
                     "default_value": 0
                 },
@@ -14754,6 +15104,85 @@
             "states": [],
             "localization_key": "tile.snow.name",
             "display_name": "Snow Block"
+        },
+        {
+            "id": 1519,
+            "name": "minecraft:snow_brick_double_slab",
+            "states": [
+                {
+                    "name": "minecraft:vertical_half",
+                    "default_value": "bottom"
+                }
+            ],
+            "localization_key": "tile.snow_brick_double_slab.name",
+            "display_name": "Snow Brick Double Slab"
+        },
+        {
+            "id": 1518,
+            "name": "minecraft:snow_brick_slab",
+            "states": [
+                {
+                    "name": "minecraft:vertical_half",
+                    "default_value": "bottom"
+                }
+            ],
+            "localization_key": "tile.snow_brick_slab.name",
+            "display_name": "Snow Brick Slab"
+        },
+        {
+            "id": 1517,
+            "name": "minecraft:snow_brick_stairs",
+            "states": [
+                {
+                    "name": "minecraft:corner",
+                    "default_value": "none"
+                },
+                {
+                    "name": "upside_down_bit",
+                    "default_value": false
+                },
+                {
+                    "name": "weirdo_direction",
+                    "default_value": 0
+                }
+            ],
+            "localization_key": "tile.snow_brick_stairs.name",
+            "display_name": "Snow Brick Stairs"
+        },
+        {
+            "id": 1520,
+            "name": "minecraft:snow_brick_wall",
+            "states": [
+                {
+                    "name": "wall_connection_type_east",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_north",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_south",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_connection_type_west",
+                    "default_value": "none"
+                },
+                {
+                    "name": "wall_post_bit",
+                    "default_value": false
+                }
+            ],
+            "localization_key": "tile.snow_brick_wall.name",
+            "display_name": "Snow Brick Wall"
+        },
+        {
+            "id": 1516,
+            "name": "minecraft:snow_bricks",
+            "states": [],
+            "localization_key": "tile.snow_bricks.name",
+            "display_name": "Snow Bricks"
         },
         {
             "id": 78,
@@ -16389,6 +16818,10 @@
             "id": 93,
             "name": "minecraft:unpowered_repeater",
             "states": [
+                {
+                    "name": "locked",
+                    "default_value": false
+                },
                 {
                     "name": "minecraft:cardinal_direction",
                     "default_value": "south"

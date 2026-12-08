@@ -1,11 +1,11 @@
 {
-    "version": "1.26.66-stable",
+    "version": "1.26.70-stable",
     "metadata": {
-        "branch": "r/26_u6",
-        "commit_hash": "cb39b93aee4586408851619d83ed05780bbd842b",
+        "branch": "r/26_u7",
+        "commit_hash": "35c6d72d7d56c0a74fe8c0b884e18194c54d87f7",
         "build_flavor": "Publish",
-        "build_id": 53696234,
-        "network_protocol": 2225,
+        "build_id": 53798458,
+        "network_protocol": 2259,
         "level": {
             "storage_version": 10,
             "chunk_format": 42,
@@ -15,15 +15,15 @@
     "platforms": [
         {
             "platform": "win32",
-            "released": "2026-11-18T21:32:08.000Z",
-            "size_in_bytes": 88757286,
-            "download_url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.66.1.zip"
+            "released": "2026-12-08T16:39:58.000Z",
+            "size_in_bytes": 92909918,
+            "download_url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.70.3.zip"
         },
         {
             "platform": "linux",
-            "released": "2026-11-18T21:27:52.000Z",
-            "size_in_bytes": 98095547,
-            "download_url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.66.1.zip"
+            "released": "2026-12-08T16:40:47.000Z",
+            "size_in_bytes": 101997733,
+            "download_url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.70.3.zip"
         }
     ]
 }

@@ -101,6 +101,7 @@
             "items": [
                 { "name": "minecraft:deep_dark" },
                 { "name": "minecraft:dripstone_caves" },
+                { "name": "minecraft:ice_caves" },
                 { "name": "minecraft:lush_caves" },
                 { "name": "minecraft:sulfur_caves" }
             ]
@@ -238,6 +239,7 @@
                 { "name": "minecraft:frozen_ocean" },
                 { "name": "minecraft:frozen_peaks" },
                 { "name": "minecraft:frozen_river" },
+                { "name": "minecraft:ice_caves" },
                 { "name": "minecraft:ice_mountains" },
                 { "name": "minecraft:ice_plains" },
                 { "name": "minecraft:ice_plains_spikes" },
@@ -324,6 +326,12 @@
             ]
         },
         {
+            "name": "hosted_ores",
+            "items": [
+                { "name": "minecraft:ice_caves" }
+            ]
+        },
+        {
             "name": "ice",
             "items": [
                 { "name": "minecraft:ice_mountains" },
@@ -331,10 +339,22 @@
             ]
         },
         {
+            "name": "ice_caves",
+            "items": [
+                { "name": "minecraft:ice_caves" }
+            ]
+        },
+        {
             "name": "ice_plains",
             "items": [
                 { "name": "minecraft:ice_plains" },
                 { "name": "minecraft:ice_plains_spikes" }
+            ]
+        },
+        {
+            "name": "intrusive_deposits",
+            "items": [
+                { "name": "minecraft:ice_caves" }
             ]
         },
         {
@@ -443,6 +463,7 @@
                 { "name": "minecraft:frozen_ocean" },
                 { "name": "minecraft:frozen_peaks" },
                 { "name": "minecraft:grove" },
+                { "name": "minecraft:ice_caves" },
                 { "name": "minecraft:ice_plains_spikes" },
                 { "name": "minecraft:jagged_peaks" },
                 { "name": "minecraft:jungle" },
@@ -563,6 +584,24 @@
             ]
         },
         {
+            "name": "no_dirt",
+            "items": [
+                { "name": "minecraft:ice_caves" }
+            ]
+        },
+        {
+            "name": "no_glow_lichen",
+            "items": [
+                { "name": "minecraft:ice_caves" }
+            ]
+        },
+        {
+            "name": "no_granite",
+            "items": [
+                { "name": "minecraft:ice_caves" }
+            ]
+        },
+        {
             "name": "no_legacy_worldgen",
             "items": [
                 { "name": "minecraft:roofed_forest" }
@@ -625,6 +664,7 @@
                 { "name": "minecraft:frozen_peaks" },
                 { "name": "minecraft:frozen_river" },
                 { "name": "minecraft:grove" },
+                { "name": "minecraft:ice_caves" },
                 { "name": "minecraft:ice_mountains" },
                 { "name": "minecraft:ice_plains" },
                 { "name": "minecraft:ice_plains_spikes" },
@@ -838,6 +878,7 @@
                 { "name": "minecraft:frozen_peaks" },
                 { "name": "minecraft:frozen_river" },
                 { "name": "minecraft:grove" },
+                { "name": "minecraft:ice_caves" },
                 { "name": "minecraft:ice_mountains" },
                 { "name": "minecraft:ice_plains" },
                 { "name": "minecraft:ice_plains_spikes" },
@@ -859,18 +900,27 @@
             "name": "spawns_cold_variant_frogs",
             "items": [
                 { "name": "minecraft:cold_beach" },
+                { "name": "minecraft:cold_ocean" },
+                { "name": "minecraft:cold_taiga" },
                 { "name": "minecraft:cold_taiga_hills" },
+                { "name": "minecraft:cold_taiga_mutated" },
+                { "name": "minecraft:deep_cold_ocean" },
                 { "name": "minecraft:deep_dark" },
                 { "name": "minecraft:deep_frozen_ocean" },
+                { "name": "minecraft:extreme_hills_edge" },
+                { "name": "minecraft:extreme_hills_plus_trees" },
                 { "name": "minecraft:frozen_ocean" },
                 { "name": "minecraft:frozen_peaks" },
                 { "name": "minecraft:frozen_river" },
                 { "name": "minecraft:grove" },
+                { "name": "minecraft:ice_caves" },
                 { "name": "minecraft:ice_mountains" },
                 { "name": "minecraft:ice_plains" },
                 { "name": "minecraft:ice_plains_spikes" },
                 { "name": "minecraft:jagged_peaks" },
+                { "name": "minecraft:legacy_frozen_ocean" },
                 { "name": "minecraft:snowy_slopes" },
+                { "name": "minecraft:stony_peaks" },
                 { "name": "minecraft:the_end" }
             ]
         },

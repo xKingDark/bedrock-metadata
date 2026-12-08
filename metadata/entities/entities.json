@@ -230,7 +230,11 @@
             "localization_key": "entity.frog.name",
             "display_name": "Frog"
         },
-        { "name": "minecraft:frostbite" },
+        {
+            "name": "minecraft:frostbite",
+            "localization_key": "entity.frostbite.name",
+            "display_name": "Frostbite"
+        },
         {
             "name": "minecraft:ghast",
             "localization_key": "entity.ghast.name",
@@ -276,7 +280,11 @@
             "localization_key": "entity.husk.name",
             "display_name": "Husk"
         },
-        { "name": "minecraft:ice_ball" },
+        {
+            "name": "minecraft:ice_ball",
+            "localization_key": "entity.ice_ball.name",
+            "display_name": "Ice Ball"
+        },
         {
             "name": "minecraft:iron_golem",
             "localization_key": "entity.iron_golem.name",

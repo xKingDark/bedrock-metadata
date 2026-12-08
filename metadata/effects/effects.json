@@ -36,7 +36,11 @@
             "localization_key": "potion.fireResistance",
             "display_name": "Fire Resistance"
         },
-        { "name": "minecraft:freezing" },
+        {
+            "name": "minecraft:freezing",
+            "localization_key": "effect.freezing",
+            "display_name": "Freezing"
+        },
         {
             "name": "minecraft:haste",
             "localization_key": "potion.digSpeed",

@@ -49,14 +49,19 @@
                         { "name": "minecraft:tuff_wall" },
                         { "name": "minecraft:tuff_brick_wall" },
                         { "name": "minecraft:polished_tuff_wall" },
-                        { "name": "minecraft:mud_brick_wall" },
-                        { "name": "minecraft:resin_brick_wall" },
                         { "name": "minecraft:cinnabar_wall" },
                         { "name": "minecraft:polished_cinnabar_wall" },
                         { "name": "minecraft:cinnabar_brick_wall" },
                         { "name": "minecraft:sulfur_wall" },
                         { "name": "minecraft:polished_sulfur_wall" },
-                        { "name": "minecraft:sulfur_brick_wall" }
+                        { "name": "minecraft:sulfur_brick_wall" },
+                        { "name": "minecraft:calcite_wall" },
+                        { "name": "minecraft:polished_calcite_wall" },
+                        { "name": "minecraft:polished_calcite_brick_wall" },
+                        { "name": "minecraft:mud_brick_wall" },
+                        { "name": "minecraft:packed_ice_brick_wall" },
+                        { "name": "minecraft:snow_brick_wall" },
+                        { "name": "minecraft:resin_brick_wall" }
                     ]
                 },
                 {
@@ -148,7 +153,19 @@
                         { "name": "minecraft:tuff_stairs" },
                         { "name": "minecraft:polished_tuff_stairs" },
                         { "name": "minecraft:tuff_brick_stairs" },
+                        { "name": "minecraft:cinnabar_stairs" },
+                        { "name": "minecraft:polished_cinnabar_stairs" },
+                        { "name": "minecraft:cinnabar_brick_stairs" },
+                        { "name": "minecraft:sulfur_stairs" },
+                        { "name": "minecraft:polished_sulfur_stairs" },
+                        { "name": "minecraft:sulfur_brick_stairs" },
+                        { "name": "minecraft:calcite_stairs" },
+                        { "name": "minecraft:polished_calcite_stairs" },
+                        { "name": "minecraft:polished_calcite_brick_stairs" },
                         { "name": "minecraft:mud_brick_stairs" },
+                        { "name": "minecraft:packed_ice_brick_stairs" },
+                        { "name": "minecraft:snow_brick_stairs" },
+                        { "name": "minecraft:resin_brick_stairs" },
                         { "name": "minecraft:cut_copper_stairs" },
                         { "name": "minecraft:exposed_cut_copper_stairs" },
                         { "name": "minecraft:weathered_cut_copper_stairs" },
@@ -157,13 +174,6 @@
                         { "name": "minecraft:waxed_exposed_cut_copper_stairs" },
                         { "name": "minecraft:waxed_weathered_cut_copper_stairs" },
                         { "name": "minecraft:waxed_oxidized_cut_copper_stairs" },
-                        { "name": "minecraft:resin_brick_stairs" },
-                        { "name": "minecraft:cinnabar_stairs" },
-                        { "name": "minecraft:polished_cinnabar_stairs" },
-                        { "name": "minecraft:cinnabar_brick_stairs" },
-                        { "name": "minecraft:sulfur_stairs" },
-                        { "name": "minecraft:polished_sulfur_stairs" },
-                        { "name": "minecraft:sulfur_brick_stairs" },
                         { "name": "minecraft:white_wool_stairs" },
                         { "name": "minecraft:light_gray_wool_stairs" },
                         { "name": "minecraft:gray_wool_stairs" },
@@ -373,7 +383,19 @@
                         { "name": "minecraft:tuff_slab" },
                         { "name": "minecraft:polished_tuff_slab" },
                         { "name": "minecraft:tuff_brick_slab" },
+                        { "name": "minecraft:cinnabar_slab" },
+                        { "name": "minecraft:polished_cinnabar_slab" },
+                        { "name": "minecraft:cinnabar_brick_slab" },
+                        { "name": "minecraft:sulfur_slab" },
+                        { "name": "minecraft:polished_sulfur_slab" },
+                        { "name": "minecraft:sulfur_brick_slab" },
+                        { "name": "minecraft:calcite_slab" },
+                        { "name": "minecraft:polished_calcite_slab" },
+                        { "name": "minecraft:polished_calcite_brick_slab" },
                         { "name": "minecraft:mud_brick_slab" },
+                        { "name": "minecraft:packed_ice_brick_slab" },
+                        { "name": "minecraft:snow_brick_slab" },
+                        { "name": "minecraft:resin_brick_slab" },
                         { "name": "minecraft:cut_copper_slab" },
                         { "name": "minecraft:exposed_cut_copper_slab" },
                         { "name": "minecraft:weathered_cut_copper_slab" },
@@ -382,13 +404,6 @@
                         { "name": "minecraft:waxed_exposed_cut_copper_slab" },
                         { "name": "minecraft:waxed_weathered_cut_copper_slab" },
                         { "name": "minecraft:waxed_oxidized_cut_copper_slab" },
-                        { "name": "minecraft:resin_brick_slab" },
-                        { "name": "minecraft:cinnabar_slab" },
-                        { "name": "minecraft:polished_cinnabar_slab" },
-                        { "name": "minecraft:cinnabar_brick_slab" },
-                        { "name": "minecraft:sulfur_slab" },
-                        { "name": "minecraft:polished_sulfur_slab" },
-                        { "name": "minecraft:sulfur_brick_slab" },
                         { "name": "minecraft:white_wool_slab" },
                         { "name": "minecraft:light_gray_wool_slab" },
                         { "name": "minecraft:gray_wool_slab" },
@@ -447,7 +462,9 @@
                         { "name": "minecraft:cinnabar_bricks" },
                         { "name": "minecraft:chiseled_cinnabar" },
                         { "name": "minecraft:sulfur_bricks" },
-                        { "name": "minecraft:chiseled_sulfur" }
+                        { "name": "minecraft:chiseled_sulfur" },
+                        { "name": "minecraft:polished_calcite_bricks" },
+                        { "name": "minecraft:calcite_pillar" }
                     ]
                 },
                 {
@@ -687,7 +704,10 @@
                         { "name": "minecraft:purpur_block" },
                         { "name": "minecraft:purpur_pillar" },
                         { "name": "minecraft:packed_mud" },
-                        { "name": "minecraft:mud_bricks" }
+                        { "name": "minecraft:mud_bricks" },
+                        { "name": "minecraft:packed_ice_bricks" },
+                        { "name": "minecraft:chiseled_packed_ice" },
+                        { "name": "minecraft:snow_bricks" }
                     ]
                 }
             ]
@@ -868,7 +888,9 @@
                         { "name": "minecraft:arrow:44" },
                         { "name": "minecraft:arrow:45" },
                         { "name": "minecraft:arrow:46" },
-                        { "name": "minecraft:arrow:47" }
+                        { "name": "minecraft:arrow:47" },
+                        { "name": "minecraft:arrow:48" },
+                        { "name": "minecraft:arrow:49" }
                     ]
                 },
                 {
@@ -921,6 +943,7 @@
                         { "name": "minecraft:carrot_on_a_stick" },
                         { "name": "minecraft:warped_fungus_on_a_stick" },
                         { "name": "minecraft:snowball" },
+                        { "name": "minecraft:ice_ball" },
                         { "name": "minecraft:wind_charge" },
                         { "name": "minecraft:shears" },
                         { "name": "minecraft:flint_and_steel" },
@@ -1077,7 +1100,9 @@
                         { "name": "minecraft:potion:43" },
                         { "name": "minecraft:potion:44" },
                         { "name": "minecraft:potion:45" },
-                        { "name": "minecraft:potion:46" }
+                        { "name": "minecraft:potion:46" },
+                        { "name": "minecraft:potion:47" },
+                        { "name": "minecraft:potion:48" }
                     ]
                 },
                 {
@@ -1129,7 +1154,9 @@
                         { "name": "minecraft:splash_potion:43" },
                         { "name": "minecraft:splash_potion:44" },
                         { "name": "minecraft:splash_potion:45" },
-                        { "name": "minecraft:splash_potion:46" }
+                        { "name": "minecraft:splash_potion:46" },
+                        { "name": "minecraft:splash_potion:47" },
+                        { "name": "minecraft:splash_potion:48" }
                     ]
                 },
                 {
@@ -1181,7 +1208,9 @@
                         { "name": "minecraft:lingering_potion:43" },
                         { "name": "minecraft:lingering_potion:44" },
                         { "name": "minecraft:lingering_potion:45" },
-                        { "name": "minecraft:lingering_potion:46" }
+                        { "name": "minecraft:lingering_potion:46" },
+                        { "name": "minecraft:lingering_potion:47" },
+                        { "name": "minecraft:lingering_potion:48" }
                     ]
                 },
                 {
@@ -1448,7 +1477,8 @@
                         { "name": "minecraft:music_disc_precipice" },
                         { "name": "minecraft:music_disc_tears" },
                         { "name": "minecraft:music_disc_lava_chicken" },
-                        { "name": "minecraft:music_disc_bounce" }
+                        { "name": "minecraft:music_disc_bounce" },
+                        { "name": "minecraft:music_disc_flurry" }
                     ]
                 },
                 {
@@ -1890,7 +1920,9 @@
                         { "name": "minecraft:polished_cinnabar" },
                         { "name": "minecraft:sulfur" },
                         { "name": "minecraft:potent_sulfur" },
-                        { "name": "minecraft:polished_sulfur" }
+                        { "name": "minecraft:polished_sulfur" },
+                        { "name": "minecraft:calcite" },
+                        { "name": "minecraft:polished_calcite" }
                     ]
                 },
                 {
@@ -2150,6 +2182,9 @@
                         { "name": "minecraft:ice" },
                         { "name": "minecraft:packed_ice" },
                         { "name": "minecraft:blue_ice" },
+                        { "name": "minecraft:brittle_ice" },
+                        { "name": "minecraft:icicle" },
+                        { "name": "minecraft:ice_crystal" },
                         { "name": "minecraft:snow_layer" },
                         { "name": "minecraft:pointed_dripstone" },
                         { "name": "minecraft:dripstone_block" },
@@ -2175,7 +2210,6 @@
                         { "name": "minecraft:large_amethyst_bud" },
                         { "name": "minecraft:medium_amethyst_bud" },
                         { "name": "minecraft:small_amethyst_bud" },
-                        { "name": "minecraft:calcite" },
                         { "name": "minecraft:sulfur_spike" }
                     ]
                 },
@@ -2296,6 +2330,7 @@
                         { "name": "minecraft:bogged_spawn_egg" },
                         { "name": "minecraft:camel_husk_spawn_egg" },
                         { "name": "minecraft:drowned_spawn_egg" },
+                        { "name": "minecraft:frostbite_spawn_egg" },
                         { "name": "minecraft:husk_spawn_egg" },
                         { "name": "minecraft:parched_spawn_egg" },
                         { "name": "minecraft:skeleton_spawn_egg" },
