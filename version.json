@@ -1,11 +1,11 @@
 {
-    "version": "1.27.0-preview.20",
+    "version": "1.27.0-preview.22",
     "metadata": {
         "branch": "main",
-        "commit_hash": "903bbc743cf01f2dc5fd2d0e5c08684f3cb9f223",
+        "commit_hash": "4b870dc08adbfa4ba3afa2a1e3b149488e229598",
         "build_flavor": "Publish",
-        "build_id": 54063370,
-        "network_protocol": 2269,
+        "build_id": 54272452,
+        "network_protocol": 2272,
         "level": {
             "storage_version": 10,
             "chunk_format": 42,
@@ -15,15 +15,15 @@
     "platforms": [
         {
             "platform": "win32",
-            "released": "2026-12-02T16:53:34.000Z",
-            "size_in_bytes": 105341625,
-            "download_url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win-preview/bedrock-server-1.27.0.20.zip"
+            "released": "2026-12-09T16:38:04.000Z",
+            "size_in_bytes": 106034793,
+            "download_url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win-preview/bedrock-server-1.27.0.22.zip"
         },
         {
             "platform": "linux",
-            "released": "2026-12-02T16:53:24.000Z",
-            "size_in_bytes": 103160748,
-            "download_url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.27.0.20.zip"
+            "released": "2026-12-09T16:39:25.000Z",
+            "size_in_bytes": 101967456,
+            "download_url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.27.0.22.zip"
         }
     ]
 }

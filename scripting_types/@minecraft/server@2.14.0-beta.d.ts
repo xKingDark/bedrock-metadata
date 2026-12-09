@@ -4154,6 +4154,8 @@ export class Entity {
      *
      * @throws This function can throw errors.
      *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
      * {@link InvalidEntityError}
      */
     startPassengerOfBlock(

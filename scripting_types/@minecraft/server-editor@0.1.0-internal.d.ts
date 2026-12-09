@@ -1498,12 +1498,25 @@ export class ClipboardItem {
      * @remarks This function can't be called in restricted-execution mode.
      *
      * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
      */
-    readFromWorld(source: minecraftserver.BlockVolumeBase | RelativeVolumeListBlockVolume): void;
+    readFromWorld(
+        source: minecraftserver.BlockVolumeBase | RelativeVolumeListBlockVolume,
+        options?: ClipboardReadOptions,
+    ): void;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
      * @throws This function can throw errors.
+     *
+     * {@link minecraftcommon.ArgumentOutOfBoundsError}
+     *
+     * {@link Error}
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
      */
     writeToWorld(
         location: minecraftserver.Vector3,
@@ -2374,6 +2387,20 @@ export class EditorStructureManager {
      * @throws This function can throw errors.
      */
     createFromClipboardItem(item: ClipboardItem, fullName: string): EditorStructure;
+    /**
+     * @remarks This function can't be called in restricted-execution mode.
+     *
+     * @throws This function can throw errors.
+     *
+     * {@link Error}
+     *
+     * {@link minecraftcommon.InvalidArgumentError}
+     */
+    createFromWorld(
+        fullName: string,
+        source: minecraftserver.BlockVolumeBase | RelativeVolumeListBlockVolume,
+        options?: EditorStructureCreateOptions,
+    ): EditorStructure;
     /**
      * @remarks This function can't be called in restricted-execution mode.
      *
@@ -5817,12 +5844,22 @@ export interface BlockUtilityManifestEntry {
     count: number;
 }
 
+export interface ClipboardReadOptions {
+    includeBlocks?: boolean;
+    includeEntities?: boolean;
+}
+
 export interface ClipboardWriteOptions {
     excludeAirBlocks?: boolean;
+    includeBlocks?: boolean;
+    includeEntities?: boolean;
+    integrity?: number;
+    integritySeed?: string;
     mirror?: minecraftserver.StructureMirrorAxis;
     normalizedOrigin?: minecraftserver.Vector3;
     offset?: minecraftserver.Vector3;
     rotation?: minecraftserver.StructureRotation;
+    waterlogged?: boolean;
 }
 
 // @ts-ignore
@@ -5955,6 +5992,12 @@ export interface EditorRealmsWorldSlot {
 export interface EditorRegistryFile {
     fileJson: string;
     fileName: string;
+}
+
+export interface EditorStructureCreateOptions {
+    dimension?: minecraftserver.Dimension;
+    includeBlocks?: boolean;
+    includeEntities?: boolean;
 }
 
 export interface EditorStructureSearchOptions {
